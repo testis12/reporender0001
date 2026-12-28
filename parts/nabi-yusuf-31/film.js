@@ -26,7 +26,11 @@ function kartu(parent, baris, { w = 2.6, h = 1.0, bg = '#274156', fg = '#ffffff'
     c.fillStyle = aksen; c.fillRect(0, ch - 16, cw, 16); c.fillRect(0, 0, cw, 10);
     c.textAlign = 'center'; c.textBaseline = 'middle';
     baris.forEach((b, i) => {
-      c.fillStyle = i === 0 ? fg : aksen; c.font = FONT(i === 0 ? px : Math.round(px * 0.72));
+      c.fillStyle = i === 0 ? fg : aksen;
+      let ukuran = i === 0 ? px : Math.round(px * 0.72);   // auto-fit: teks kartu tidak boleh melewati lebar kartu
+      c.font = FONT(ukuran);
+      const lebar = c.measureText(b).width;
+      if (lebar > cw * 0.92) { ukuran = Math.floor(ukuran * cw * 0.92 / lebar); c.font = FONT(ukuran); }
       c.fillText(b, cw / 2, ch * (baris.length === 1 ? 0.5 : 0.32 + i * 0.36));
     });
   });
@@ -50,7 +54,11 @@ function tokoh(parent, { jubah = 0x8a6a45, aksen = EMAS, penutup = 'turban', war
   // jubah panjang trapesium sampai mata kaki
   datar(g, bentuk([[-0.30, 0], [0.30, 0], [0.42, -1.28], [-0.42, -1.28]]), jubah, 0, 1.34, 0, 1.05);
   datar(g, kotak(0.86, 0.10, 0.02), aksen, 0, 0.16, 0.012, 1.06);            // lis bawah jubah
-  datar(g, kotak(0.13, 0.95, 0.02), aksen, 0, 0.92, 0.014, 1.10);            // selempang tengah
+  for (const s of [-1, 1]) {                                                 // lis tepi jubah mengikuti trapesium (bukan garis tengah: tidak membentuk salib)
+    const lis = datar(g, kotak(0.07, 1.20, 0.02), aksen, s * 0.32, 0.72, 0.014, 1.10);
+    lis.m.rotation.z = s * 0.09; lis.o.rotation.z = s * 0.09;
+  }
+  datar(g, kotak(0.52, 0.09, 0.02), aksen, 0, 1.30, 0.014, 1.08);            // lis kerah
   datar(g, kotak(0.62, 0.09, 0.02), aksen, 0, 1.02, 0.016, 1.08);            // ikat pinggang
   for (const s of [-1, 1]) datar(g, kotak(0.24, 0.09, 0.04), HITAM, s * 0.17, 0.045, 0.01, 1.0); // sandal
   const lengan = [-1, 1].map((s) => {
@@ -69,6 +77,9 @@ function tokoh(parent, { jubah = 0x8a6a45, aksen = EMAS, penutup = 'turban', war
   if (hijab) { // hijab jelas berwarna, menjuntai menutup dada
     datar(kepala, bentuk([[-0.40, 0.18], [0.40, 0.18], [0.46, -0.95], [0.20, -1.08], [-0.20, -1.08], [-0.46, -0.95]]), hijab, 0, 0.10, -0.03, 1.04);
     datar(kepala, new THREE.CircleGeometry(0.30, 36), glow, 0, 0.02, 0.01, 1.0);
+    // drape depan: menjuntai menutup dada DI DEPAN jubah, warna kontras supaya terbaca
+    datar(kepala, bentuk([[-0.34, -0.16], [0.34, -0.16], [0.45, -0.98], [0.18, -1.12], [-0.18, -1.12], [-0.45, -0.98]]), hijab, 0, 0, 0.035, 1.03);
+    datar(kepala, kotak(0.64, 0.07, 0.02), aksen, 0, -1.04, 0.045, 1.05);   // lis bawah drape hijab
   } else if (penutup === 'mahkota') {
     datar(kepala, bentuk([[-0.34, 0.16], [-0.34, 0.52], [-0.17, 0.34], [0, 0.60], [0.17, 0.34], [0.34, 0.52], [0.34, 0.16]]), EMAS_TERANG, 0, 0.10, 0.01, 1.07);
     datar(kepala, new THREE.CircleGeometry(0.07, 16), 0xc23b2e, 0, 0.38, 0.03, 1.15);
@@ -528,7 +539,7 @@ export default film({
         utusan.grup.scale.setScalar(1.0);
         const gulungan = mesh(utusan.grup, new THREE.CylinderGeometry(0.07, 0.07, 0.62, 12), M(0xf2ead8), [0.52, 0.78, 0.12], [0, 0, 1.1], false);
         const yusuf = tokoh(S.grup, YUSUF); yusuf.grup.position.set(1.85, 0, -0.55); yusuf.grup.scale.setScalar(1.05);
-        kartu(S.grup, ['PENJARA'], { w: 1.8, h: 0.58, bg: '#37424e', pos: [-1.9, 3.5, -1.95], px: 70 });
+        kartu(S.grup, ['PENJARA'], { w: 1.8, h: 0.58, bg: '#37424e', pos: [-1.55, 3.5, -1.95], px: 70 });
         const T_TIDAK = S.saat('tidak langsung', 3.0);
         return { aksi(lt) {
           hidupkanObor(set.obors, lt);
@@ -605,7 +616,7 @@ export default film({
         mesh(mangkuk, new THREE.CylinderGeometry(0.24, 0.13, 0.15, 18), M(EMAS), [0, 0, 0]);
         const isi = new THREE.Mesh(new THREE.CircleGeometry(0.20, 18), basic(0xf2d98a));
         isi.rotation.x = -Math.PI / 2; isi.position.y = 0.08; mangkuk.add(isi);
-        kartu(S.grup, ['SEDIKIT SAJA', 'UNTUK DIMAKAN'], { w: 2.1, h: 0.85, bg: '#274156', pos: [-1.85, 3.45, -1.9], px: 56 });
+        kartu(S.grup, ['SEDIKIT SAJA', 'UNTUK DIMAKAN'], { w: 2.1, h: 0.85, bg: '#274156', pos: [-1.50, 3.45, -1.9], px: 56 });
         return { aksi(lt) {
           hidupkanObor(set.obors, lt); goyang(yusuf, lt, 0.04, 2.3);
           yusuf.lengan[1].rotation.z = 1.5 + 0.14 * Math.sin(lt * 2.7); // menunjuk lumbung
@@ -754,9 +765,9 @@ export default film({
         const utusan = tokoh(S.grup, { jubah: 0x274156, aksen: EMAS, penutup: 'turban', warnaPenutup: 0xc23b2e, glow: 0xf2d8b0 });
         utusan.grup.position.set(-0.45, 0, 0.55); utusan.grup.scale.setScalar(0.98);
         // panel ingatan jauh: tiga wanita berhijab, tangan berbalut kain putih terangkat
-        const panel = panelMimpi(S.grup, { w: 2.7, h: 2.0, pos: [-1.85, 2.95, -1.3] });
-        const wanita = [0xc25a7a, 0x7a5aa8, 0x2e8f86].map((w, i) => {
-          const t = tokoh(panel, { jubah: w, aksen: EMAS_TERANG, hijab: w, glow: 0xffe9d8 });
+        const panel = panelMimpi(S.grup, { w: 2.7, h: 2.0, pos: [-1.55, 2.95, -1.3] });
+        const wanita = [[0xc25a7a, 0x274156], [0x7a5aa8, 0xf2b8c6], [0x2e8f86, 0xf2d16b]].map(([w, hj], i) => {
+          const t = tokoh(panel, { jubah: w, aksen: EMAS_TERANG, hijab: hj, glow: 0xffe9d8 });
           t.grup.position.set(-0.78 + i * 0.78, -0.88, 0.06); t.grup.scale.setScalar(0.62);
           for (const s of [-1, 1]) { // balutan kain di tangan (kotak putih membungkus tangan)
             const balut = new THREE.Mesh(kotak(0.20, 0.24, 0.05), basic(0xffffff));
@@ -791,7 +802,7 @@ export default film({
         const utusan = tokoh(S.grup, { jubah: 0x274156, aksen: EMAS, penutup: 'turban', warnaPenutup: 0xc23b2e, glow: 0xf2d8b0 });
         utusan.grup.position.set(-1.85, 0, 0.55); utusan.grup.scale.setScalar(0.96);
         const kartuAkhir = kartu(S.grup, ['LANJUT PART 32', 'NAMA YUSUF DIBERSIHKAN?'],
-          { w: 3.5, h: 1.25, bg: '#1d2a4d', aksen: '#ffd400', pos: [0, 3.35, -1.85], px: 92 });
+          { w: 3.3, h: 1.25, bg: '#1d2a4d', aksen: '#ffd400', pos: [0, 3.35, -1.85], px: 92 });
         kartuAkhir.scale.setScalar(0.0001);
         const T_LANJUT = S.saat('part 32', 3.2);
         return { aksi(lt) {
