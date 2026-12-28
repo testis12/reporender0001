@@ -335,8 +335,7 @@ export default film({
   tema: { tanda: '', vinyet: 0.12 },
   adegan: [
     // 1 · MIMPI SAPI: panel mimpi di atas takhta, 7 sapi gemuk meredup saat 7 sapi kurus mendekat (tanpa makan grafis)
-    { ...CAHAYA_MALAM, langit: LANGIT_MALAM, judul: 'TUJUH SAPI *GEMUK*|DIMAKAN SAPI *KURUS*',
-      ucapan: 'Raja Mesir bermimpi melihat *tujuh sapi gemuk* dimakan *tujuh sapi kurus*.',
+    { ...CAHAYA_MALAM, langit: LANGIT_MALAM, ucapan: 'Raja Mesir bermimpi melihat *tujuh sapi gemuk* dimakan *tujuh sapi kurus*.',
       kamera: KAM(-0.7, 0.7, 2.2, 2.05, 6.6, 5.9, 1.8),
       bangun(S) {
         const set = setIstana(S, { malam: true });
@@ -373,8 +372,7 @@ export default film({
         } };
       } },
     // 2 · MIMPI BULIR: 7 bulir hijau tegak vs 7 bulir kering menunduk di panel mimpi
-    { ...CAHAYA_MALAM, langit: LANGIT_MALAM, judul: 'TUJUH BULIR *HIJAU*|DAN YANG *KERING*',
-      ucapan: 'Ia juga melihat *tujuh bulir gandum hijau* dan tujuh bulir lainnya yang *kering*.',
+    { ...CAHAYA_MALAM, langit: LANGIT_MALAM, ucapan: 'Ia juga melihat *tujuh bulir gandum hijau* dan tujuh bulir lainnya yang *kering*.',
       kamera: KAM(0.7, -0.7, 2.15, 2.0, 6.5, 5.8, 1.8),
       bangun(S) {
         const set = setIstana(S, { malam: true });
@@ -400,8 +398,7 @@ export default film({
         } };
       } },
     // 3 · RAJA MENGUMPULKAN PENAFSIR
-    { ...CAHAYA, langit: LANGIT, judul: 'PENAFSIR MIMPI|*ISTANA* DIKUMPULKAN',
-      ucapan: 'Raja mengumpulkan para *penafsir mimpi* istana.',
+    { ...CAHAYA, langit: LANGIT, ucapan: 'Raja mengumpulkan para *penafsir mimpi* istana.',
       kamera: KAM(-1.0, 0.9),
       bangun(S) {
         const set = setIstana(S);
@@ -449,8 +446,7 @@ export default film({
         } };
       } },
     // 5 · PENAFSIR MENYERAH
-    { ...CAHAYA, langit: LANGIT, judul: '\"HANYA *MIMPI KOSONG*\"',
-      ucapan: 'Mereka menjawab, itu hanya *mimpi kosong* yang kacau. Kami *tidak ahli* menafsirkan mimpi seperti itu.',
+    { ...CAHAYA, langit: LANGIT, ucapan: 'Mereka menjawab, itu hanya *mimpi kosong* yang kacau. Kami *tidak ahli* menafsirkan mimpi seperti itu.',
       kamera: KAM(-1.1, 1.0, 2.05, 1.95, 6.2, 5.7),
       bangun(S) {
         const set = setIstana(S);
@@ -477,8 +473,7 @@ export default film({
         } };
       } },
     // 6 · PELAYAN TERINGAT
-    { ...CAHAYA, langit: LANGIT, judul: 'PELAYAN ITU|*TERINGAT* YUSUF',
-      ucapan: 'Saat itulah *pelayan raja* yang dulu dipenjara bersama Yusuf *teringat*.',
+    { ...CAHAYA, langit: LANGIT, ucapan: 'Saat itulah *pelayan raja* yang dulu dipenjara bersama Yusuf *teringat*.',
       kamera: KAM(1.15, -0.55, 2.0, 1.9, 6.0, 5.3, 1.55),
       bangun(S) {
         const set = setIstana(S);
@@ -504,8 +499,7 @@ export default film({
         } };
       } },
     // 7 · "AKU TAHU ORANGNYA" + YUSUF DI PENJARA (akhir hook)
-    { ...CAHAYA, langit: LANGIT, judul: '\"*AKU TAHU* ORANGNYA!\"',
-      ucapan: '*Aku tahu* orang yang bisa menafsirkannya. Yusuf di *penjara*.',
+    { ...CAHAYA, langit: LANGIT, ucapan: '*Aku tahu* orang yang bisa menafsirkannya. Yusuf di *penjara*.',
       kamera: KAM(-0.9, 0.85, 2.0, 1.9, 6.1, 5.5, 1.55),
       bangun(S) {
         const set = setIstana(S);
@@ -556,8 +550,7 @@ export default film({
         } };
       } },
     // 9 · TAFSIR: TUJUH TAHUN BERCOCOK TANAM (ladang subur, Yusuf menafsirkan di penjara + panel ladang)
-    { ...CAHAYA, langit: LANGIT_LADANG, judul: '*TUJUH TAHUN*|BERCOCOK TANAM',
-      ucapan: 'Ia langsung *menafsirkan* mimpi itu. Kalian akan bercocok tanam *tujuh tahun* seperti biasa.',
+    { ...CAHAYA, langit: LANGIT_LADANG, ucapan: 'Ia langsung *menafsirkan* mimpi itu. Kalian akan bercocok tanam *tujuh tahun* seperti biasa.',
       label: [{ tipe: 'angka', nilai: '7 TAHUN', teks: 'masa subur', pos: [0.5, 0.20], saat: 'tujuh tahun', warna: 'kuning' }],
       kamera: KAM(-0.8, 0.8, 2.1, 2.0, 6.4, 5.8, 1.6),
       bangun(S) {
@@ -589,8 +582,7 @@ export default film({
         } };
       } },
     // 10 · SIMPAN DI BULIRNYA (gudang + karung + bulir tersimpan)
-    { ...CAHAYA, langit: LANGIT, judul: 'SIMPAN *DI BULIRNYA*',
-      ucapan: 'Simpanlah hasil panen *di bulirnya*, kecuali sedikit untuk dimakan.',
+    { ...CAHAYA, langit: LANGIT, ucapan: 'Simpanlah hasil panen *di bulirnya*, kecuali sedikit untuk dimakan.',
       kamera: KAM(0.85, -0.75, 2.05, 1.95, 6.2, 5.6, 1.55),
       bangun(S) {
         const set = setIstana(S);
@@ -628,8 +620,7 @@ export default film({
         } };
       } },
     // 11 · TUJUH TAHUN PACEKLIK (ladang kering, matahari terik, simpanan dibuka)
-    { ...CAHAYA, langit: [0xf2c98a, 0xf7dcb0, 0xe8c9a0], judul: '*TUJUH TAHUN*|PACEKLIK BERAT',
-      ucapan: 'Setelah itu datang *tujuh tahun paceklik* yang sangat berat, yang menghabiskan simpanan kalian.',
+    { ...CAHAYA, langit: [0xf2c98a, 0xf7dcb0, 0xe8c9a0], ucapan: 'Setelah itu datang *tujuh tahun paceklik* yang sangat berat, yang menghabiskan simpanan kalian.',
       label: [{ tipe: 'angka', nilai: '7 TAHUN', teks: 'paceklik', pos: [0.5, 0.20], saat: 'paceklik', warna: 'kuning' }],
       kamera: KAM(-0.85, 0.85, 2.15, 2.0, 6.5, 5.9, 1.6),
       bangun(S) {
@@ -667,8 +658,7 @@ export default film({
         } };
       } },
     // 12 · TAHUN HUJAN + MEMERAS ANGGUR
-    { ...CAHAYA, langit: [0x8fb8d8, 0xcfe3d8, 0xf2e3bc], judul: 'TAHUN *HUJAN*|MEMERAS *ANGGUR*',
-      ucapan: 'Setelah paceklik itu, datang tahun di mana manusia diberi *hujan* dan *memeras anggur*.',
+    { ...CAHAYA, langit: [0x8fb8d8, 0xcfe3d8, 0xf2e3bc], ucapan: 'Setelah paceklik itu, datang tahun di mana manusia diberi *hujan* dan *memeras anggur*.',
       kamera: KAM(0.8, -0.8, 2.1, 2.0, 6.4, 5.8, 1.6),
       bangun(S) {
         const set = setLadang(S, { hujan: true });
@@ -726,8 +716,7 @@ export default film({
         } };
       } },
     // 13 · RAJA TERKESAN, YUSUF MENOLAK KELUAR
-    { ...CAHAYA, langit: LANGIT, judul: 'RAJA *TERKESAN*',
-      ucapan: 'Raja terkesan, *bawakan Yusuf* kepadaku. Tapi Yusuf *menolak keluar* begitu saja.',
+    { ...CAHAYA, langit: LANGIT, ucapan: 'Raja terkesan, *bawakan Yusuf* kepadaku. Tapi Yusuf *menolak keluar* begitu saja.',
       kamera: KAM(-1.0, 0.85, 2.05, 1.95, 6.2, 5.6, 1.55),
       bangun(S) {
         const set = setIstana(S);
@@ -756,8 +745,7 @@ export default film({
         } };
       } },
     // 14 · WANITA-WANITA: siluet jauh, tangan berbalut kain, TANPA pisau/darah
-    { ...CAHAYA, langit: LANGIT, judul: '\"BAGAIMANA KABAR|*WANITA-WANITA* ITU?\"',
-      ucapan: 'Ia berkata, tanyakan dulu kepada raja, bagaimana kabar *wanita-wanita* yang melukai tangan mereka itu.',
+    { ...CAHAYA, langit: LANGIT, ucapan: 'Ia berkata, tanyakan dulu kepada raja, bagaimana kabar *wanita-wanita* yang melukai tangan mereka itu.',
       kamera: KAM(0.9, -0.85, 2.05, 1.95, 6.2, 5.6, 1.55),
       bangun(S) {
         const set = setPenjara(S);
