@@ -99,6 +99,14 @@ jobs:
           node scripts/manifest-env.mjs "parts/$PART/part.json" >> "$GITHUB_OUTPUT"
           node scripts/manifest-env.mjs "parts/$PART/part.json" >> "$GITHUB_ENV"
 
+      - name: Decode VO base64 (bila ada)
+        run: |
+          set -euo pipefail
+          if [ -f "parts/$PART/$vo.b64" ]; then
+            base64 -d "parts/$PART/$vo.b64" > "parts/$PART/$vo"
+            echo "VO didecode dari parts/$PART/$vo.b64 -> parts/$PART/$vo"
+          fi
+
       - name: Cek slug dan file bahan
         run: |
           set -euo pipefail
@@ -263,6 +271,14 @@ jobs:
           pattern: segment-${{ inputs.part }}-*
           path: out/segments
           merge-multiple: true
+
+      - name: Decode VO base64 (bila ada)
+        run: |
+          set -euo pipefail
+          if [ -f "parts/$PART/$VO.b64" ]; then
+            base64 -d "parts/$PART/$VO.b64" > "parts/$PART/$VO"
+            echo "VO didecode dari parts/$PART/$VO.b64 -> parts/$PART/$VO"
+          fi
 
       - name: Gabung segmen dan pasang VO
         run: |
