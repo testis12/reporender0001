@@ -1,0 +1,318 @@
+# Render final NS Story di GitHub Actions — repo publik testis12/reporender0001 (account 1).
+# Tiga tahap: plan (matrix shard) -> render segmen bisu paralel -> merge + VO.
+# Jalankan HANYA setelah preview disetujui user. Tiap shard = satu runner
+# terpisah (4 vCPU per shard di repo publik ini), jadi shard = paralelisme.
+name: Render final (shard + merge)
+
+"on":
+  workflow_dispatch:
+    inputs:
+      part:
+        description: "Slug part, contoh nabi-yusuf-29 (folder parts/<slug>/)"
+        required: true
+        type: string
+      runner_label:
+        description: "Runner per shard: standar repo publik (4 vCPU / 16 GB)"
+        required: true
+        default: ubuntu-latest
+        type: choice
+        options:
+          - ubuntu-latest
+      render_mode:
+        description: "cpu = SwiftShader (aman); gpu = EKSPERIMENTAL, cek baris GPU: di log"
+        required: true
+        default: cpu
+        type: choice
+        options:
+          - cpu
+          - gpu
+      shards:
+        description: "Jumlah shard paralel (bawaan 8; tiap shard satu runner 4 vCPU)"
+        required: true
+        default: 8
+        type: number
+      subframes:
+        description: "Sub-frame per frame (kualitas penuh = 8)"
+        required: true
+        default: 8
+        type: number
+      retention_days:
+        description: "Retensi artifact final (hari, 1-90)"
+        required: true
+        default: 3
+        type: number
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-final-${{ inputs.part }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    name: Plan shard
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PART: ${{ inputs.part }}
+      SHARDS: ${{ inputs.shards }}
+      SUBFRAMES: ${{ inputs.subframes }}
+      RETENTION_DAYS: ${{ inputs.retention_days }}
+    outputs:
+      matrix: ${{ steps.rencana.outputs.matrix }}
+      slug: ${{ steps.manifest.outputs.slug }}
+      film: ${{ steps.manifest.outputs.film }}
+      jadwal: ${{ steps.manifest.outputs.jadwal }}
+      vo: ${{ steps.manifest.outputs.vo }}
+      srt: ${{ steps.manifest.outputs.srt }}
+      thumbnail: ${{ steps.manifest.outputs.thumbnail }}
+      total_frames: ${{ steps.manifest.outputs.total_frames }}
+      fps: ${{ steps.manifest.outputs.fps }}
+      width: ${{ steps.manifest.outputs.width }}
+      height: ${{ steps.manifest.outputs.height }}
+      duration_sec: ${{ steps.manifest.outputs.duration_sec }}
+      check_times_csv: ${{ steps.manifest.outputs.check_times_csv }}
+      output_name: ${{ steps.manifest.outputs.output_name }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Setup Node 22
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Validasi input dan manifest
+        id: manifest
+        run: |
+          set -euo pipefail
+          if ! printf '%s' "$PART" | grep -Eq '^[a-z0-9-]+$'; then
+            echo "::error::part hanya boleh huruf kecil, angka, tanda hubung: $PART"; exit 1
+          fi
+          case "$SHARDS" in ''|*[!0-9]*) echo "::error::shards harus bilangan bulat"; exit 1;; esac
+          case "$SUBFRAMES" in ''|*[!0-9]*) echo "::error::subframes harus bilangan bulat"; exit 1;; esac
+          case "$RETENTION_DAYS" in ''|*[!0-9]*) echo "::error::retention_days harus bilangan bulat"; exit 1;; esac
+          [ "$SHARDS" -ge 1 ] && [ "$SHARDS" -le 32 ] || { echo "::error::shards harus 1-32"; exit 1; }
+          [ "$SUBFRAMES" -ge 1 ] && [ "$SUBFRAMES" -le 16 ] || { echo "::error::subframes harus 1-16"; exit 1; }
+          [ "$RETENTION_DAYS" -ge 1 ] && [ "$RETENTION_DAYS" -le 90 ] || { echo "::error::retention_days harus 1-90"; exit 1; }
+          test -f "parts/$PART/part.json" || { echo "::error::parts/$PART/part.json tidak ada"; exit 1; }
+          node scripts/manifest-env.mjs "parts/$PART/part.json" >> "$GITHUB_OUTPUT"
+          node scripts/manifest-env.mjs "parts/$PART/part.json" >> "$GITHUB_ENV"
+
+      - name: Cek slug dan file bahan
+        run: |
+          set -euo pipefail
+          [ "$slug" = "$PART" ] || { echo "::error::slug manifest ($slug) != part ($PART)"; exit 1; }
+          for f in "$film" "$jadwal" "$vo"; do
+            test -f "parts/$PART/$f" || { echo "::error::file bahan hilang: parts/$PART/$f"; exit 1; }
+          done
+
+      - name: Hitung matrix shard
+        id: rencana
+        run: |
+          set -euo pipefail
+          MATRIX="$(node scripts/plan-shards.mjs "parts/$PART/part.json" "$SHARDS")"
+          echo "matrix=$MATRIX" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Plan $PART"
+            echo ""
+            echo "- ${total_frames} frame / ${fps} fps / ${duration_sec}s, ${width}x${height}"
+            echo "- $SHARDS shard, sub-frame n=$SUBFRAMES"
+            echo ""
+            echo '```json'
+            echo "$MATRIX"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  render:
+    name: Shard ${{ matrix.index }} (frame ${{ matrix.start_frame }}-${{ matrix.end_frame }})
+    needs: plan
+    runs-on: ${{ inputs.runner_label }}
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    env:
+      PART: ${{ inputs.part }}
+      RUNNER_LABEL: ${{ inputs.runner_label }}
+      RENDER_MODE: ${{ inputs.render_mode }}
+      SUBFRAMES: ${{ inputs.subframes }}
+      INDEX: ${{ matrix.index }}
+      START_FRAME: ${{ matrix.start_frame }}
+      END_FRAME: ${{ matrix.end_frame }}
+      FROM_SEC: ${{ matrix.from_sec }}
+      TO_SEC: ${{ matrix.to_sec }}
+      FILM: ${{ needs.plan.outputs.film }}
+      JADWAL: ${{ needs.plan.outputs.jadwal }}
+      FPS: ${{ needs.plan.outputs.fps }}
+      WIDTH: ${{ needs.plan.outputs.width }}
+      HEIGHT: ${{ needs.plan.outputs.height }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Setup Node 22
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Install dependensi kit
+        working-directory: kit
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: "true"
+        run: |
+          set -euo pipefail
+          if [ -f package-lock.json ]; then
+            npm ci --no-audit --no-fund
+          else
+            echo "::warning::kit/package-lock.json belum ada; memakai npm install. Commit lockfile sekali agar render reproduksibel."
+            npm install --no-audit --no-fund
+          fi
+      - name: Pasang font kit
+        run: bash scripts/fetch-fonts.sh
+
+      - name: Deteksi Chrome dan FFmpeg
+        run: |
+          set -euo pipefail
+          CHROME=""
+          for c in google-chrome google-chrome-stable chromium chromium-browser; do
+            if command -v "$c" >/dev/null 2>&1; then CHROME="$(command -v "$c")"; break; fi
+          done
+          [ -n "$CHROME" ] || { echo "::error::Chrome/Chromium sistem tidak ditemukan di runner ini"; exit 1; }
+          echo "CHROME_PATH=$CHROME" >> "$GITHUB_ENV"
+          if [ "$RENDER_MODE" = "gpu" ]; then
+            # EKSPERIMENTAL: flag GPU headless belum terbukti; bukti = baris GPU: di log.
+            echo "CHROME_ARGS=--no-sandbox --enable-gpu --ignore-gpu-blocklist --use-angle=gl" >> "$GITHUB_ENV"
+          else
+            echo "CHROME_ARGS=--no-sandbox --use-angle=swiftshader --enable-unsafe-swiftshader" >> "$GITHUB_ENV"
+          fi
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+          echo "chrome: $CHROME"
+
+      - name: Render segmen bisu
+        working-directory: kit
+        run: |
+          set -euo pipefail
+          cp "../parts/$PART/$FILM" "film_${PART}.js"
+          mkdir -p ../out/segments ../out/logs
+          SEG="$(printf 'segment-%03d.mp4' "$INDEX")"
+          LOG="$(printf 'segment-%03d.log' "$INDEX")"
+          MULAI=$SECONDS
+          node render.mjs --film="film_${PART}.js" --w="$WIDTH" --h="$HEIGHT" \
+            --n="$SUBFRAMES" --fps="$FPS" \
+            --jadwal="../parts/$PART/$JADWAL" --semua \
+            --video --from="$FROM_SEC" --to="$TO_SEC" \
+            --out="../out/segments/$SEG" \
+            2>&1 | tee "../out/logs/$LOG"
+          echo "shard $INDEX frame $START_FRAME-$END_FRAME selesai dalam $((SECONDS - MULAI)) detik" \
+            | tee -a "../out/logs/$LOG"
+          grep -h '^GPU:' "../out/logs/$LOG" || true
+          if [ "$RENDER_MODE" = "gpu" ] && grep -Eiq 'swiftshader|llvmpipe|software rendering' "../out/logs/$LOG"; then
+            echo "::warning::Mode GPU diminta tetapi shard $INDEX masih SwiftShader/software. GPU TIDAK terpakai."
+          fi
+          {
+            echo "## Shard $INDEX — $PART"
+            echo ""
+            echo "- Frame $START_FRAME-$END_FRAME (${FROM_SEC}s-${TO_SEC}s), ${WIDTH}x${HEIGHT}, n=$SUBFRAMES"
+            echo "- Runner: $RUNNER_LABEL / mode $RENDER_MODE"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload artifact segmen
+        uses: actions/upload-artifact@v4
+        with:
+          name: segment-${{ inputs.part }}-${{ matrix.index }}
+          path: |
+            out/segments/segment-*.mp4
+            out/logs/segment-*.log
+          retention-days: 3
+          if-no-files-found: error
+
+  merge:
+    name: Merge segmen + VO
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PART: ${{ inputs.part }}
+      SHARDS: ${{ inputs.shards }}
+      VO: ${{ needs.plan.outputs.vo }}
+      SRT: ${{ needs.plan.outputs.srt }}
+      THUMBNAIL: ${{ needs.plan.outputs.thumbnail }}
+      FPS: ${{ needs.plan.outputs.fps }}
+      WIDTH: ${{ needs.plan.outputs.width }}
+      HEIGHT: ${{ needs.plan.outputs.height }}
+      DURATION_SEC: ${{ needs.plan.outputs.duration_sec }}
+      CHECK_TIMES_CSV: ${{ needs.plan.outputs.check_times_csv }}
+      OUTPUT_NAME: ${{ needs.plan.outputs.output_name }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Pastikan FFmpeg ada
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null 2>&1 || ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+
+      - name: Download semua segmen
+        uses: actions/download-artifact@v5
+        with:
+          pattern: segment-${{ inputs.part }}-*
+          path: out/segments
+          merge-multiple: true
+
+      - name: Gabung segmen dan pasang VO
+        run: |
+          set -euo pipefail
+          JUMLAH="$(find out/segments -maxdepth 1 -name 'segment-*.mp4' | wc -l)"
+          echo "segmen ditemukan: $JUMLAH dari $SHARDS shard"
+          [ "$JUMLAH" -eq "$SHARDS" ] || { echo "::error::jumlah segmen tidak cocok, merge dibatalkan"; exit 1; }
+          mkdir -p "out/final-$PART"
+          bash scripts/merge-segments.sh out/segments "parts/$PART/$VO" \
+            "$DURATION_SEC" "out/final-$PART/$OUTPUT_NAME" "$WIDTH" "$HEIGHT" "$FPS" \
+            2>&1 | tee "out/final-$PART/merge.log"
+
+      - name: Ekstrak frame cek dan sertakan SRT/thumbnail
+        run: |
+          set -euo pipefail
+          mkdir -p "out/final-$PART/check-frames"
+          IFS=',' read -ra WAKTU <<< "$CHECK_TIMES_CSV"
+          for t in "${WAKTU[@]}"; do
+            NAMA="t$(printf '%.3f' "$t" | tr '.' '_').png"
+            ffmpeg -y -v error -ss "$t" -i "out/final-$PART/$OUTPUT_NAME" \
+              -frames:v 1 "out/final-$PART/check-frames/$NAMA"
+            echo "frame cek ${t}s -> $NAMA"
+          done
+          for f in "$SRT" "$THUMBNAIL"; do
+            if [ -n "$f" ] && [ -f "parts/$PART/$f" ]; then
+              cp "parts/$PART/$f" "out/final-$PART/$f"
+              echo "disertakan: $f"
+            elif [ -n "$f" ]; then
+              echo "::warning::$f disebut di manifest tetapi tidak ada di parts/$PART/, tidak disertakan"
+            fi
+          done
+
+      - name: Ringkasan
+        env:
+          RETENTION_DAYS: ${{ inputs.retention_days }}
+        run: |
+          {
+            echo "## Final $PART"
+            echo ""
+            echo "- File: $OUTPUT_NAME (${WIDTH}x${HEIGHT}, ${FPS} fps, ${DURATION_SEC}s)"
+            echo "- Artifact: final-$PART (retensi $RETENTION_DAYS hari)"
+            echo "- Isi: final, frame cek, merge.log, SRT/thumbnail bila ada"
+            echo ""
+            echo "Unduh artifact, cek frame akhir (tanpa logo/subscribe), lalu buat caption package. Artifact GitHub bukan arsip."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload artifact final
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-${{ inputs.part }}
+          path: out/final-${{ inputs.part }}
+          retention-days: ${{ inputs.retention_days }}
+          if-no-files-found: error

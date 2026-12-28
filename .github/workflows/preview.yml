@@ -1,0 +1,166 @@
+# Preview NS Story di GitHub Actions — repo publik testis12/reporender0001 (account 1).
+# Render stills 540x960 (n=8) + klip hook 540x960 (n=4) dengan VO.
+# Hasilnya artifact untuk gerbang persetujuan; final TIDAK jalan otomatis.
+name: Preview (stills + hook)
+
+"on":
+  workflow_dispatch:
+    inputs:
+      part:
+        description: "Slug part, contoh nabi-yusuf-29 (folder parts/<slug>/)"
+        required: true
+        type: string
+      runner_label:
+        description: "Runner standar repo publik (4 vCPU / 16 GB)"
+        required: true
+        default: ubuntu-latest
+        type: choice
+        options:
+          - ubuntu-latest
+      render_mode:
+        description: "cpu = SwiftShader (aman); gpu = EKSPERIMENTAL, cek baris GPU: di log"
+        required: true
+        default: cpu
+        type: choice
+        options:
+          - cpu
+          - gpu
+
+permissions:
+  contents: read
+
+concurrency:
+  group: preview-${{ inputs.part }}
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    runs-on: ${{ inputs.runner_label }}
+    timeout-minutes: 120
+    env:
+      PART: ${{ inputs.part }}
+      RUNNER_LABEL: ${{ inputs.runner_label }}
+      RENDER_MODE: ${{ inputs.render_mode }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Validasi part dan baca manifest
+        run: |
+          set -euo pipefail
+          if ! printf '%s' "$PART" | grep -Eq '^[a-z0-9-]+$'; then
+            echo "::error::part hanya boleh huruf kecil, angka, tanda hubung: $PART"
+            exit 1
+          fi
+          test -f "parts/$PART/part.json" || { echo "::error::parts/$PART/part.json tidak ada"; exit 1; }
+          node scripts/manifest-env.mjs "parts/$PART/part.json" >> "$GITHUB_ENV"
+
+      - name: Cek slug dan file bahan
+        run: |
+          set -euo pipefail
+          [ "$slug" = "$PART" ] || { echo "::error::slug manifest ($slug) != part ($PART)"; exit 1; }
+          for f in "$film" "$jadwal" "$vo"; do
+            test -f "parts/$PART/$f" || { echo "::error::file bahan hilang: parts/$PART/$f"; exit 1; }
+          done
+          echo "part $PART: ${duration_sec}s, ${total_frames} frame, hook 0-${hook_to_sec}s"
+
+      - name: Install dependensi kit
+        working-directory: kit
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: "true"
+        run: |
+          set -euo pipefail
+          if [ -f package-lock.json ]; then
+            npm ci --no-audit --no-fund
+          else
+            echo "::warning::kit/package-lock.json belum ada; memakai npm install. Commit lockfile sekali agar render reproduksibel."
+            npm install --no-audit --no-fund
+          fi
+
+      - name: Pasang font kit
+        run: bash scripts/fetch-fonts.sh
+
+      - name: Deteksi Chrome dan FFmpeg
+        run: |
+          set -euo pipefail
+          CHROME=""
+          for c in google-chrome google-chrome-stable chromium chromium-browser; do
+            if command -v "$c" >/dev/null 2>&1; then CHROME="$(command -v "$c")"; break; fi
+          done
+          [ -n "$CHROME" ] || { echo "::error::Chrome/Chromium sistem tidak ditemukan di runner ini"; exit 1; }
+          echo "CHROME_PATH=$CHROME" >> "$GITHUB_ENV"
+          if [ "$RENDER_MODE" = "gpu" ]; then
+            # EKSPERIMENTAL: flag GPU headless belum terbukti di runner ini.
+            # Bukti sebenarnya adalah baris "GPU:" di log render, bukan flag ini.
+            echo "CHROME_ARGS=--no-sandbox --enable-gpu --ignore-gpu-blocklist --use-angle=gl" >> "$GITHUB_ENV"
+          else
+            echo "CHROME_ARGS=--no-sandbox --use-angle=swiftshader --enable-unsafe-swiftshader" >> "$GITHUB_ENV"
+          fi
+          if ! command -v ffmpeg >/dev/null 2>&1 || ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+          echo "chrome: $CHROME"
+          ffmpeg -version | head -n 1
+
+      - name: Salin film ke kit
+        run: |
+          set -euo pipefail
+          cp "parts/$PART/$film" "kit/film_${PART}.js"
+          mkdir -p "out/preview-$PART/stills"
+
+      - name: Render stills 540x960 (n=8)
+        working-directory: kit
+        run: |
+          set -euo pipefail
+          node render.mjs --film="film_${PART}.js" --w=540 --h=960 --n=8 \
+            --jadwal="../parts/$PART/$jadwal" --semua \
+            --stills="$stills_csv" --out="../out/preview-$PART/stills" \
+            2>&1 | tee "../out/preview-$PART/stills.log"
+
+      - name: Render hook 540x960 (n=4) dengan VO
+        working-directory: kit
+        run: |
+          set -euo pipefail
+          node render.mjs --film="film_${PART}.js" --w=540 --h=960 --n=4 \
+            --fps="$fps" --jadwal="../parts/$PART/$jadwal" --semua \
+            --video --from=0 --to="$hook_to_sec" \
+            --audio="../parts/$PART/$vo" \
+            --out="../out/preview-$PART/preview-hook.mp4" \
+            2>&1 | tee "../out/preview-$PART/hook.log"
+
+      - name: Peringatan mode GPU
+        if: inputs.render_mode == 'gpu'
+        run: |
+          set -euo pipefail
+          if grep -Eiq 'swiftshader|llvmpipe|software rendering' "out/preview-$PART/stills.log" "out/preview-$PART/hook.log"; then
+            echo "::warning::Mode GPU diminta tetapi renderer masih SwiftShader/software. GPU TIDAK terpakai; jangan bayar runner GPU untuk hasil ini."
+            echo "> **PERINGATAN GPU:** renderer masih SwiftShader/software, GPU tidak terpakai." >> "$GITHUB_STEP_SUMMARY"
+          fi
+          grep -h '^GPU:' "out/preview-$PART/stills.log" | head -n 1 || true
+
+      - name: Ringkasan
+        run: |
+          {
+            echo "## Preview $PART"
+            echo ""
+            echo "- Runner: $RUNNER_LABEL / mode $RENDER_MODE"
+            echo "- Stills 540x960 n=8 pada detik: $stills_csv"
+            echo "- Hook: 0-${hook_to_sec}s, 540x960 n=4, dengan VO"
+            echo "- Artifact: preview-$PART (retensi 3 hari)"
+            echo ""
+            echo "Cek stills + hook + sinkron subtitle, lalu setujui sebelum menjalankan workflow Render final."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload artifact preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-${{ inputs.part }}
+          path: out/preview-${{ inputs.part }}
+          retention-days: 3
+          if-no-files-found: error

@@ -1,0 +1,173 @@
+# Benchmark satu rentang scene — repo publik testis12/reporender0001 (account 1).
+# Render rentang yang SAMA dengan yang diukur di VM, lalu bandingkan
+# detik/frame + overhead setup. Untuk mode GPU, baris "GPU:" di log adalah
+# buktinya: bila masih SwiftShader/software, GPU tidak terpakai.
+name: Benchmark satu scene
+
+"on":
+  workflow_dispatch:
+    inputs:
+      part:
+        description: "Slug part, contoh nabi-yusuf-29 (folder parts/<slug>/)"
+        required: true
+        type: string
+      runner_label:
+        description: "Runner standar repo publik (4 vCPU / 16 GB)"
+        required: true
+        default: ubuntu-latest
+        type: choice
+        options:
+          - ubuntu-latest
+      render_mode:
+        description: "cpu = SwiftShader (aman); gpu = EKSPERIMENTAL"
+        required: true
+        default: cpu
+        type: choice
+        options:
+          - cpu
+          - gpu
+      from_sec:
+        description: "Mulai rentang scene (detik)"
+        required: true
+        default: 0
+        type: number
+      to_sec:
+        description: "Akhir rentang scene (detik)"
+        required: true
+        default: 10
+        type: number
+      n:
+        description: "Sub-frame per frame (kualitas penuh = 8)"
+        required: true
+        default: 8
+        type: number
+
+permissions:
+  contents: read
+
+concurrency:
+  group: benchmark-${{ inputs.part }}-${{ inputs.runner_label }}
+  cancel-in-progress: false
+
+jobs:
+  benchmark:
+    runs-on: ${{ inputs.runner_label }}
+    timeout-minutes: 180
+    env:
+      PART: ${{ inputs.part }}
+      RUNNER_LABEL: ${{ inputs.runner_label }}
+      RENDER_MODE: ${{ inputs.render_mode }}
+      FROM_SEC: ${{ inputs.from_sec }}
+      TO_SEC: ${{ inputs.to_sec }}
+      SUBFRAMES: ${{ inputs.n }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Setup Node 22
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Validasi part, rentang, dan manifest
+        run: |
+          set -euo pipefail
+          if ! printf '%s' "$PART" | grep -Eq '^[a-z0-9-]+$'; then
+            echo "::error::part hanya boleh huruf kecil, angka, tanda hubung: $PART"; exit 1
+          fi
+          case "$SUBFRAMES" in ''|*[!0-9]*) echo "::error::n harus bilangan bulat"; exit 1;; esac
+          [ "$SUBFRAMES" -ge 1 ] && [ "$SUBFRAMES" -le 16 ] || { echo "::error::n harus 1-16"; exit 1; }
+          test -f "parts/$PART/part.json" || { echo "::error::parts/$PART/part.json tidak ada"; exit 1; }
+          node scripts/manifest-env.mjs "parts/$PART/part.json" >> "$GITHUB_ENV"
+
+      - name: Cek slug, file bahan, dan rentang
+        run: |
+          set -euo pipefail
+          [ "$slug" = "$PART" ] || { echo "::error::slug manifest ($slug) != part ($PART)"; exit 1; }
+          for f in "$film" "$jadwal"; do
+            test -f "parts/$PART/$f" || { echo "::error::file bahan hilang: parts/$PART/$f"; exit 1; }
+          done
+          awk -v a="$FROM_SEC" -v b="$TO_SEC" -v d="$duration_sec" \
+            'BEGIN { exit !(a >= 0 && b > a && b <= d) }' \
+            || { echo "::error::rentang harus 0 <= from_sec < to_sec <= duration_sec ($duration_sec)"; exit 1; }
+
+      - name: Install dependensi kit
+        working-directory: kit
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: "true"
+        run: |
+          set -euo pipefail
+          if [ -f package-lock.json ]; then
+            npm ci --no-audit --no-fund
+          else
+            echo "::warning::kit/package-lock.json belum ada; memakai npm install. Commit lockfile sekali agar render reproduksibel."
+            npm install --no-audit --no-fund
+          fi
+
+      - name: Pasang font kit
+        run: bash scripts/fetch-fonts.sh
+
+      - name: Deteksi Chrome dan FFmpeg
+        run: |
+          set -euo pipefail
+          CHROME=""
+          for c in google-chrome google-chrome-stable chromium chromium-browser; do
+            if command -v "$c" >/dev/null 2>&1; then CHROME="$(command -v "$c")"; break; fi
+          done
+          [ -n "$CHROME" ] || { echo "::error::Chrome/Chromium sistem tidak ditemukan di runner ini"; exit 1; }
+          echo "CHROME_PATH=$CHROME" >> "$GITHUB_ENV"
+          if [ "$RENDER_MODE" = "gpu" ]; then
+            # EKSPERIMENTAL: flag GPU headless belum terbukti; bukti = baris GPU: di log.
+            echo "CHROME_ARGS=--no-sandbox --enable-gpu --ignore-gpu-blocklist --use-angle=gl" >> "$GITHUB_ENV"
+          else
+            echo "CHROME_ARGS=--no-sandbox --use-angle=swiftshader --enable-unsafe-swiftshader" >> "$GITHUB_ENV"
+          fi
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+          echo "chrome: $CHROME"
+
+      - name: Render rentang benchmark dan ukur
+        working-directory: kit
+        run: |
+          set -euo pipefail
+          cp "../parts/$PART/$film" "film_${PART}.js"
+          mkdir -p ../out/benchmark
+          MULAI="$(date +%s)"
+          node render.mjs --film="film_${PART}.js" --w="$width" --h="$height" \
+            --n="$SUBFRAMES" --fps="$fps" \
+            --jadwal="../parts/$PART/$jadwal" --semua \
+            --video --from="$FROM_SEC" --to="$TO_SEC" \
+            --out="../out/benchmark/segment.mp4" \
+            2>&1 | tee ../out/benchmark/benchmark.log
+          SELESAI="$(date +%s)"
+          LAMA=$((SELESAI - MULAI))
+          FRAME="$(awk -v a="$FROM_SEC" -v b="$TO_SEC" -v f="$fps" 'BEGIN { printf "%d", (b - a) * f + 0.5 }')"
+          PER_FRAME="$(awk -v l="$LAMA" -v f="$FRAME" 'BEGIN { printf "%.3f", (f > 0 ? l / f : 0) }')"
+          GPU_LINE="$(grep -h '^GPU:' ../out/benchmark/benchmark.log | head -n 1 || echo 'GPU: (tidak ada di log)')"
+          echo "benchmark: ${LAMA}s untuk ${FRAME} frame = ${PER_FRAME} detik/frame"
+          echo "$GPU_LINE"
+          if [ "$RENDER_MODE" = "gpu" ] && grep -Eiq 'swiftshader|llvmpipe|software rendering' ../out/benchmark/benchmark.log; then
+            echo "::warning::Mode GPU diminta tetapi renderer masih SwiftShader/software. GPU TIDAK terpakai; hasil ini bukan benchmark GPU."
+          fi
+          {
+            echo "## Benchmark $PART"
+            echo ""
+            echo "| Ukuran | Nilai |"
+            echo "|---|---|"
+            echo "| Runner / mode | $RUNNER_LABEL / $RENDER_MODE |"
+            echo "| Rentang | ${FROM_SEC}s-${TO_SEC}s, ${width}x${height}, n=$SUBFRAMES |"
+            echo "| Frame | $FRAME |"
+            echo "| Waktu render | ${LAMA} detik |"
+            echo "| Detik/frame | $PER_FRAME |"
+            echo "| Renderer | $GPU_LINE |"
+            echo ""
+            echo "Overhead setup (checkout + install) tidak termasuk waktu render di atas; lihat durasi job utuh untuk biaya runner."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload artifact benchmark
+        uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-${{ inputs.part }}
+          path: out/benchmark
+          retention-days: 1
+          if-no-files-found: error
