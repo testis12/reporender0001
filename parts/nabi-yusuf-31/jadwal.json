@@ -1,0 +1,773 @@
+{
+ "durasi": 68.17,
+ "adegan": [
+  {
+   "mulai": 0.0,
+   "selesai": 4.959,
+   "durasi": 4.959,
+   "ucapan": "Raja Mesir bermimpi melihat *tujuh sapi gemuk* dimakan *tujuh sapi kurus*.",
+   "kata": [
+    [
+     "raja",
+     0.0
+    ],
+    [
+     "mesir",
+     0.381
+    ],
+    [
+     "bermimpi",
+     0.762
+    ],
+    [
+     "melihat",
+     1.333
+    ],
+    [
+     "tujuh",
+     1.905
+    ],
+    [
+     "sapi",
+     2.286
+    ],
+    [
+     "gemuk",
+     2.667
+    ],
+    [
+     "dimakan",
+     3.048
+    ],
+    [
+     "tujuh",
+     3.619
+    ],
+    [
+     "sapi",
+     4.0
+    ],
+    [
+     "kurus",
+     4.381
+    ]
+   ]
+  },
+  {
+   "mulai": 4.959,
+   "selesai": 9.664,
+   "durasi": 4.705,
+   "ucapan": "Ia juga melihat *tujuh bulir gandum hijau* dan tujuh bulir lainnya yang *kering*.",
+   "kata": [
+    [
+     "ia",
+     0.0
+    ],
+    [
+     "juga",
+     0.198
+    ],
+    [
+     "melihat",
+     0.533
+    ],
+    [
+     "tujuh",
+     1.036
+    ],
+    [
+     "bulir",
+     1.371
+    ],
+    [
+     "gandum",
+     1.706
+    ],
+    [
+     "hijau",
+     2.041
+    ],
+    [
+     "dan",
+     2.376
+    ],
+    [
+     "tujuh",
+     2.544
+    ],
+    [
+     "bulir",
+     2.879
+    ],
+    [
+     "lainnya",
+     3.215
+    ],
+    [
+     "yang",
+     3.55
+    ],
+    [
+     "kering",
+     3.717
+    ]
+   ]
+  },
+  {
+   "mulai": 9.664,
+   "selesai": 12.362,
+   "durasi": 2.698,
+   "ucapan": "Raja mengumpulkan para *penafsir mimpi* istana.",
+   "kata": [
+    [
+     "raja",
+     0.0
+    ],
+    [
+     "mengumpulkan",
+     0.299
+    ],
+    [
+     "para",
+     0.836
+    ],
+    [
+     "penafsir",
+     1.104
+    ],
+    [
+     "mimpi",
+     1.507
+    ],
+    [
+     "istana",
+     1.775
+    ]
+   ]
+  },
+  {
+   "mulai": 12.362,
+   "selesai": 14.722,
+   "durasi": 2.36,
+   "ucapan": "*Tafsirkan mimpiku* ini jika kalian bisa.",
+   "kata": [
+    [
+     "tafsirkan",
+     0.0
+    ],
+    [
+     "mimpiku",
+     0.436
+    ],
+    [
+     "ini",
+     0.843
+    ],
+    [
+     "jika",
+     1.114
+    ],
+    [
+     "kalian",
+     1.385
+    ],
+    [
+     "bisa",
+     1.656
+    ]
+   ]
+  },
+  {
+   "mulai": 14.722,
+   "selesai": 18.182,
+   "durasi": 3.46,
+   "ucapan": "Mereka menjawab, itu hanya *mimpi kosong* yang kacau. Kami *tidak ahli* menafsirkan mimpi seperti itu.",
+   "kata": [
+    [
+     "mereka",
+     0.0
+    ],
+    [
+     "menjawab",
+     0.257
+    ],
+    [
+     "itu",
+     0.686
+    ],
+    [
+     "hanya",
+     0.838
+    ],
+    [
+     "mimpi",
+     0.989
+    ],
+    [
+     "kosong",
+     1.141
+    ],
+    [
+     "yang",
+     1.292
+    ],
+    [
+     "kacau",
+     1.668
+    ],
+    [
+     "kami",
+     1.82
+    ],
+    [
+     "tidak",
+     1.971
+    ],
+    [
+     "ahli",
+     2.123
+    ],
+    [
+     "menafsirkan",
+     2.274
+    ],
+    [
+     "mimpi",
+     2.577
+    ],
+    [
+     "seperti",
+     2.729
+    ],
+    [
+     "itu",
+     2.956
+    ]
+   ]
+  },
+  {
+   "mulai": 18.182,
+   "selesai": 21.069,
+   "durasi": 2.887,
+   "ucapan": "Saat itulah *pelayan raja* yang dulu dipenjara bersama Yusuf *teringat*.",
+   "kata": [
+    [
+     "saat",
+     0.0
+    ],
+    [
+     "itulah",
+     0.123
+    ],
+    [
+     "pelayan",
+     0.403
+    ],
+    [
+     "raja",
+     0.683
+    ],
+    [
+     "yang",
+     0.87
+    ],
+    [
+     "dulu",
+     0.963
+    ],
+    [
+     "dipenjara",
+     1.15
+    ],
+    [
+     "bersama",
+     1.523
+    ],
+    [
+     "yusuf",
+     1.803
+    ],
+    [
+     "teringat",
+     1.989
+    ]
+   ]
+  },
+  {
+   "mulai": 21.069,
+   "selesai": 24.976,
+   "durasi": 3.907,
+   "ucapan": "*Aku tahu* orang yang bisa menafsirkannya. Yusuf di *penjara*.",
+   "kata": [
+    [
+     "aku",
+     0.0
+    ],
+    [
+     "tahu",
+     0.382
+    ],
+    [
+     "orang",
+     0.734
+    ],
+    [
+     "yang",
+     1.274
+    ],
+    [
+     "bisa",
+     1.45
+    ],
+    [
+     "menafsirkannya",
+     1.802
+    ],
+    [
+     "yusuf",
+     2.681
+    ],
+    [
+     "di",
+     3.033
+    ],
+    [
+     "penjara",
+     3.208
+    ]
+   ]
+  },
+  {
+   "mulai": 24.976,
+   "selesai": 29.933,
+   "durasi": 4.957,
+   "ucapan": "Utusan raja datang ke penjara. Tapi Yusuf *tidak langsung* minta bebas.",
+   "kata": [
+    [
+     "utusan",
+     0.0
+    ],
+    [
+     "raja",
+     0.82
+    ],
+    [
+     "datang",
+     1.083
+    ],
+    [
+     "ke",
+     1.346
+    ],
+    [
+     "penjara",
+     1.477
+    ],
+    [
+     "tapi",
+     1.872
+    ],
+    [
+     "yusuf",
+     2.135
+    ],
+    [
+     "tidak",
+     2.856
+    ],
+    [
+     "langsung",
+     3.119
+    ],
+    [
+     "minta",
+     3.59
+    ],
+    [
+     "bebas",
+     3.853
+    ]
+   ]
+  },
+  {
+   "mulai": 29.933,
+   "selesai": 36.348,
+   "durasi": 6.415,
+   "ucapan": "Ia langsung *menafsirkan* mimpi itu. Kalian akan bercocok tanam *tujuh tahun* seperti biasa.",
+   "kata": [
+    [
+     "ia",
+     0.0
+    ],
+    [
+     "langsung",
+     0.189
+    ],
+    [
+     "menafsirkan",
+     0.508
+    ],
+    [
+     "mimpi",
+     1.144
+    ],
+    [
+     "itu",
+     2.016
+    ],
+    [
+     "kalian",
+     2.334
+    ],
+    [
+     "akan",
+     2.653
+    ],
+    [
+     "bercocok",
+     2.971
+    ],
+    [
+     "tanam",
+     3.449
+    ],
+    [
+     "tujuh",
+     4.058
+    ],
+    [
+     "tahun",
+     4.376
+    ],
+    [
+     "seperti",
+     4.695
+    ],
+    [
+     "biasa",
+     5.172
+    ]
+   ]
+  },
+  {
+   "mulai": 36.348,
+   "selesai": 39.263,
+   "durasi": 2.915,
+   "ucapan": "Simpanlah hasil panen *di bulirnya*, kecuali sedikit untuk dimakan.",
+   "kata": [
+    [
+     "simpanlah",
+     0.0
+    ],
+    [
+     "hasil",
+     0.355
+    ],
+    [
+     "panen",
+     0.572
+    ],
+    [
+     "di",
+     0.789
+    ],
+    [
+     "bulirnya",
+     0.898
+    ],
+    [
+     "kecuali",
+     1.223
+    ],
+    [
+     "sedikit",
+     1.549
+    ],
+    [
+     "untuk",
+     1.874
+    ],
+    [
+     "dimakan",
+     2.091
+    ]
+   ]
+  },
+  {
+   "mulai": 39.263,
+   "selesai": 43.377,
+   "durasi": 4.114,
+   "ucapan": "Setelah itu datang *tujuh tahun paceklik* yang sangat berat, yang menghabiskan simpanan kalian.",
+   "kata": [
+    [
+     "setelah",
+     0.0
+    ],
+    [
+     "itu",
+     0.34
+    ],
+    [
+     "datang",
+     0.547
+    ],
+    [
+     "tujuh",
+     0.753
+    ],
+    [
+     "tahun",
+     0.96
+    ],
+    [
+     "paceklik",
+     1.167
+    ],
+    [
+     "yang",
+     1.477
+    ],
+    [
+     "sangat",
+     1.58
+    ],
+    [
+     "berat",
+     1.986
+    ],
+    [
+     "yang",
+     2.193
+    ],
+    [
+     "menghabiskan",
+     2.296
+    ],
+    [
+     "simpanan",
+     2.709
+    ],
+    [
+     "kalian",
+     3.019
+    ]
+   ]
+  },
+  {
+   "mulai": 43.377,
+   "selesai": 49.92,
+   "durasi": 6.543,
+   "ucapan": "Setelah paceklik itu, datang tahun di mana manusia diberi *hujan* dan *memeras anggur*.",
+   "kata": [
+    [
+     "setelah",
+     0.0
+    ],
+    [
+     "paceklik",
+     0.559
+    ],
+    [
+     "itu",
+     1.088
+    ],
+    [
+     "datang",
+     1.44
+    ],
+    [
+     "tahun",
+     1.793
+    ],
+    [
+     "di",
+     2.145
+    ],
+    [
+     "mana",
+     2.321
+    ],
+    [
+     "manusia",
+     2.921
+    ],
+    [
+     "diberi",
+     3.45
+    ],
+    [
+     "hujan",
+     3.978
+    ],
+    [
+     "dan",
+     4.811
+    ],
+    [
+     "memeras",
+     5.386
+    ],
+    [
+     "anggur",
+     5.915
+    ]
+   ]
+  },
+  {
+   "mulai": 49.92,
+   "selesai": 57.624,
+   "durasi": 7.704,
+   "ucapan": "Raja terkesan, *bawakan Yusuf* kepadaku. Tapi Yusuf *menolak keluar* begitu saja.",
+   "kata": [
+    [
+     "raja",
+     0.0
+    ],
+    [
+     "terkesan",
+     0.387
+    ],
+    [
+     "bawakan",
+     0.923
+    ],
+    [
+     "yusuf",
+     1.458
+    ],
+    [
+     "kepadaku",
+     1.815
+    ],
+    [
+     "tapi",
+     2.529
+    ],
+    [
+     "yusuf",
+     2.886
+    ],
+    [
+     "menolak",
+     4.337
+    ],
+    [
+     "keluar",
+     4.873
+    ],
+    [
+     "begitu",
+     5.759
+    ],
+    [
+     "saja",
+     6.294
+    ]
+   ]
+  },
+  {
+   "mulai": 57.624,
+   "selesai": 62.126,
+   "durasi": 4.502,
+   "ucapan": "Ia berkata, tanyakan dulu kepada raja, bagaimana kabar *wanita-wanita* yang melukai tangan mereka itu.",
+   "kata": [
+    [
+     "ia",
+     0.0
+    ],
+    [
+     "berkata",
+     0.122
+    ],
+    [
+     "tanyakan",
+     0.399
+    ],
+    [
+     "dulu",
+     0.676
+    ],
+    [
+     "kepada",
+     0.86
+    ],
+    [
+     "raja",
+     1.137
+    ],
+    [
+     "bagaimana",
+     1.322
+    ],
+    [
+     "kabar",
+     2.171
+    ],
+    [
+     "wanitawanita",
+     2.356
+    ],
+    [
+     "yang",
+     3.27
+    ],
+    [
+     "melukai",
+     3.362
+    ],
+    [
+     "tangan",
+     3.639
+    ],
+    [
+     "mereka",
+     3.823
+    ],
+    [
+     "itu",
+     4.1
+    ]
+   ]
+  },
+  {
+   "mulai": 62.126,
+   "selesai": 68.17,
+   "durasi": 6.044,
+   "ucapan": "Yusuf ingin *namanya bersih* dulu. Lanjut *part 32*.",
+   "kata": [
+    [
+     "yusuf",
+     0.0
+    ],
+    [
+     "ingin",
+     0.547
+    ],
+    [
+     "namanya",
+     1.064
+    ],
+    [
+     "bersih",
+     1.839
+    ],
+    [
+     "dulu",
+     2.356
+    ],
+    [
+     "lanjut",
+     2.872
+    ],
+    [
+     "part",
+     3.97
+    ],
+    [
+     "32",
+     4.228
+    ]
+   ]
+  }
+ ]
+}
