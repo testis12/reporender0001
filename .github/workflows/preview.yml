@@ -60,6 +60,14 @@ jobs:
           test -f "parts/$PART/part.json" || { echo "::error::parts/$PART/part.json tidak ada"; exit 1; }
           node scripts/manifest-env.mjs "parts/$PART/part.json" >> "$GITHUB_ENV"
 
+      - name: Decode VO base64 (bila ada)
+        run: |
+          set -euo pipefail
+          if [ -f "parts/$PART/$vo.b64" ]; then
+            base64 -d "parts/$PART/$vo.b64" > "parts/$PART/$vo"
+            echo "VO didecode dari parts/$PART/$vo.b64 -> parts/$PART/$vo"
+          fi
+
       - name: Cek slug dan file bahan
         run: |
           set -euo pipefail
