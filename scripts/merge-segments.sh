@@ -19,7 +19,8 @@ FPS="${7:-30}"
 command -v ffmpeg >/dev/null || { echo "ffmpeg tidak ditemukan" >&2; exit 1; }
 command -v ffprobe >/dev/null || { echo "ffprobe tidak ditemukan" >&2; exit 1; }
 
-mapfile -t SEGMEN < <(find "$SEG_DIR" -maxdepth 1 -name 'segment-*.mp4' | LC_ALL=C sort)
+# Rekursif: artifact segmen bisa mendarat bersarang (segments/segments/*.mp4).
+mapfile -t SEGMEN < <(find "$SEG_DIR" -name 'segment-*.mp4' | LC_ALL=C sort)
 [ "${#SEGMEN[@]}" -ge 1 ] || { echo "tidak ada segment-*.mp4 di $SEG_DIR" >&2; exit 1; }
 echo "menggabung ${#SEGMEN[@]} segmen:"
 printf '  %s\n' "${SEGMEN[@]}"
