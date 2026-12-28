@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>film</title><link rel="icon" href="data:,">
+<script type="importmap">
+{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }
+</script>
+<style>html, body { margin: 0; background: #000; } #stage { display: block; }</style>
+</head><body>
+<canvas id="stage"></canvas>
+<script type="module">
+// Open this page in a browser to scrub the film: ?t=2.5 shows one frame, ?play=1 plays it (preview quality).
+const q = new URLSearchParams(location.search);
+// ?w=1000&h=1000 ukuran kanvas, ?film=film_tambang.js file adegan, ?jadwal=out/x_jadwal.json&adegan=3 jadwal VO (render.mjs memasangnya sendiri)
+const W = +q.get('w') || 1920, H = +q.get('h') || 1080, stage = document.getElementById('stage');
+stage.width = W; stage.height = H; stage.style.width = W + 'px'; stage.style.height = H + 'px';
+if (q.has('jadwal') && !window.JADWAL && !window.JADWAL_SEMUA) { const j = await (await fetch(q.get('jadwal'))).json(); if (q.has('semua')) window.JADWAL_SEMUA = j; else window.JADWAL = j.adegan ? j.adegan[(+q.get('adegan') || 1) - 1] : j; }
+const filmFile = q.get('film') || 'film.js';
+if (!/^[\w.-]+\.js$/.test(filmFile)) throw new Error('nama film tidak valid');
+await import('./' + filmFile);
+window.__ready = true;
+if (!q.has('render')) {
+  if (q.has('play')) { const t0 = performance.now(); const loop = () => { window.renderAt(((performance.now() - t0) / 1000) % window.total, 1); requestAnimationFrame(loop); }; loop(); }
+  else window.renderAt(parseFloat(q.get('t') || '2'), parseInt(q.get('n') || '16'));
+}
+</script>
+</body></html>

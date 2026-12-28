@@ -1,0 +1,30 @@
+{
+  "check_times_sec": [
+    1,
+    20,
+    40,
+    60,
+    69.5
+  ],
+  "duration_sec": 70.4,
+  "film": "film.js",
+  "fps": 30,
+  "height": 1920,
+  "hook_to_sec": 8,
+  "jadwal": "jadwal.json",
+  "output_name": "2026-12-28_contoh-part_v01.mp4",
+  "slug": "contoh-part",
+  "srt": "final.srt",
+  "stills_sec": [
+    1.5,
+    12,
+    25,
+    38,
+    52,
+    66
+  ],
+  "thumbnail": "thumbnail.jpg",
+  "total_frames": 2112,
+  "vo": "vo.mp3",
+  "width": 1080
+}
