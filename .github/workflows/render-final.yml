@@ -262,14 +262,17 @@ jobs:
           set -euo pipefail
           if ! command -v ffmpeg >/dev/null 2>&1 || ! command -v ffprobe >/dev/null 2>&1; then
             sudo apt-get update
-            sudo apt-get install -y ffmpeg
+            sudo apt-get install -y --no-install-recommends ffmpeg
           fi
 
+      # Artifact segmen berisi path bersarang segments/segment-*.mp4 dan
+      # logs/segment-*.log (least-common-ancestor out/ saat upload), jadi
+      # download ke out/ agar mendarat di out/segments/segment-*.mp4.
       - name: Download semua segmen
         uses: actions/download-artifact@v5
         with:
           pattern: segment-${{ inputs.part }}-*
-          path: out/segments
+          path: out
           merge-multiple: true
 
       - name: Decode VO base64 (bila ada)
@@ -283,7 +286,7 @@ jobs:
       - name: Gabung segmen dan pasang VO
         run: |
           set -euo pipefail
-          JUMLAH="$(find out/segments -maxdepth 1 -name 'segment-*.mp4' | wc -l)"
+          JUMLAH="$(find out/segments -name 'segment-*.mp4' | wc -l)"
           echo "segmen ditemukan: $JUMLAH dari $SHARDS shard"
           [ "$JUMLAH" -eq "$SHARDS" ] || { echo "::error::jumlah segmen tidak cocok, merge dibatalkan"; exit 1; }
           mkdir -p "out/final-$PART"
