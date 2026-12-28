@@ -1,0 +1,17 @@
+# Dependensi dan hasil render lokal tidak masuk repo
+node_modules/
+kit/node_modules/
+out/
+segments/
+*.log
+
+# Rahasia tidak pernah masuk repo
+.env
+.env.*
+!.env.example
+
+# Font dipasang workflow di runner, film part disalin ke kit saat render
+kit/fonts/*.ttf
+kit/fonts/*.otf
+kit/film_*.js
+!kit/film_preview_kantor.js
