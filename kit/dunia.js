@@ -172,8 +172,11 @@ export function film(def) {
   function judul(c, A, lt) {
     if (!A.d.judul) return;
     const age = lt - 0.08; if (age < 0) return;
-    const baris = A.d.judul.split('|').map(tokens), px = (POTRET ? 64 : 70) * U, x0 = W * 0.06, y0 = H * (POTRET ? 0.105 : 0.16);
-    const s = 1 + 0.22 * (1 - backOut(clamp(age / 0.3))), al = clamp(age / 0.08);
+    const baris = A.d.judul.split('|').map(tokens), x0 = W * 0.06, y0 = H * (POTRET ? 0.105 : 0.16);
+    let px = (POTRET ? 64 : 70) * U;   // auto-fit: perkecil font bila baris terpanjang melewati zona aman (banner tidak boleh terpotong tepi)
+    const wMaks = Math.max(...baris.map((b) => ukurBaris(c, b, px))), batas = W * 0.88;
+    if (wMaks > batas) px *= batas / wMaks;
+    const s = 1 + 0.10 * (1 - backOut(clamp(age / 0.3))), al = clamp(age / 0.08);
     c.save(); c.globalAlpha = al; c.translate(x0, y0); c.scale(s, s); c.translate(-x0, -y0);
     baris.forEach((b, i) => gambarTeksBertanda(c, b, x0, y0 + i * px * 1.18, px));
     c.restore();
