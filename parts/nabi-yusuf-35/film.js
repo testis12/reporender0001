@@ -648,7 +648,7 @@ export default film({
             t.lengan.forEach((a, s) => { a.rotation.z = (s ? 1 : -1) * 0.42; });
             goyang(t, lt + i * 0.7, 0.032, 2.0);
           });
-          set.bendera.rotation.z = 0.06 * Math.sin(lt * 2.6);
+          set.bendera.m.rotation.z = 0.06 * Math.sin(lt * 2.6); set.bendera.o.rotation.z = set.bendera.m.rotation.z;
           set.kurmas.forEach((k, i) => { k.rotation.z = 0.04 * Math.sin(lt * 1.7 + i * 2); });
         } };
       } },
@@ -847,7 +847,7 @@ export default film({
           u1.kaki.forEach((k, i) => { k.rotation.z = 0.18 * Math.sin(lt * 3.6 + (i % 2) * Math.PI) * siap; });
           u1.kepala.rotation.z = 0.07 * Math.sin(lt * 2.3);
           u1.ekor.rotation.z = 0.3 * Math.sin(lt * 4.1);
-          set.bendera.rotation.z = 0.06 * Math.sin(lt * 2.6);
+          set.bendera.m.rotation.z = 0.06 * Math.sin(lt * 2.6); set.bendera.o.rotation.z = set.bendera.m.rotation.z;
         } };
       } },
     // 15 · KEMBALI KETIGA KALINYA — Yusuf akan membuka jati dirinya (cahaya membesar, belum dibocorkan)
