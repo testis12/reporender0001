@@ -1,0 +1,517 @@
+{
+ "durasi": 50.3,
+ "adegan": [
+  {
+   "mulai": 0.0,
+   "selesai": 5.124,
+   "durasi": 5.124,
+   "ucapan": "Seorang ibu *membuang bayinya* sendiri ke *sungai* demi menyelamatkannya.",
+   "kata": [
+    [
+     "seorang",
+     0.0
+    ],
+    [
+     "ibu",
+     0.337
+    ],
+    [
+     "membuang",
+     0.673
+    ],
+    [
+     "bayinya",
+     1.01
+    ],
+    [
+     "sendiri",
+     1.515
+    ],
+    [
+     "ke",
+     2.02
+    ],
+    [
+     "sungai",
+     2.188
+    ],
+    [
+     "demi",
+     2.525
+    ],
+    [
+     "menyelamatkannya",
+     3.318
+    ]
+   ]
+  },
+  {
+   "mulai": 5.124,
+   "selesai": 9.578,
+   "durasi": 4.454,
+   "ucapan": "*Bani Israel* tinggal di Mesir. Tapi Fir'aun *menindas* mereka.",
+   "kata": [
+    [
+     "bani",
+     0.0
+    ],
+    [
+     "israel",
+     0.372
+    ],
+    [
+     "tinggal",
+     0.713
+    ],
+    [
+     "di",
+     1.054
+    ],
+    [
+     "mesir",
+     1.225
+    ],
+    [
+     "tapi",
+     1.566
+    ],
+    [
+     "firaun",
+     2.456
+    ],
+    [
+     "menindas",
+     2.797
+    ],
+    [
+     "mereka",
+     3.309
+    ]
+   ]
+  },
+  {
+   "mulai": 9.578,
+   "selesai": 15.367,
+   "durasi": 5.789,
+   "ucapan": "Fir'aun *bermimpi* ada *anak laki-laki* Bani Israel yang akan *menghancurkan kekuasaannya*.",
+   "kata": [
+    [
+     "firaun",
+     0.0
+    ],
+    [
+     "bermimpi",
+     0.381
+    ],
+    [
+     "ada",
+     0.907
+    ],
+    [
+     "anak",
+     1.258
+    ],
+    [
+     "lakilaki",
+     1.609
+    ],
+    [
+     "bani",
+     2.31
+    ],
+    [
+     "israel",
+     2.661
+    ],
+    [
+     "yang",
+     3.012
+    ],
+    [
+     "akan",
+     3.187
+    ],
+    [
+     "menghancurkan",
+     3.538
+    ],
+    [
+     "kekuasaannya",
+     4.24
+    ]
+   ]
+  },
+  {
+   "mulai": 15.367,
+   "selesai": 19.459,
+   "durasi": 4.092,
+   "ucapan": "Fir'aun pun *memerintahkan* semua *bayi laki-laki* Bani Israel *dibunuh*.",
+   "kata": [
+    [
+     "firaun",
+     0.0
+    ],
+    [
+     "pun",
+     0.34
+    ],
+    [
+     "memerintahkan",
+     0.494
+    ],
+    [
+     "semua",
+     1.268
+    ],
+    [
+     "bayi",
+     1.578
+    ],
+    [
+     "lakilaki",
+     1.887
+    ],
+    [
+     "bani",
+     2.507
+    ],
+    [
+     "israel",
+     2.816
+    ],
+    [
+     "dibunuh",
+     3.126
+    ]
+   ]
+  },
+  {
+   "mulai": 19.459,
+   "selesai": 23.769,
+   "durasi": 4.31,
+   "ucapan": "Saat itu *lahirlah Musa*. Ibunya *sangat ketakutan*.",
+   "kata": [
+    [
+     "saat",
+     0.0
+    ],
+    [
+     "itu",
+     0.213
+    ],
+    [
+     "lahirlah",
+     0.578
+    ],
+    [
+     "musa",
+     1.126
+    ],
+    [
+     "ibunya",
+     1.492
+    ],
+    [
+     "sangat",
+     2.598
+    ],
+    [
+     "ketakutan",
+     2.964
+    ]
+   ]
+  },
+  {
+   "mulai": 23.769,
+   "selesai": 25.923,
+   "durasi": 2.154,
+   "ucapan": "*Allah mewahyukan* kepadanya.",
+   "kata": [
+    [
+     "allah",
+     0.0
+    ],
+    [
+     "mewahyukan",
+     0.318
+    ],
+    [
+     "kepadanya",
+     0.894
+    ]
+   ]
+  },
+  {
+   "mulai": 25.923,
+   "selesai": 30.932,
+   "durasi": 5.009,
+   "ucapan": "*Susuilah dia*. Jika engkau khawatir, *hanyutkanlah dia* ke sungai.",
+   "kata": [
+    [
+     "susuilah",
+     0.0
+    ],
+    [
+     "dia",
+     0.519
+    ],
+    [
+     "jika",
+     0.682
+    ],
+    [
+     "engkau",
+     1.714
+    ],
+    [
+     "khawatir",
+     2.04
+    ],
+    [
+     "hanyutkanlah",
+     2.529
+    ],
+    [
+     "dia",
+     3.521
+    ],
+    [
+     "ke",
+     3.684
+    ],
+    [
+     "sungai",
+     3.847
+    ]
+   ]
+  },
+  {
+   "mulai": 30.932,
+   "selesai": 35.627,
+   "durasi": 4.695,
+   "ucapan": "*Jangan takut* dan *jangan bersedih*. *Kami akan mengembalikannya* kepadamu.",
+   "kata": [
+    [
+     "jangan",
+     0.0
+    ],
+    [
+     "takut",
+     0.312
+    ],
+    [
+     "dan",
+     0.594
+    ],
+    [
+     "jangan",
+     0.734
+    ],
+    [
+     "bersedih",
+     1.016
+    ],
+    [
+     "kami",
+     1.439
+    ],
+    [
+     "akan",
+     2.344
+    ],
+    [
+     "mengembalikannya",
+     2.626
+    ],
+    [
+     "kepadamu",
+     3.471
+    ]
+   ]
+  },
+  {
+   "mulai": 35.627,
+   "selesai": 37.866,
+   "durasi": 2.239,
+   "ucapan": "Ibu Musa *meletakkan bayinya* di peti",
+   "kata": [
+    [
+     "ibu",
+     0.0
+    ],
+    [
+     "musa",
+     0.315
+    ],
+    [
+     "meletakkan",
+     0.599
+    ],
+    [
+     "bayinya",
+     1.168
+    ],
+    [
+     "di",
+     1.594
+    ],
+    [
+     "peti",
+     1.736
+    ]
+   ]
+  },
+  {
+   "mulai": 37.866,
+   "selesai": 40.332,
+   "durasi": 2.466,
+   "ucapan": "lalu *menghanyutkannya* ke *sungai Nil*.",
+   "kata": [
+    [
+     "lalu",
+     0.0
+    ],
+    [
+     "menghanyutkannya",
+     0.341
+    ],
+    [
+     "ke",
+     1.119
+    ],
+    [
+     "sungai",
+     1.274
+    ],
+    [
+     "nil",
+     1.586
+    ]
+   ]
+  },
+  {
+   "mulai": 40.332,
+   "selesai": 43.015,
+   "durasi": 2.683,
+   "ucapan": "*Kakak Musa* mengikuti peti itu *dari jauh*.",
+   "kata": [
+    [
+     "kakak",
+     0.0
+    ],
+    [
+     "musa",
+     0.297
+    ],
+    [
+     "mengikuti",
+     0.564
+    ],
+    [
+     "peti",
+     1.098
+    ],
+    [
+     "itu",
+     1.365
+    ],
+    [
+     "dari",
+     1.632
+    ],
+    [
+     "jauh",
+     1.899
+    ]
+   ]
+  },
+  {
+   "mulai": 43.015,
+   "selesai": 46.135,
+   "durasi": 3.12,
+   "ucapan": "Peti itu *terbawa arus* sampai ke *istana Fir'aun*.",
+   "kata": [
+    [
+     "peti",
+     0.0
+    ],
+    [
+     "itu",
+     0.322
+    ],
+    [
+     "terbawa",
+     0.614
+    ],
+    [
+     "arus",
+     1.052
+    ],
+    [
+     "sampai",
+     1.344
+    ],
+    [
+     "ke",
+     1.636
+    ],
+    [
+     "istana",
+     1.783
+    ],
+    [
+     "firaun",
+     2.221
+    ]
+   ]
+  },
+  {
+   "mulai": 46.135,
+   "selesai": 48.438,
+   "durasi": 2.303,
+   "ucapan": "Dan *ditemukan* oleh *istri Fir'aun*.",
+   "kata": [
+    [
+     "dan",
+     0.0
+    ],
+    [
+     "ditemukan",
+     0.181
+    ],
+    [
+     "oleh",
+     0.782
+    ],
+    [
+     "istri",
+     1.082
+    ],
+    [
+     "firaun",
+     1.383
+    ]
+   ]
+  },
+  {
+   "mulai": 48.438,
+   "selesai": 50.3,
+   "durasi": 1.862,
+   "ucapan": "Lanjut *part 39*.",
+   "kata": [
+    [
+     "lanjut",
+     0.0
+    ],
+    [
+     "part",
+     0.293
+    ],
+    [
+     "39",
+     0.424
+    ]
+   ]
+  }
+ ]
+}
