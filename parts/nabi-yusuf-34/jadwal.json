@@ -1,0 +1,665 @@
+{
+ "durasi": 70.72,
+ "adegan": [
+  {
+   "mulai": 0.0,
+   "selesai": 4.983,
+   "durasi": 4.983,
+   "ucapan": "Adik Yusuf dituduh *mencuri piala raja* dan *ditahan* di Mesir.",
+   "kata": [
+    [
+     "adik",
+     0.0
+    ],
+    [
+     "yusuf",
+     0.327
+    ],
+    [
+     "dituduh",
+     0.655
+    ],
+    [
+     "mencuri",
+     1.146
+    ],
+    [
+     "piala",
+     1.637
+    ],
+    [
+     "raja",
+     1.964
+    ],
+    [
+     "dan",
+     2.604
+    ],
+    [
+     "ditahan",
+     2.768
+    ],
+    [
+     "di",
+     3.259
+    ],
+    [
+     "mesir",
+     3.423
+    ]
+   ]
+  },
+  {
+   "mulai": 4.983,
+   "selesai": 8.095,
+   "durasi": 3.112,
+   "ucapan": "Bunyamin akhirnya datang bersama *saudara-saudaranya*.",
+   "kata": [
+    [
+     "bunyamin",
+     0.0
+    ],
+    [
+     "akhirnya",
+     0.436
+    ],
+    [
+     "datang",
+     0.842
+    ],
+    [
+     "bersama",
+     1.113
+    ],
+    [
+     "saudarasaudaranya",
+     1.519
+    ]
+   ]
+  },
+  {
+   "mulai": 8.095,
+   "selesai": 10.479,
+   "durasi": 2.384,
+   "ucapan": "Yusuf *menyambut* mereka dengan baik.",
+   "kata": [
+    [
+     "yusuf",
+     0.0
+    ],
+    [
+     "menyambut",
+     0.326
+    ],
+    [
+     "mereka",
+     0.769
+    ],
+    [
+     "dengan",
+     1.212
+    ],
+    [
+     "baik",
+     1.508
+    ]
+   ]
+  },
+  {
+   "mulai": 10.479,
+   "selesai": 16.814,
+   "durasi": 6.335,
+   "ucapan": "Diam-diam, Yusuf berkata kepada Bunyamin, *Sesungguhnya, aku ini adalah saudaramu Yusuf*.",
+   "kata": [
+    [
+     "diamdiam",
+     0.0
+    ],
+    [
+     "yusuf",
+     0.343
+    ],
+    [
+     "berkata",
+     0.656
+    ],
+    [
+     "kepada",
+     1.348
+    ],
+    [
+     "bunyamin",
+     1.818
+    ],
+    [
+     "sesungguhnya",
+     2.287
+    ],
+    [
+     "aku",
+     3.443
+    ],
+    [
+     "ini",
+     3.97
+    ],
+    [
+     "adalah",
+     4.282
+    ],
+    [
+     "saudaramu",
+     4.752
+    ],
+    [
+     "yusuf",
+     5.378
+    ]
+   ]
+  },
+  {
+   "mulai": 16.814,
+   "selesai": 20.434,
+   "durasi": 3.62,
+   "ucapan": "*Jangan bersedih* atas apa yang mereka lakukan dulu.",
+   "kata": [
+    [
+     "jangan",
+     0.0
+    ],
+    [
+     "bersedih",
+     0.286
+    ],
+    [
+     "atas",
+     0.668
+    ],
+    [
+     "apa",
+     0.924
+    ],
+    [
+     "yang",
+     1.179
+    ],
+    [
+     "mereka",
+     1.307
+    ],
+    [
+     "lakukan",
+     1.69
+    ],
+    [
+     "dulu",
+     2.072
+    ]
+   ]
+  },
+  {
+   "mulai": 20.434,
+   "selesai": 25.924,
+   "durasi": 5.49,
+   "ucapan": "Lalu, Yusuf membuat *rencana* agar Bunyamin bisa *tinggal bersamanya* di Mesir.",
+   "kata": [
+    [
+     "lalu",
+     0.0
+    ],
+    [
+     "yusuf",
+     0.345
+    ],
+    [
+     "membuat",
+     1.243
+    ],
+    [
+     "rencana",
+     1.558
+    ],
+    [
+     "agar",
+     2.03
+    ],
+    [
+     "bunyamin",
+     2.345
+    ],
+    [
+     "bisa",
+     2.817
+    ],
+    [
+     "tinggal",
+     3.132
+    ],
+    [
+     "bersamanya",
+     3.446
+    ],
+    [
+     "di",
+     4.076
+    ],
+    [
+     "mesir",
+     4.233
+    ]
+   ]
+  },
+  {
+   "mulai": 25.924,
+   "selesai": 31.39,
+   "durasi": 5.466,
+   "ucapan": "Saat karung-karung gandum disiapkan, pelayan Yusuf memasukkan *piala raja* ke dalam *karung Bunyamin*.",
+   "kata": [
+    [
+     "saat",
+     0.0
+    ],
+    [
+     "karungkarung",
+     0.182
+    ],
+    [
+     "gandum",
+     0.792
+    ],
+    [
+     "disiapkan",
+     1.096
+    ],
+    [
+     "pelayan",
+     1.553
+    ],
+    [
+     "yusuf",
+     2.315
+    ],
+    [
+     "memasukkan",
+     2.619
+    ],
+    [
+     "piala",
+     3.228
+    ],
+    [
+     "raja",
+     3.533
+    ],
+    [
+     "ke",
+     3.838
+    ],
+    [
+     "dalam",
+     3.99
+    ],
+    [
+     "karung",
+     4.295
+    ],
+    [
+     "bunyamin",
+     4.599
+    ]
+   ]
+  },
+  {
+   "mulai": 31.39,
+   "selesai": 36.324,
+   "durasi": 4.934,
+   "ucapan": "Kafilah baru berjalan sebentar, terdengar seruan. *Wahai kafilah, kalian adalah pencuri!*",
+   "kata": [
+    [
+     "kafilah",
+     0.0
+    ],
+    [
+     "baru",
+     0.642
+    ],
+    [
+     "berjalan",
+     0.883
+    ],
+    [
+     "sebentar",
+     1.244
+    ],
+    [
+     "terdengar",
+     1.606
+    ],
+    [
+     "seruan",
+     1.967
+    ],
+    [
+     "wahai",
+     2.606
+    ],
+    [
+     "kafilah",
+     2.847
+    ],
+    [
+     "kalian",
+     3.209
+    ],
+    [
+     "adalah",
+     3.978
+    ],
+    [
+     "pencuri",
+     4.34
+    ]
+   ]
+  },
+  {
+   "mulai": 36.324,
+   "selesai": 42.65,
+   "durasi": 6.326,
+   "ucapan": "Saudara-saudara Yusuf *terkejut*. Kami datang bukan untuk membuat kerusakan, kami *bukan pencuri*.",
+   "kata": [
+    [
+     "saudarasaudara",
+     0.0
+    ],
+    [
+     "yusuf",
+     0.817
+    ],
+    [
+     "terkejut",
+     2.002
+    ],
+    [
+     "kami",
+     2.396
+    ],
+    [
+     "datang",
+     2.658
+    ],
+    [
+     "bukan",
+     2.92
+    ],
+    [
+     "untuk",
+     3.182
+    ],
+    [
+     "membuat",
+     4.36
+    ],
+    [
+     "kerusakan",
+     4.622
+    ],
+    [
+     "kami",
+     5.146
+    ],
+    [
+     "bukan",
+     5.408
+    ],
+    [
+     "pencuri",
+     5.671
+    ]
+   ]
+  },
+  {
+   "mulai": 42.65,
+   "selesai": 49.172,
+   "durasi": 6.522,
+   "ucapan": "Petugas berkata, *apa hukumannya* jika kalian berbohong? Mereka menjawab sesuai *hukum negeri* mereka.",
+   "kata": [
+    [
+     "petugas",
+     0.0
+    ],
+    [
+     "berkata",
+     0.362
+    ],
+    [
+     "apa",
+     0.694
+    ],
+    [
+     "hukumannya",
+     0.915
+    ],
+    [
+     "jika",
+     2.469
+    ],
+    [
+     "kalian",
+     2.69
+    ],
+    [
+     "berbohong",
+     2.911
+    ],
+    [
+     "mereka",
+     3.928
+    ],
+    [
+     "menjawab",
+     4.26
+    ],
+    [
+     "sesuai",
+     4.592
+    ],
+    [
+     "hukum",
+     4.813
+    ],
+    [
+     "negeri",
+     5.034
+    ],
+    [
+     "mereka",
+     5.366
+    ]
+   ]
+  },
+  {
+   "mulai": 49.172,
+   "selesai": 55.706,
+   "durasi": 6.534,
+   "ucapan": "Siapa yang ditemukan barang itu di karungnya, *dialah hukumannya*. Ia akan *ditahan*.",
+   "kata": [
+    [
+     "siapa",
+     0.0
+    ],
+    [
+     "yang",
+     0.436
+    ],
+    [
+     "ditemukan",
+     0.64
+    ],
+    [
+     "barang",
+     1.452
+    ],
+    [
+     "itu",
+     1.858
+    ],
+    [
+     "di",
+     2.653
+    ],
+    [
+     "karungnya",
+     2.856
+    ],
+    [
+     "dialah",
+     3.465
+    ],
+    [
+     "hukumannya",
+     3.872
+    ],
+    [
+     "ia",
+     4.684
+    ],
+    [
+     "akan",
+     4.887
+    ],
+    [
+     "ditahan",
+     5.526
+    ]
+   ]
+  },
+  {
+   "mulai": 55.706,
+   "selesai": 63.212,
+   "durasi": 7.506,
+   "ucapan": "Karung diperiksa *satu-satu*, dimulai dari karung saudara yang lain, supaya *tidak mencurigakan*.",
+   "kata": [
+    [
+     "karung",
+     0.0
+    ],
+    [
+     "diperiksa",
+     0.343
+    ],
+    [
+     "satusatu",
+     2.124
+    ],
+    [
+     "dimulai",
+     2.751
+    ],
+    [
+     "dari",
+     3.22
+    ],
+    [
+     "karung",
+     3.533
+    ],
+    [
+     "saudara",
+     3.846
+    ],
+    [
+     "yang",
+     4.316
+    ],
+    [
+     "lain",
+     4.473
+    ],
+    [
+     "supaya",
+     4.629
+    ],
+    [
+     "tidak",
+     5.099
+    ],
+    [
+     "mencurigakan",
+     5.734
+    ]
+   ]
+  },
+  {
+   "mulai": 63.212,
+   "selesai": 66.709,
+   "durasi": 3.497,
+   "ucapan": "Terakhir, *karung Bunyamin* dibuka.",
+   "kata": [
+    [
+     "terakhir",
+     0.0
+    ],
+    [
+     "karung",
+     0.473
+    ],
+    [
+     "bunyamin",
+     1.309
+    ],
+    [
+     "dibuka",
+     1.752
+    ]
+   ]
+  },
+  {
+   "mulai": 66.709,
+   "selesai": 68.717,
+   "durasi": 2.008,
+   "ucapan": "*Piala raja* ada di dalamnya.",
+   "kata": [
+    [
+     "piala",
+     0.0
+    ],
+    [
+     "raja",
+     0.315
+    ],
+    [
+     "ada",
+     0.599
+    ],
+    [
+     "di",
+     0.884
+    ],
+    [
+     "dalamnya",
+     1.026
+    ]
+   ]
+  },
+  {
+   "mulai": 68.717,
+   "selesai": 70.72,
+   "durasi": 2.003,
+   "ucapan": "Lanjut *part 35*.",
+   "kata": [
+    [
+     "lanjut",
+     0.0
+    ],
+    [
+     "part",
+     0.324
+    ],
+    [
+     "35",
+     0.471
+    ]
+   ]
+  }
+ ]
+}
