@@ -568,8 +568,8 @@ export default film({
       kamera: KAM(-0.8, 0.55, 2.05, 1.9, 6.2, 5.3, 1.35),
       bangun(S) {
         const set = setNil(S);
-        const ibu = tokoh(S.grup, IBU); ibu.grup.position.set(-1.55, -0.05, 0.75); ibu.grup.scale.setScalar(1.08);
-        const kakak = tokoh(S.grup, KAKAK); kakak.grup.position.set(-2.35, 0, 0.35); kakak.grup.scale.setScalar(0.86);
+        const ibu = tokoh(S.grup, IBU); ibu.grup.position.set(-1.22, -0.05, 0.75); ibu.grup.scale.setScalar(1.08);
+        const kakak = tokoh(S.grup, KAKAK); kakak.grup.position.set(-2.0, 0, 0.35); kakak.grup.scale.setScalar(0.86);
         const pt = peti(S.grup, { skala: 1.05 }); pt.grup.position.set(-0.25, 0.42, -0.55);
         const T_SUNGAI = S.saat('sungai', 2.6);
         return { aksi(lt) {
@@ -591,10 +591,10 @@ export default film({
       bangun(S) {
         const set = setPasir(S);
         rumah(S.grup, -2.15, -1.5, 1.05); rumah(S.grup, -0.75, -1.75, 0.92, true); rumah(S.grup, 0.55, -1.6, 1.0);
-        kartu(S.grup, ['MESIR'], { w: 1.55, h: 0.55, bg: '#274156', pos: [-1.55, 3.35, -1.9], px: 62 });
+        kartu(S.grup, ['MESIR'], { w: 1.55, h: 0.55, bg: '#274156', pos: [-0.75, 3.35, -1.9], px: 62 });
         const bani = baniRow(S.grup, 4, 0.65, 0.92, 1.05);
-        bani.forEach((t) => { t.grup.position.x -= 0.55; });
-        const firaun = tokoh(S.grup, FIRAUN); firaun.grup.position.set(2.05, 0.12, -0.35); firaun.grup.scale.setScalar(1.14);
+        bani.forEach((t) => { t.grup.position.x -= 0.35; });
+        const firaun = tokoh(S.grup, FIRAUN); firaun.grup.position.set(1.78, 0.12, -0.35); firaun.grup.scale.setScalar(1.14);
         const selubung = redup(S.grup, 0.03);
         const T_TINDAS = S.saat('menindas', 3.4);
         return { aksi(lt) {
@@ -621,7 +621,7 @@ export default film({
         anak.grup.position.set(-0.55, -1.05, 0.06); anak.grup.scale.setScalar(0.78);
         const mahkota = datar(panel, bentuk([[-0.42, 0], [0.42, 0], [0.42, 0.34], [0.2, 0.14], [0, 0.44], [-0.2, 0.14], [-0.42, 0.34]]),
           EMAS_TERANG, 0.95, -0.25, 0.06, 1.06);
-        const firaun = tokoh(S.grup, FIRAUN); firaun.grup.position.set(1.65, 0, 0.65); firaun.grup.scale.setScalar(1.08);
+        const firaun = tokoh(S.grup, FIRAUN); firaun.grup.position.set(1.42, 0, 0.65); firaun.grup.scale.setScalar(1.08);
         const T_HANCUR = S.saat('menghancurkan kekuasaannya', 4.2);
         return { aksi(lt) {
           hidupkanObor(set.obors, lt);
@@ -647,7 +647,7 @@ export default film({
         kartuPerintah.scale.setScalar(0.0001);
         const prajurit = [-1, 1].map((s) => {
           const t = tokoh(S.grup, { jubah: 0x37424e, aksen: 0xc23b2e, penutup: 'peci', warnaPenutup: 0xc23b2e, glow: 0xc8b090 });
-          t.grup.position.set(s * 1.95, 0, 0.55); t.grup.scale.setScalar(0.98); return t;
+          t.grup.position.set(s * 1.68, 0, 0.55); t.grup.scale.setScalar(0.98); return t;
         });
         rumah(S.grup, 2.15, -1.65, 0.85, true);
         const selubung = redup(S.grup, 0.08);
@@ -724,14 +724,14 @@ export default film({
       bangun(S) {
         const set = setNil(S);
         const berkas = berkasEmas(S.grup, -1.15, 1.6, 0.16);
-        const ibu = tokoh(S.grup, IBU); ibu.grup.position.set(-1.35, 0, 0.75); ibu.grup.scale.setScalar(1.1);
-        const bayi = bayiBundel(S.grup, 1.0); bayi.grup.position.set(-1.35, 1.05, 1.12);
+        const ibu = tokoh(S.grup, IBU); ibu.grup.position.set(-1.05, 0, 0.75); ibu.grup.scale.setScalar(1.1);
+        const bayi = bayiBundel(S.grup, 1.0); bayi.grup.position.set(-1.05, 1.05, 1.12);
         const pt = peti(S.grup, { bayi: false, skala: 1.0 }); pt.grup.position.set(0.85, 0.40, -0.35);
         const T_HANYUT = S.saat('hanyutkanlah dia', 3.2);
         return { aksi(lt) {
           ombakJalan(set, lt);
           const arah = smooth(seg(lt, T_HANYUT - 0.5, T_HANYUT + 1.2));
-          bayi.grup.position.x = lerp(-1.35, 0.55, arah);
+          bayi.grup.position.x = lerp(-1.05, 0.55, arah);
           bayi.grup.position.y = lerp(1.05, 0.78, arah) + 0.03 * Math.sin(lt * 2.5);
           bayi.halo.material.opacity = 0.38 + 0.16 * Math.sin(lt * 3.1);
           ibu.lengan.forEach((a, s) => { a.rotation.z = (s ? 1 : -1) * lerp(1.05, 1.45, arah); });
@@ -747,7 +747,7 @@ export default film({
       bangun(S) {
         const set = setNil(S);
         const berkas = berkasEmas(S.grup, 0.1, 2.1, 0.14);
-        const ibu = tokoh(S.grup, IBU); ibu.grup.position.set(-1.45, 0, 0.75); ibu.grup.scale.setScalar(1.1);
+        const ibu = tokoh(S.grup, IBU); ibu.grup.position.set(-1.12, 0, 0.75); ibu.grup.scale.setScalar(1.1);
         const pt = peti(S.grup, { skala: 1.05 }); pt.grup.position.set(0.15, 0.42, -0.45);
         const kakak = tokoh(S.grup, KAKAK); kakak.grup.position.set(1.85, 0, 0.55); kakak.grup.scale.setScalar(0.86);
         const T_KEMBALI = S.saat('Kami akan mengembalikannya', 2.8);
@@ -795,7 +795,7 @@ export default film({
       bangun(S) {
         const set = setNil(S);
         kartu(S.grup, ['SUNGAI NIL'], { w: 2.0, h: 0.58, bg: '#274156', pos: [-1.5, 3.4, -1.9], px: 60 });
-        const ibu = tokoh(S.grup, IBU); ibu.grup.position.set(-1.85, 0, 0.8); ibu.grup.scale.setScalar(1.08);
+        const ibu = tokoh(S.grup, IBU); ibu.grup.position.set(-1.42, 0, 0.8); ibu.grup.scale.setScalar(1.08);
         const pt = peti(S.grup, { skala: 1.08 }); pt.grup.position.set(-0.55, 0.42, -0.5);
         const T_NIL = S.saat('sungai Nil', 1.5);
         return { aksi(lt) {
@@ -839,10 +839,10 @@ export default film({
         mesh(S.grup, kotak(9.5, 0.07, 2.0), M(0x2e8fb8), [0, 0.03, 1.15], [0, 0, 0], false); // sungai di depan istana
         const ombak = [];
         for (let i = 0; i < 7; i++) ombak.push(mesh(S.grup, kotak(0.6, 0.035, 0.06), M(0xbfe3f2), [-3.2 + i * 1.05, 0.08, 0.85 + (i % 2) * 0.55], [0, 0, 0], false));
-        kartu(S.grup, ['ISTANA'], { w: 1.7, h: 0.55, bg: '#274156', pos: [-1.7, 3.5, -1.9], px: 62 });
+        kartu(S.grup, ['ISTANA'], { w: 1.7, h: 0.55, bg: '#274156', pos: [-0.8, 3.5, -1.9], px: 62 });
         const pt = peti(S.grup, { skala: 1.08 }); pt.grup.position.set(-1.7, 0.42, 1.05);
         const istri = tokoh(S.grup, ISTRI); istri.grup.position.set(2.0, 0, 0.15); istri.grup.scale.setScalar(1.0);
-        const kakak = tokoh(S.grup, KAKAK); kakak.grup.position.set(-2.45, 0, 0.35); kakak.grup.scale.setScalar(0.84);
+        const kakak = tokoh(S.grup, KAKAK); kakak.grup.position.set(-2.02, 0, 0.35); kakak.grup.scale.setScalar(0.84);
         return { aksi(lt) {
           hidupkanObor(set.obors, lt);
           ombak.forEach((o, i) => { o.position.x = -3.2 + ((i * 1.05 + lt * 0.7) % 6.8); });
@@ -863,8 +863,8 @@ export default film({
       bangun(S) {
         const set = setIstana(S);
         mesh(S.grup, kotak(9.5, 0.07, 2.0), M(0x2e8fb8), [0, 0.03, 1.15], [0, 0, 0], false);
-        const pt = peti(S.grup, { skala: 1.12 }); pt.grup.position.set(-0.35, 0.42, 0.95);
-        const istri = tokoh(S.grup, ISTRI); istri.grup.position.set(1.35, -0.05, 0.55); istri.grup.scale.setScalar(1.08);
+        const pt = peti(S.grup, { skala: 1.12 }); pt.grup.position.set(-0.55, 0.42, 0.95);
+        const istri = tokoh(S.grup, ISTRI); istri.grup.position.set(1.08, -0.05, 0.55); istri.grup.scale.setScalar(1.08);
         const kakak = tokoh(S.grup, KAKAK); kakak.grup.position.set(-2.3, 0, 0.3); kakak.grup.scale.setScalar(0.84);
         const pap = papirus(S.grup, -1.85, 0.75, 0.9);
         const T_TEMU = S.saat('istri', 1.4);
@@ -887,10 +887,10 @@ export default film({
       kamera: KAM(-0.5, 0.0, 2.05, 1.92, 6.1, 5.2, 1.5),
       bangun(S) {
         const set = setNil(S);
-        const ibu = tokoh(S.grup, IBU); ibu.grup.position.set(-1.85, 0, 0.65); ibu.grup.scale.setScalar(1.02);
-        const kakak = tokoh(S.grup, KAKAK); kakak.grup.position.set(-0.95, 0, 0.8); kakak.grup.scale.setScalar(0.86);
+        const ibu = tokoh(S.grup, IBU); ibu.grup.position.set(-1.52, 0, 0.65); ibu.grup.scale.setScalar(1.02);
+        const kakak = tokoh(S.grup, KAKAK); kakak.grup.position.set(-0.78, 0, 0.8); kakak.grup.scale.setScalar(0.86);
         const pt = peti(S.grup, { skala: 1.1 }); pt.grup.position.set(0.35, 0.42, -0.45);
-        const istri = tokoh(S.grup, ISTRI); istri.grup.position.set(1.85, 0, 0.55); istri.grup.scale.setScalar(1.04);
+        const istri = tokoh(S.grup, ISTRI); istri.grup.position.set(1.58, 0, 0.55); istri.grup.scale.setScalar(1.04);
         const kartuAkhir = kartu(S.grup, ['LANJUT PART 39', "BAYI DI ISTANA FIR'AUN?"],
           { w: 3.35, h: 1.25, bg: '#1d2a4d', aksen: '#ffd400', pos: [0, 3.35, -1.85], px: 90 });
         kartuAkhir.scale.setScalar(0.0001);
