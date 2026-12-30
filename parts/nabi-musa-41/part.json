@@ -1,0 +1,43 @@
+{
+ "slug": "nabi-musa-41",
+ "film": "film.js",
+ "jadwal": "jadwal.json",
+ "vo": "vo.mp3",
+ "srt": "final.srt",
+ "thumbnail": "thumbnail.jpg",
+ "duration_sec": 75.2,
+ "total_frames": 2256,
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "hook_to_sec": 24.42,
+ "stills_sec": [
+  2.2,
+  6.78,
+  11.23,
+  15.56,
+  19.5,
+  26.52,
+  31.01,
+  35.56,
+  40.77,
+  44.77,
+  52.12,
+  57.71,
+  64.8,
+  69.64,
+  74.1
+ ],
+ "check_times_sec": [
+  1,
+  8,
+  18,
+  28,
+  38,
+  48,
+  58,
+  68,
+  74.6
+ ],
+ "output_name": "2026-12-31_nabi-musa-41_v01.mp4"
+}
