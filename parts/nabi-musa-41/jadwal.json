@@ -1,0 +1,701 @@
+{
+ "durasi": 75.2,
+ "adegan": [
+  {
+   "mulai": 0.0,
+   "selesai": 4.95,
+   "durasi": 4.95,
+   "ucapan": "Musa yang sedang *kabur* justru *ditawari pekerjaan* dan *istri*.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "yang",
+     0.413
+    ],
+    [
+     "sedang",
+     0.619
+    ],
+    [
+     "kabur",
+     1.032
+    ],
+    [
+     "justru",
+     1.445
+    ],
+    [
+     "ditawari",
+     1.858
+    ],
+    [
+     "pekerjaan",
+     2.684
+    ],
+    [
+     "dan",
+     3.303
+    ],
+    [
+     "istri",
+     3.51
+    ]
+   ]
+  },
+  {
+   "mulai": 4.95,
+   "selesai": 9.026,
+   "durasi": 4.076,
+   "ucapan": "Salah satu *wanita* yang ditolong Musa datang dengan *malu-malu*.",
+   "kata": [
+    [
+     "salah",
+     0.0
+    ],
+    [
+     "satu",
+     0.314
+    ],
+    [
+     "wanita",
+     0.598
+    ],
+    [
+     "yang",
+     1.025
+    ],
+    [
+     "ditolong",
+     1.167
+    ],
+    [
+     "musa",
+     1.593
+    ],
+    [
+     "datang",
+     1.877
+    ],
+    [
+     "dengan",
+     2.162
+    ],
+    [
+     "malumalu",
+     2.446
+    ]
+   ]
+  },
+  {
+   "mulai": 9.026,
+   "selesai": 14.139,
+   "durasi": 5.113,
+   "ucapan": "*Ayahku mengundangmu* untuk membalas kebaikanmu *mengambilkan air* untuk kami.",
+   "kata": [
+    [
+     "ayahku",
+     0.0
+    ],
+    [
+     "mengundangmu",
+     0.512
+    ],
+    [
+     "untuk",
+     1.154
+    ],
+    [
+     "membalas",
+     1.845
+    ],
+    [
+     "kebaikanmu",
+     2.326
+    ],
+    [
+     "mengambilkan",
+     2.969
+    ],
+    [
+     "air",
+     3.611
+    ],
+    [
+     "untuk",
+     3.772
+    ],
+    [
+     "kami",
+     4.093
+    ]
+   ]
+  },
+  {
+   "mulai": 14.139,
+   "selesai": 17.298,
+   "durasi": 3.159,
+   "ucapan": "Musa datang dan *menceritakan kisahnya*.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "datang",
+     0.548
+    ],
+    [
+     "dan",
+     0.885
+    ],
+    [
+     "menceritakan",
+     1.053
+    ],
+    [
+     "kisahnya",
+     1.895
+    ]
+   ]
+  },
+  {
+   "mulai": 17.298,
+   "selesai": 24.42,
+   "durasi": 7.122,
+   "ucapan": "Ayah wanita itu, seorang yang *soleh*, berkata, *jangan takut*, engkau telah *selamat* dari orang-orang zalim.",
+   "kata": [
+    [
+     "ayah",
+     0.0
+    ],
+    [
+     "wanita",
+     0.344
+    ],
+    [
+     "itu",
+     0.814
+    ],
+    [
+     "seorang",
+     1.127
+    ],
+    [
+     "yang",
+     1.635
+    ],
+    [
+     "soleh",
+     1.791
+    ],
+    [
+     "berkata",
+     2.105
+    ],
+    [
+     "jangan",
+     2.575
+    ],
+    [
+     "takut",
+     2.889
+    ],
+    [
+     "engkau",
+     3.667
+    ],
+    [
+     "telah",
+     3.981
+    ],
+    [
+     "selamat",
+     4.83
+    ],
+    [
+     "dari",
+     5.3
+    ],
+    [
+     "orangorang",
+     5.614
+    ],
+    [
+     "zalim",
+     6.241
+    ]
+   ]
+  },
+  {
+   "mulai": 24.42,
+   "selesai": 29.085,
+   "durasi": 4.665,
+   "ucapan": "Salah satu putrinya berkata, Ayah, *ambillah dia* sebagai *pekerja*.",
+   "kata": [
+    [
+     "salah",
+     0.0
+    ],
+    [
+     "satu",
+     0.357
+    ],
+    [
+     "putrinya",
+     0.684
+    ],
+    [
+     "berkata",
+     1.174
+    ],
+    [
+     "ayah",
+     1.665
+    ],
+    [
+     "ambillah",
+     2.464
+    ],
+    [
+     "dia",
+     3.278
+    ],
+    [
+     "sebagai",
+     3.442
+    ],
+    [
+     "pekerja",
+     3.932
+    ]
+   ]
+  },
+  {
+   "mulai": 29.085,
+   "selesai": 33.364,
+   "durasi": 4.279,
+   "ucapan": "Sebaik-baik pekerja adalah yang *kuat* dan *dapat dipercaya*.",
+   "kata": [
+    [
+     "sebaikbaik",
+     0.0
+    ],
+    [
+     "pekerja",
+     0.618
+    ],
+    [
+     "adalah",
+     1.207
+    ],
+    [
+     "yang",
+     1.795
+    ],
+    [
+     "kuat",
+     1.991
+    ],
+    [
+     "dan",
+     2.187
+    ],
+    [
+     "dapat",
+     2.383
+    ],
+    [
+     "dipercaya",
+     2.957
+    ]
+   ]
+  },
+  {
+   "mulai": 33.364,
+   "selesai": 39.291,
+   "durasi": 5.927,
+   "ucapan": "Ayahnya berkata kepada Musa, Aku ingin *menikahkanmu* dengan salah satu *putriku*,",
+   "kata": [
+    [
+     "ayahnya",
+     0.0
+    ],
+    [
+     "berkata",
+     0.908
+    ],
+    [
+     "kepada",
+     1.366
+    ],
+    [
+     "musa",
+     1.824
+    ],
+    [
+     "aku",
+     2.747
+    ],
+    [
+     "ingin",
+     3.052
+    ],
+    [
+     "menikahkanmu",
+     3.358
+    ],
+    [
+     "dengan",
+     4.121
+    ],
+    [
+     "salah",
+     4.426
+    ],
+    [
+     "satu",
+     4.731
+    ],
+    [
+     "putriku",
+     5.037
+    ]
+   ]
+  },
+  {
+   "mulai": 39.291,
+   "selesai": 42.567,
+   "durasi": 3.276,
+   "ucapan": "dengan syarat engkau *bekerja padaku* *delapan tahun*.",
+   "kata": [
+    [
+     "dengan",
+     0.0
+    ],
+    [
+     "syarat",
+     0.347
+    ],
+    [
+     "engkau",
+     0.664
+    ],
+    [
+     "bekerja",
+     0.98
+    ],
+    [
+     "padaku",
+     1.456
+    ],
+    [
+     "delapan",
+     1.931
+    ],
+    [
+     "tahun",
+     2.406
+    ]
+   ]
+  },
+  {
+   "mulai": 42.567,
+   "selesai": 49.921,
+   "durasi": 7.354,
+   "ucapan": "Musa *menerima*. Ia *menggembala kambing* di *Madian* selama bertahun-tahun, jauh dari istana Fir'aun.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "menerima",
+     0.765
+    ],
+    [
+     "ia",
+     2.025
+    ],
+    [
+     "menggembala",
+     2.2
+    ],
+    [
+     "kambing",
+     2.899
+    ],
+    [
+     "di",
+     3.249
+    ],
+    [
+     "madian",
+     3.424
+    ],
+    [
+     "selama",
+     3.773
+    ],
+    [
+     "bertahuntahun",
+     4.298
+    ],
+    [
+     "jauh",
+     5.357
+    ],
+    [
+     "dari",
+     5.532
+    ],
+    [
+     "istana",
+     5.882
+    ],
+    [
+     "firaun",
+     6.406
+    ]
+   ]
+  },
+  {
+   "mulai": 49.921,
+   "selesai": 55.509,
+   "durasi": 5.588,
+   "ucapan": "Setelah masa kerjanya selesai, Musa *berangkat* bersama *keluarganya* di *malam yang dingin*.",
+   "kata": [
+    [
+     "setelah",
+     0.0
+    ],
+    [
+     "masa",
+     0.894
+    ],
+    [
+     "kerjanya",
+     1.202
+    ],
+    [
+     "selesai",
+     1.665
+    ],
+    [
+     "musa",
+     2.128
+    ],
+    [
+     "berangkat",
+     2.437
+    ],
+    [
+     "bersama",
+     2.9
+    ],
+    [
+     "keluarganya",
+     3.363
+    ],
+    [
+     "di",
+     3.98
+    ],
+    [
+     "malam",
+     4.134
+    ],
+    [
+     "yang",
+     4.443
+    ],
+    [
+     "dingin",
+     4.597
+    ]
+   ]
+  },
+  {
+   "mulai": 55.509,
+   "selesai": 62.632,
+   "durasi": 7.123,
+   "ucapan": "Di kejauhan, Musa melihat *api* di *lereng gunung*. Ia berkata, *Tunggulah di sini*, aku melihat api.",
+   "kata": [
+    [
+     "di",
+     0.0
+    ],
+    [
+     "kejauhan",
+     0.175
+    ],
+    [
+     "musa",
+     0.609
+    ],
+    [
+     "melihat",
+     0.899
+    ],
+    [
+     "api",
+     1.522
+    ],
+    [
+     "di",
+     1.812
+    ],
+    [
+     "lereng",
+     1.956
+    ],
+    [
+     "gunung",
+     2.246
+    ],
+    [
+     "ia",
+     2.535
+    ],
+    [
+     "berkata",
+     2.68
+    ],
+    [
+     "tunggulah",
+     4.034
+    ],
+    [
+     "di",
+     4.982
+    ],
+    [
+     "sini",
+     5.127
+    ],
+    [
+     "aku",
+     5.416
+    ],
+    [
+     "melihat",
+     6.164
+    ],
+    [
+     "api",
+     6.598
+    ]
+   ]
+  },
+  {
+   "mulai": 62.632,
+   "selesai": 67.443,
+   "durasi": 4.811,
+   "ucapan": "Mudah-mudahan aku bisa membawa *obor* untuk *menghangatkan kita*.",
+   "kata": [
+    [
+     "mudahmudahan",
+     0.0
+    ],
+    [
+     "aku",
+     0.824
+    ],
+    [
+     "bisa",
+     1.142
+    ],
+    [
+     "membawa",
+     1.459
+    ],
+    [
+     "obor",
+     1.935
+    ],
+    [
+     "untuk",
+     2.253
+    ],
+    [
+     "menghangatkan",
+     2.571
+    ],
+    [
+     "kita",
+     3.206
+    ]
+   ]
+  },
+  {
+   "mulai": 67.443,
+   "selesai": 73.194,
+   "durasi": 5.751,
+   "ucapan": "Musa *mendekati api* itu, dan mendengar *suara* yang *memanggil namanya*.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "mendekati",
+     0.354
+    ],
+    [
+     "api",
+     1.001
+    ],
+    [
+     "itu",
+     1.324
+    ],
+    [
+     "dan",
+     2.713
+    ],
+    [
+     "mendengar",
+     2.875
+    ],
+    [
+     "suara",
+     3.36
+    ],
+    [
+     "yang",
+     3.684
+    ],
+    [
+     "memanggil",
+     3.846
+    ],
+    [
+     "namanya",
+     4.331
+    ]
+   ]
+  },
+  {
+   "mulai": 73.194,
+   "selesai": 75.2,
+   "durasi": 2.006,
+   "ucapan": "Lanjut *part 42*.",
+   "kata": [
+    [
+     "lanjut",
+     0.0
+    ],
+    [
+     "part",
+     0.28
+    ],
+    [
+     "42",
+     0.606
+    ]
+   ]
+  }
+ ]
+}
