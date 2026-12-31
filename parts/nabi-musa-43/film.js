@@ -772,7 +772,7 @@ export default film({
         const musaKecil = tokoh(panel, MUSA); musaKecil.grup.position.set(-0.35, -0.58, 0.05); musaKecil.grup.scale.setScalar(0.42);
         const firaunKecil = tokoh(panel, FIRAUN); firaunKecil.grup.position.set(0.42, -0.58, 0.04); firaunKecil.grup.scale.setScalar(0.46);
         panel.scale.setScalar(0.0001);
-        const label = kartu(S.grup, ['SEJAK KECIL'], { w: 1.7, h: 0.5, bg: '#2b2b3d', pos: [0.78, 2.28, -1.75], px: 58 });
+        const label = kartu(S.grup, ['SEJAK KECIL'], { w: 1.7, h: 0.5, bg: '#2b2b3d', pos: [1.08, 2.28, -1.75], px: 58 });
         label.scale.setScalar(0.0001);
         const T = S.saat('mengasuhmu', 3.4), T2 = S.saat('membunuh', 6.2);
         return { aksi(lt) {
