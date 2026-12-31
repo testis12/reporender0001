@@ -565,7 +565,7 @@ export default film({
         } };
       } },
     // 2 Musa merasa lidahnya kurang fasih
-    { ...CAHAYA_MALAM, langit: LANGIT_MALAM, ucapan: 'Musa merasa *lidahnya* kurang *fasih berbicara*.',
+    { ...CAHAYA_MALAM, langit: LANGIT_MALAM, ucapan: 'Musa merasa *lidahnya kurang fasih berbicara*.',
       kamera: KAM43(0.3, -0.3),
       bangun(S) {
         const set = setPadang(S, { malam: true });
@@ -590,7 +590,7 @@ export default film({
       } },
     // 3 doa: lapangkan dadaku, mudahkan urusanku, lepaskan kekakuan lidahku
     { ...CAHAYA_MALAM, langit: LANGIT_MALAM,
-      ucapan: 'Ia *berdoa*, ya *Tuhanku*, *lapangkanlah dadaku*, *mudahkan urusanku*, dan *lepaskan kekakuan lidahku*.',
+      ucapan: 'Ia *berdoa*, ya *Tuhanku*, *lapangkanlah dadaku*, *mudahkan urusanku*, *dan lepaskan kekakuan lidahku*.',
       kamera: KAM43(-0.3, 0.3, 1.55),
       bangun(S) {
         const set = setPadang(S, { malam: true });
@@ -612,7 +612,7 @@ export default film({
         } };
       } },
     // 4 jadikanlah Harun pendampingku
-    { ...CAHAYA_MALAM, langit: LANGIT_MALAM, ucapan: '*Jadikanlah Harun*, saudaraku, sebagai *pendampingku*.',
+    { ...CAHAYA_MALAM, langit: LANGIT_MALAM, ucapan: '*Jadikanlah Harun*, saudaraku, *sebagai pendampingku*.',
       kamera: KAM43(0.3, -0.25),
       bangun(S) {
         const set = setPadang(S, { malam: true });
@@ -683,7 +683,7 @@ export default film({
         } };
       } },
     // 7 berbicaralah lemah lembut, mudah-mudahan sadar atau takut
-    { ...CAHAYA, langit: LANGIT, ucapan: '*Berbicaralah* kepadanya dengan *lemah lembut*, mudah-mudahan dia *sadar* atau *takut*.',
+    { ...CAHAYA, langit: LANGIT, ucapan: '*Berbicaralah* kepadanya dengan *lemah lembut*, mudah-mudahan dia *sadar atau takut*.',
       kamera: KAM43(-0.3, 0.3, 1.55),
       bangun(S) {
         const set = setIstana(S);
@@ -728,7 +728,7 @@ export default film({
       } },
     // 9 kami utusan Tuhanmu, lepaskanlah Bani Israel
     { ...CAHAYA, langit: LANGIT,
-      ucapan: 'Mereka berkata, kami *utusan Tuhanmu*, *lepaskanlah Bani Israel* bersama kami, dan *jangan siksa* mereka.',
+      ucapan: 'Mereka berkata, *kami utusan Tuhanmu*, *lepaskanlah Bani Israel* bersama kami, dan *jangan siksa* mereka.',
       kamera: KAM43(-0.3, 0.3, 1.55),
       bangun(S) {
         const set = setIstana(S);
@@ -772,7 +772,7 @@ export default film({
         const musaKecil = tokoh(panel, MUSA); musaKecil.grup.position.set(-0.35, -0.58, 0.05); musaKecil.grup.scale.setScalar(0.42);
         const firaunKecil = tokoh(panel, FIRAUN); firaunKecil.grup.position.set(0.42, -0.58, 0.04); firaunKecil.grup.scale.setScalar(0.46);
         panel.scale.setScalar(0.0001);
-        const label = kartu(S.grup, ['SEJAK KECIL'], { w: 1.7, h: 0.5, bg: '#2b2b3d', pos: [0.78, 2.42, -1.75], px: 58 });
+        const label = kartu(S.grup, ['SEJAK KECIL'], { w: 1.7, h: 0.5, bg: '#2b2b3d', pos: [0.78, 2.28, -1.75], px: 58 });
         label.scale.setScalar(0.0001);
         const T = S.saat('mengasuhmu', 3.4), T2 = S.saat('membunuh', 6.2);
         return { aksi(lt) {
@@ -819,8 +819,8 @@ export default film({
         const berkas = berkasEmas(S.grup, -0.62, 2.0, 0.16);
         const f = firaunTakhta(S.grup, 0.95);
         const { musa, harun } = musaHarun(S.grup, { musaX: -0.62, harunX: 0.78, z: 0.55, skala: 0.96 });
-        const k1 = kartu(S.grup, ['HIKMAH'], { w: 1.7, h: 0.56, bg: '#1d2a4d', pos: [-0.95, 3.6, -1.8], px: 62 });
-        const k2 = kartu(S.grup, ['RASUL'], { w: 1.55, h: 0.56, bg: '#2e6b62', aksen: '#9fe8d8', pos: [0.85, 3.6, -1.8], px: 62 });
+        const k1 = kartu(S.grup, ['HIKMAH'], { w: 1.95, h: 0.56, bg: '#1d2a4d', pos: [-0.95, 3.6, -1.8], px: 62 });
+        const k2 = kartu(S.grup, ['RASUL'], { w: 1.8, h: 0.56, bg: '#2e6b62', aksen: '#9fe8d8', pos: [0.85, 3.6, -1.8], px: 62 });
         k1.scale.setScalar(0.0001); k2.scale.setScalar(0.0001);
         const T = S.saat('hikmah', 2.4), T2 = S.saat('rasul', 3.9);
         return { aksi(lt) {
@@ -862,7 +862,7 @@ export default film({
       bangun(S) {
         const set = setIstana(S);
         const berkas = berkasEmas(S.grup, -0.62, 2.1, 0.15);
-        const panel = panelMimpi(S.grup, { w: 3.5, h: 1.9, pos: [0, 3.52, -1.85] });
+        const panel = panelMimpi(S.grup, { w: 3.5, h: 1.8, pos: [0, 3.68, -1.85] });
         const matahari = new THREE.Mesh(new THREE.CircleGeometry(0.34, 28), basic(0xffd98a));
         matahari.position.set(-1.05, 0.42, 0.04); panel.add(matahari);
         const bumi = new THREE.Mesh(new THREE.CircleGeometry(0.52, 32), basic(0x2e7d9e));
@@ -872,7 +872,7 @@ export default film({
           darat.position.set(x, y, 0.05); panel.add(darat);
         }
         const kartuLangit = kartu(S.grup, ['TUHAN LANGIT DAN BUMI'],
-          { w: 3.0, h: 0.58, bg: '#1d2a4d', pos: [0, 2.28, -1.8], px: 58 });
+          { w: 3.0, h: 0.58, bg: '#1d2a4d', pos: [0, 2.44, -1.8], px: 58 });
         kartuLangit.scale.setScalar(0.0001);
         const { musa, harun } = musaHarun(S.grup, { musaX: -0.62, harunX: 0.78, z: 0.55, skala: 0.96 });
         const T = S.saat('langit', 2.2);
