@@ -459,8 +459,8 @@ const FIRAUN = { jubah: 0x2b2b3d, aksen: EMAS_TERANG, penutup: 'mahkota', glow: 
 const PENGAWAL = { jubah: 0x27324a, aksen: 0xb8a888, penutup: 'peci', warnaPenutup: 0xc23b2e, glow: 0x8a7a68 };
 const RAKYAT = [0x8a6a45, 0x7a5a3d, 0x6a4a33];
 const KAM43 = (x0, x1, ly = 1.5) => [
-  { p: [x0, 2.18, 7.05], l: [x0 * 0.5, ly, -0.6], fov: 55 },
-  { p: [x1, 2.05, 6.35], l: [x1 * 0.5, ly, -0.6], fov: 53 },
+  { p: [x0, 2.14, 6.75], l: [x0 * 0.5, ly, -0.6], fov: 55 },
+  { p: [x1, 2.02, 6.15], l: [x1 * 0.5, ly, -0.6], fov: 53 },
 ];
 function berkasEmas(parent, x = 0, lebar = 1.6, opacity = 0.18) {
   const b = new THREE.Mesh(new THREE.PlaneGeometry(lebar, 4.6),
@@ -517,7 +517,7 @@ function hidupPadang(set, lt) {
 }
 function pengawal(parent, x, z = -1.05, skala = 0.78) {
   const t = tokoh(parent, PENGAWAL); t.grup.position.set(x, 0, z); t.grup.scale.setScalar(skala);
-  const tombak = grup(parent, x + (x < 0 ? -0.42 : 0.42), 0, z + 0.05);
+  const tombak = grup(parent, x + (x < 0 ? -0.38 : 0.38), 0, z + 0.05);
   datar(tombak, kotak(0.05, 2.0, 0.03), 0x5b4632, 0, 1.0, 0, 1.3);
   datar(tombak, bentuk([[-0.09, 0], [0.09, 0], [0, 0.34]]), 0xd9d9d9, 0, 2.02, 0, 1.1);
   tombak.scale.setScalar(skala);
@@ -551,7 +551,7 @@ export default film({
       bangun(S) {
         const set = setIstana(S);
         const f = firaunTakhta(S.grup, 1.06);
-        const g1 = pengawal(S.grup, -1.68), g2 = pengawal(S.grup, 1.68);
+        const g1 = pengawal(S.grup, -1.58), g2 = pengawal(S.grup, 1.58);
         const kartuKlaim = kartu(S.grup, ['"AKULAH TUHANMU', 'YANG PALING TINGGI"'],
           { w: 3.1, h: 1.1, bg: '#2b2b3d', aksen: '#ffd400', pos: [0, 3.42, -1.85], px: 78 });
         kartuKlaim.scale.setScalar(0.0001);
@@ -624,7 +624,7 @@ export default film({
         return { aksi(lt) {
           hidupPadang(set, lt); goyang(musa, lt, 0.03, 2.0); goyang(harun, lt, 0.03, 2.1);
           const muncul = smooth(seg(lt, T - 0.4, T + 1.1));
-          harun.grup.position.x = lerp(1.55, 0.68, muncul);
+          harun.grup.position.x = lerp(1.12, 0.68, muncul);
           harun.grup.position.y = Math.abs(Math.sin(lt * 4.8)) * 0.03 * (1 - muncul);
           musa.lengan[1].rotation.z = lerp(0.5, 1.85, muncul); // menunjuk Harun
           musa.kepala.rotation.x = 0.05; harun.kepala.rotation.x = lerp(0.3, 0.08, muncul);
@@ -711,7 +711,7 @@ export default film({
       bangun(S) {
         const set = setIstana(S);
         const f = firaunTakhta(S.grup, 0.95);
-        const g1 = pengawal(S.grup, -1.68), g2 = pengawal(S.grup, 1.68);
+        const g1 = pengawal(S.grup, -1.58), g2 = pengawal(S.grup, 1.58);
         const { musa, harun, tong } = musaHarun(S.grup, { z: 0.6, skala: 0.96 });
         return { aksi(lt) {
           hidupkanObor(set.obors, lt); goyang(f, lt, 0.02, 1.6);
@@ -761,7 +761,7 @@ export default film({
       bangun(S) {
         const set = setIstana(S);
         const f = firaunTakhta(S.grup, 1.0);
-        const g1 = pengawal(S.grup, -1.68), g2 = pengawal(S.grup, 1.68);
+        const g1 = pengawal(S.grup, -1.58), g2 = pengawal(S.grup, 1.58);
         const { musa, harun } = musaHarun(S.grup, { musaX: -0.85, harunX: 0.85, z: 0.55, skala: 0.94 });
         // panel memori: Musa kecil di istana (tanpa kekerasan)
         const panel = grup(S.grup, 0.78, 3.28, -1.75);
@@ -840,7 +840,7 @@ export default film({
       bangun(S) {
         const set = setIstana(S);
         const f = firaunTakhta(S.grup, 1.0);
-        const g1 = pengawal(S.grup, -1.68), g2 = pengawal(S.grup, 1.68);
+        const g1 = pengawal(S.grup, -1.58), g2 = pengawal(S.grup, 1.58);
         const { musa, harun } = musaHarun(S.grup, { musaX: -0.85, harunX: 0.85, z: 0.55, skala: 0.94 });
         const kartuTanya = kartu(S.grup, ['"SIAPA TUHAN', 'SEMESTA ALAM ITU?"'],
           { w: 2.9, h: 1.05, bg: '#2b2b3d', pos: [0, 3.55, -1.85], px: 66 });
@@ -862,7 +862,7 @@ export default film({
       bangun(S) {
         const set = setIstana(S);
         const berkas = berkasEmas(S.grup, -0.62, 2.1, 0.15);
-        const panel = panelMimpi(S.grup, { w: 3.5, h: 2.05, pos: [0, 3.28, -1.85] });
+        const panel = panelMimpi(S.grup, { w: 3.5, h: 1.9, pos: [0, 3.52, -1.85] });
         const matahari = new THREE.Mesh(new THREE.CircleGeometry(0.34, 28), basic(0xffd98a));
         matahari.position.set(-1.05, 0.42, 0.04); panel.add(matahari);
         const bumi = new THREE.Mesh(new THREE.CircleGeometry(0.52, 32), basic(0x2e7d9e));
@@ -872,7 +872,7 @@ export default film({
           darat.position.set(x, y, 0.05); panel.add(darat);
         }
         const kartuLangit = kartu(S.grup, ['TUHAN LANGIT DAN BUMI'],
-          { w: 3.0, h: 0.6, bg: '#1d2a4d', pos: [0, 2.02, -1.8], px: 58 });
+          { w: 3.0, h: 0.58, bg: '#1d2a4d', pos: [0, 2.28, -1.8], px: 58 });
         kartuLangit.scale.setScalar(0.0001);
         const { musa, harun } = musaHarun(S.grup, { musaX: -0.62, harunX: 0.78, z: 0.55, skala: 0.96 });
         const T = S.saat('langit', 2.2);
@@ -896,13 +896,13 @@ export default film({
       bangun(S) {
         const set = setIstana(S);
         const f = firaunTakhta(S.grup, 1.04);
-        const g1 = pengawal(S.grup, -1.68), g2 = pengawal(S.grup, 1.68);
+        const g1 = pengawal(S.grup, -1.58), g2 = pengawal(S.grup, 1.58);
         const { musa, harun } = musaHarun(S.grup, { musaX: -0.72, harunX: 0.82, z: 0.55, skala: 0.95 });
         // jeruji penjara muncul mengelilingi Musa saat ancaman diucapkan
         const jeruji = grup(S.grup, -0.72, 0, 1.05);
-        for (let i = 0; i < 5; i++) mesh(jeruji, kotak(0.07, 2.5, 0.07), M(0x37424e), [-0.62 + i * 0.31, 1.25, 0]);
-        for (const y of [0.35, 1.3, 2.3]) mesh(jeruji, kotak(1.45, 0.09, 0.09), M(0x2b333d), [0, y, 0.01]);
-        mesh(jeruji, kotak(0.3, 0.4, 0.12), M(EMAS), [0.66, 1.3, 0.06], [0, 0, 0], false);
+        for (let i = 0; i < 5; i++) mesh(jeruji, kotak(0.07, 2.5, 0.07), M(0x37424e), [-0.5 + i * 0.25, 1.25, 0]);
+        for (const y of [0.35, 1.3, 2.3]) mesh(jeruji, kotak(1.18, 0.09, 0.09), M(0x2b333d), [0, y, 0.01]);
+        mesh(jeruji, kotak(0.3, 0.4, 0.12), M(EMAS), [0.54, 1.3, 0.06], [0, 0, 0], false);
         jeruji.scale.setScalar(0.0001);
         const kartuPenjara = kartu(S.grup, ['"ENGKAU AKAN', 'KUPENJARAKAN!"'],
           { w: 2.85, h: 1.05, bg: '#5e1f24', aksen: '#ffd400', pos: [0.25, 3.6, -1.85], px: 68 });
@@ -958,7 +958,7 @@ export default film({
         const set = setIstana(S);
         const berkas = berkasEmas(S.grup, 0.1, 2.2, 0.15);
         const f = firaunTakhta(S.grup, 0.98);
-        const g1 = pengawal(S.grup, -1.68), g2 = pengawal(S.grup, 1.68);
+        const g1 = pengawal(S.grup, -1.58), g2 = pengawal(S.grup, 1.58);
         const { musa, harun } = musaHarun(S.grup, { musaX: -0.85, harunX: 0.9, z: 0.55, skala: 0.95 });
         const tongLayang = tongkat(S.grup, -0.2, 1.5, 0.62, -0.3);
         const cincin = new THREE.Mesh(new THREE.TorusGeometry(0.55, 0.04, 10, 40),
