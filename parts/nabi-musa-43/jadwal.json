@@ -1,0 +1,805 @@
+{
+ "durasi": 92.63,
+ "adegan": [
+  {
+   "mulai": 0.0,
+   "selesai": 3.53,
+   "durasi": 3.53,
+   "ucapan": "Fir'aun berkata, *akulah Tuhanmu* yang *paling tinggi*.",
+   "kata": [
+    [
+     "firaun",
+     0.0
+    ],
+    [
+     "berkata",
+     0.4
+    ],
+    [
+     "akulah",
+     1.83
+    ],
+    [
+     "tuhanmu",
+     2.242
+    ],
+    [
+     "yang",
+     2.654
+    ],
+    [
+     "paling",
+     2.791
+    ],
+    [
+     "tinggi",
+     3.065
+    ]
+   ]
+  },
+  {
+   "mulai": 3.53,
+   "selesai": 8.77,
+   "durasi": 5.24,
+   "ucapan": "Musa merasa *lidahnya* kurang *fasih berbicara*.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "merasa",
+     0.402
+    ],
+    [
+     "lidahnya",
+     2.42
+    ],
+    [
+     "kurang",
+     3.047
+    ],
+    [
+     "fasih",
+     3.465
+    ],
+    [
+     "berbicara",
+     3.884
+    ]
+   ]
+  },
+  {
+   "mulai": 8.77,
+   "selesai": 17.34,
+   "durasi": 8.57,
+   "ucapan": "Ia *berdoa*, ya *Tuhanku*, *lapangkanlah dadaku*, *mudahkan urusanku*, dan *lepaskan kekakuan lidahku*.",
+   "kata": [
+    [
+     "ia",
+     0.0
+    ],
+    [
+     "berdoa",
+     0.32
+    ],
+    [
+     "ya",
+     1.45
+    ],
+    [
+     "tuhanku",
+     1.648
+    ],
+    [
+     "lapangkanlah",
+     2.74
+    ],
+    [
+     "dadaku",
+     3.597
+    ],
+    [
+     "mudahkan",
+     4.239
+    ],
+    [
+     "urusanku",
+     4.882
+    ],
+    [
+     "dan",
+     5.738
+    ],
+    [
+     "lepaskan",
+     5.953
+    ],
+    [
+     "kekakuan",
+     6.595
+    ],
+    [
+     "lidahku",
+     7.238
+    ]
+   ]
+  },
+  {
+   "mulai": 17.34,
+   "selesai": 20.85,
+   "durasi": 3.51,
+   "ucapan": "*Jadikanlah Harun*, saudaraku, sebagai *pendampingku*.",
+   "kata": [
+    [
+     "jadikanlah",
+     0.0
+    ],
+    [
+     "harun",
+     0.689
+    ],
+    [
+     "saudaraku",
+     1.018
+    ],
+    [
+     "sebagai",
+     1.677
+    ],
+    [
+     "pendampingku",
+     2.171
+    ]
+   ]
+  },
+  {
+   "mulai": 20.85,
+   "selesai": 27.35,
+   "durasi": 6.5,
+   "ucapan": "Allah *mengabulkan doa* Musa. Harun *diangkat* jadi *nabi* untuk menemani Musa.",
+   "kata": [
+    [
+     "allah",
+     0.0
+    ],
+    [
+     "mengabulkan",
+     0.64
+    ],
+    [
+     "doa",
+     1.583
+    ],
+    [
+     "musa",
+     1.819
+    ],
+    [
+     "harun",
+     2.92
+    ],
+    [
+     "diangkat",
+     3.261
+    ],
+    [
+     "jadi",
+     3.603
+    ],
+    [
+     "nabi",
+     3.944
+    ],
+    [
+     "untuk",
+     4.286
+    ],
+    [
+     "menemani",
+     4.627
+    ],
+    [
+     "musa",
+     5.85
+    ]
+   ]
+  },
+  {
+   "mulai": 27.35,
+   "selesai": 30.77,
+   "durasi": 3.42,
+   "ucapan": "Allah *berfirman*, *pergilah* kalian berdua kepada *Fir'aun*.",
+   "kata": [
+    [
+     "allah",
+     0.0
+    ],
+    [
+     "berfirman",
+     0.338
+    ],
+    [
+     "pergilah",
+     1.28
+    ],
+    [
+     "kalian",
+     1.732
+    ],
+    [
+     "berdua",
+     2.034
+    ],
+    [
+     "kepada",
+     2.336
+    ],
+    [
+     "firaun",
+     2.788
+    ]
+   ]
+  },
+  {
+   "mulai": 30.77,
+   "selesai": 36.06,
+   "durasi": 5.29,
+   "ucapan": "*Berbicaralah* kepadanya dengan *lemah lembut*, mudah-mudahan dia *sadar* atau *takut*.",
+   "kata": [
+    [
+     "berbicaralah",
+     0.0
+    ],
+    [
+     "kepadanya",
+     0.768
+    ],
+    [
+     "dengan",
+     1.357
+    ],
+    [
+     "lemah",
+     1.652
+    ],
+    [
+     "lembut",
+     1.948
+    ],
+    [
+     "mudahmudahan",
+     2.243
+    ],
+    [
+     "dia",
+     2.98
+    ],
+    [
+     "sadar",
+     3.275
+    ],
+    [
+     "atau",
+     3.57
+    ],
+    [
+     "takut",
+     3.865
+    ]
+   ]
+  },
+  {
+   "mulai": 36.06,
+   "selesai": 38.32,
+   "durasi": 2.26,
+   "ucapan": "Musa dan Harun *masuk istana* Fir'aun.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "dan",
+     0.345
+    ],
+    [
+     "harun",
+     0.502
+    ],
+    [
+     "masuk",
+     0.817
+    ],
+    [
+     "istana",
+     1.133
+    ],
+    [
+     "firaun",
+     1.605
+    ]
+   ]
+  },
+  {
+   "mulai": 38.32,
+   "selesai": 46.27,
+   "durasi": 7.95,
+   "ucapan": "Mereka berkata, kami *utusan Tuhanmu*, *lepaskanlah Bani Israel* bersama kami, dan *jangan siksa* mereka.",
+   "kata": [
+    [
+     "mereka",
+     0.0
+    ],
+    [
+     "berkata",
+     0.385
+    ],
+    [
+     "kami",
+     1.46
+    ],
+    [
+     "utusan",
+     1.777
+    ],
+    [
+     "tuhanmu",
+     2.254
+    ],
+    [
+     "lepaskanlah",
+     3.19
+    ],
+    [
+     "bani",
+     3.88
+    ],
+    [
+     "israel",
+     4.224
+    ],
+    [
+     "bersama",
+     4.569
+    ],
+    [
+     "kami",
+     5.086
+    ],
+    [
+     "dan",
+     5.431
+    ],
+    [
+     "jangan",
+     5.603
+    ],
+    [
+     "siksa",
+     5.948
+    ],
+    [
+     "mereka",
+     6.293
+    ]
+   ]
+  },
+  {
+   "mulai": 46.27,
+   "selesai": 54.13,
+   "durasi": 7.86,
+   "ucapan": "Fir'aun *mengejek* Musa, bukankah kami telah *mengasuhmu* sejak *kecil*, dan engkau telah *membunuh* orang itu?",
+   "kata": [
+    [
+     "firaun",
+     0.0
+    ],
+    [
+     "mengejek",
+     0.333
+    ],
+    [
+     "musa",
+     0.787
+    ],
+    [
+     "bukankah",
+     1.94
+    ],
+    [
+     "kami",
+     2.406
+    ],
+    [
+     "telah",
+     2.717
+    ],
+    [
+     "mengasuhmu",
+     3.027
+    ],
+    [
+     "sejak",
+     3.649
+    ],
+    [
+     "kecil",
+     3.959
+    ],
+    [
+     "dan",
+     4.62
+    ],
+    [
+     "engkau",
+     4.797
+    ],
+    [
+     "telah",
+     5.15
+    ],
+    [
+     "membunuh",
+     5.503
+    ],
+    [
+     "orang",
+     6.033
+    ],
+    [
+     "itu",
+     6.387
+    ]
+   ]
+  },
+  {
+   "mulai": 54.13,
+   "selesai": 59.67,
+   "durasi": 5.54,
+   "ucapan": "Musa menjawab, aku melakukannya saat aku *belum tahu*, lalu aku *lari* karena *takut*.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "menjawab",
+     0.262
+    ],
+    [
+     "aku",
+     1.1
+    ],
+    [
+     "melakukannya",
+     1.387
+    ],
+    [
+     "saat",
+     2.105
+    ],
+    [
+     "aku",
+     2.249
+    ],
+    [
+     "belum",
+     2.536
+    ],
+    [
+     "tahu",
+     2.823
+    ],
+    [
+     "lalu",
+     3.52
+    ],
+    [
+     "aku",
+     3.8
+    ],
+    [
+     "lari",
+     4.08
+    ],
+    [
+     "karena",
+     4.36
+    ],
+    [
+     "takut",
+     4.78
+    ]
+   ]
+  },
+  {
+   "mulai": 59.67,
+   "selesai": 64.16,
+   "durasi": 4.49,
+   "ucapan": "Kemudian Tuhanku memberiku *hikmah* dan menjadikanku *rasul*.",
+   "kata": [
+    [
+     "kemudian",
+     0.0
+    ],
+    [
+     "tuhanku",
+     0.591
+    ],
+    [
+     "memberiku",
+     1.152
+    ],
+    [
+     "hikmah",
+     2.3
+    ],
+    [
+     "dan",
+     2.605
+    ],
+    [
+     "menjadikanku",
+     2.757
+    ],
+    [
+     "rasul",
+     3.91
+    ]
+   ]
+  },
+  {
+   "mulai": 64.16,
+   "selesai": 68.37,
+   "durasi": 4.21,
+   "ucapan": "Fir'aun bertanya, *siapa Tuhan* *semesta alam* itu?",
+   "kata": [
+    [
+     "firaun",
+     0.0
+    ],
+    [
+     "bertanya",
+     0.362
+    ],
+    [
+     "siapa",
+     1.82
+    ],
+    [
+     "tuhan",
+     2.116
+    ],
+    [
+     "semesta",
+     2.413
+    ],
+    [
+     "alam",
+     2.857
+    ],
+    [
+     "itu",
+     3.154
+    ]
+   ]
+  },
+  {
+   "mulai": 68.37,
+   "selesai": 73.88,
+   "durasi": 5.51,
+   "ucapan": "Musa menjawab, *Tuhan* *langit* dan *bumi*, dan apa yang ada di antara keduanya.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "menjawab",
+     0.254
+    ],
+    [
+     "tuhan",
+     0.82
+    ],
+    [
+     "langit",
+     1.32
+    ],
+    [
+     "dan",
+     1.67
+    ],
+    [
+     "bumi",
+     1.845
+    ],
+    [
+     "dan",
+     2.195
+    ],
+    [
+     "apa",
+     2.37
+    ],
+    [
+     "yang",
+     2.72
+    ],
+    [
+     "ada",
+     2.895
+    ],
+    [
+     "di",
+     3.245
+    ],
+    [
+     "antara",
+     3.42
+    ],
+    [
+     "keduanya",
+     3.945
+    ]
+   ]
+  },
+  {
+   "mulai": 73.88,
+   "selesai": 80.66,
+   "durasi": 6.78,
+   "ucapan": "Fir'aun *marah* dan *mengancam*, jika engkau menyembah Tuhan selain aku, engkau akan *kupenjarakan*.",
+   "kata": [
+    [
+     "firaun",
+     0.0
+    ],
+    [
+     "marah",
+     0.34
+    ],
+    [
+     "dan",
+     0.65
+    ],
+    [
+     "mengancam",
+     0.805
+    ],
+    [
+     "jika",
+     1.97
+    ],
+    [
+     "engkau",
+     2.302
+    ],
+    [
+     "menyembah",
+     2.635
+    ],
+    [
+     "tuhan",
+     3.133
+    ],
+    [
+     "selain",
+     3.465
+    ],
+    [
+     "aku",
+     3.798
+    ],
+    [
+     "engkau",
+     4.61
+    ],
+    [
+     "akan",
+     4.937
+    ],
+    [
+     "kupenjarakan",
+     5.263
+    ]
+   ]
+  },
+  {
+   "mulai": 80.66,
+   "selesai": 88.54,
+   "durasi": 7.88,
+   "ucapan": "Musa berkata, walaupun aku membawa *bukti yang nyata*. Fir'aun berkata, *tunjukkan buktimu* itu.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "berkata",
+     0.33
+    ],
+    [
+     "walaupun",
+     1.41
+    ],
+    [
+     "aku",
+     1.839
+    ],
+    [
+     "membawa",
+     2.125
+    ],
+    [
+     "bukti",
+     2.555
+    ],
+    [
+     "yang",
+     2.841
+    ],
+    [
+     "nyata",
+     2.984
+    ],
+    [
+     "firaun",
+     4.24
+    ],
+    [
+     "berkata",
+     4.572
+    ],
+    [
+     "tunjukkan",
+     5.77
+    ],
+    [
+     "buktimu",
+     6.149
+    ],
+    [
+     "itu",
+     6.528
+    ]
+   ]
+  },
+  {
+   "mulai": 88.54,
+   "selesai": 92.63,
+   "durasi": 4.09,
+   "ucapan": "Musa pun *melempar tongkatnya*. Lanjut *part 44*.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "pun",
+     0.332
+    ],
+    [
+     "melempar",
+     0.483
+    ],
+    [
+     "tongkatnya",
+     0.937
+    ],
+    [
+     "lanjut",
+     2.21
+    ],
+    [
+     "part",
+     2.483
+    ],
+    [
+     "44",
+     2.62
+    ]
+   ]
+  }
+ ]
+}
