@@ -976,7 +976,7 @@ export default film({
           tongLayang.rotation.z = lerp(-0.3, -1.25, lempar); // berputar lalu berhenti miring di udara
           musa.lengan[1].rotation.z = lerp(2.45, 1.55, lempar); // ayunan melempar
           musa.kepala.rotation.x = -0.06; harun.kepala.rotation.x = -0.02;
-          harun.lengan.forEach((a, s) => { a.rotation.z = (s ? 1 : -1) * lerp(0.8, 1.35, lempar); });
+          harun.lengan.forEach((a, s) => { a.rotation.z = (s ? 1 : -1) * lerp(0.8, 1.0, lempar); });
           f.kepala.rotation.x = lerp(-0.05, 0.16, lempar);
           cincin.material.opacity = 0.75 * smooth(seg(lt, T + 0.9, T + 1.5)) * (0.8 + 0.2 * Math.sin(lt * 5));
           cincin.scale.setScalar(1 + 0.12 * Math.sin(lt * 5));
