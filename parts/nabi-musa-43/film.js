@@ -959,7 +959,7 @@ export default film({
         const berkas = berkasEmas(S.grup, 0.1, 2.2, 0.15);
         const f = firaunTakhta(S.grup, 0.98);
         const g1 = pengawal(S.grup, -1.58), g2 = pengawal(S.grup, 1.58);
-        const { musa, harun } = musaHarun(S.grup, { musaX: -0.85, harunX: 0.9, z: 0.55, skala: 0.95 });
+        const { musa, harun } = musaHarun(S.grup, { musaX: -0.85, harunX: 0.76, z: 0.55, skala: 0.95 });
         const tongLayang = tongkat(S.grup, -0.2, 1.5, 0.62, -0.3);
         const cincin = new THREE.Mesh(new THREE.TorusGeometry(0.55, 0.04, 10, 40),
           basic(0xffd98a, { transparent: true, opacity: 0.0 }));
