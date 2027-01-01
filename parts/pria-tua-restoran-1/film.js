@@ -404,7 +404,7 @@ function orang(parent, { kulit = 0xf2c9a0, baju = 0x8a6a45, celana = 0x3a3f4a, r
   g.scale.setScalar(skala);
   return { grup: g, kepala, lengan, kaki };
 }
-const PAK_HAJI = { kulit: 0xe8b088, baju: 0x9a8a72, celana: 0x5a4a38, peci: true, warnaRambut: 0x1c1a17, sandal: true, tambalan: true };
+const PAK_HAJI = { kulit: 0xe8b088, baju: 0xb59d78, celana: 0x6a5a44, peci: true, warnaRambut: 0x1c1a17, sandal: true, tambalan: true };
 const PELAYAN = { kulit: 0xf2c9a0, baju: 0xffffff, rompi: 0x23262e, celana: 0x23262e, dasi: 0xc23b2e, rambut: 'rambut', warnaRambut: 0x1c1a17 };
 const MANAJER = { kulit: 0xf6d7b8, baju: 0x274156, celana: 0x1d2a3a, dasi: 0x2e7d9e, rambut: 'rambut', warnaRambut: 0x3a2a1c };
 function goyangO(t, lt, amp = 0.03, kec = 2.2) {
@@ -491,7 +491,7 @@ function setRestoran(S, { menu = true } = {}) {
   }
   // lampu gantung kristal
   const lampu = [];
-  for (const x of [-1.7, 0, 1.7]) {
+  for (const x of [-1.95, 1.95]) {
     const l = grup(g, x, 3.95, -0.55);
     mesh(l, kotak(0.035, 0.55, 0.035), M(0x8a6a45), [0, -0.27, 0], [0, 0, 0], false);
     const bola = new THREE.Mesh(new THREE.SphereGeometry(0.30, 20, 14),
@@ -565,7 +565,7 @@ export default film({
         mejaRestoran(S.grup, -1.85, -0.85, 0.92); mejaRestoran(S.grup, 1.85, -0.85, 0.92);
         const haji = orang(S.grup, PAK_HAJI); haji.grup.scale.setScalar(1.0);
         const pelayan = orang(S.grup, PELAYAN); pelayan.grup.position.set(0.78, 0, 0.30);
-        const label = kartu(S.grup, ['RESTORAN MEWAH'], { w: 2.2, h: 0.55, bg: '#7a2e35', pos: [0, 3.95, -1.9], px: 58 });
+        const label = kartu(S.grup, ['RESTORAN MEWAH'], { w: 2.2, h: 0.55, bg: '#7a2e35', pos: [0, 3.95, 0.15], px: 58 });
         const T = S.saat('sandal jepit', 3.6);
         return { aksi(lt) {
           hidupRestoran(set, lt); goyangO(haji, lt, 0.025, 1.9); goyangO(pelayan, lt, 0.02, 2.1);
@@ -589,7 +589,7 @@ export default film({
         mejaRestoran(S.grup, -1.9, -0.9, 0.9); mejaRestoran(S.grup, 1.9, -0.9, 0.9);
         const haji = orang(S.grup, PAK_HAJI); haji.grup.position.set(-0.58, 0, 0.55);
         const pelayan = orang(S.grup, PELAYAN); pelayan.grup.position.set(0.55, 0, 0.35);
-        const harga = kartu(S.grup, ['Rp850.000', 'PER ORANG'], { w: 1.85, h: 0.95, bg: '#23262e', aksen: '#f2c14e', pos: [0.95, 3.05, -1.7], px: 72 });
+        const harga = kartu(S.grup, ['Rp850.000', 'PER ORANG'], { w: 1.85, h: 0.95, bg: '#23262e', aksen: '#f2c14e', pos: [0.95, 3.05, 0.15], px: 72 });
         harga.scale.setScalar(0.0001);
         const T = S.saat('mahal', 3.4);
         return { aksi(lt) {
@@ -610,8 +610,8 @@ export default film({
         mejaRestoran(S.grup, -1.75, -0.55, 0.95); mejaRestoran(S.grup, 1.75, -0.55, 0.95);
         const haji = orang(S.grup, PAK_HAJI); haji.grup.position.set(-0.45, 0, 0.62); haji.grup.scale.setScalar(0.96);
         const pelayan = orang(S.grup, PELAYAN); pelayan.grup.position.set(0.48, 0, 0.42); pelayan.grup.scale.setScalar(0.96);
-        const tamu1 = pengunjung(S.grup, -1.75, -0.72, 0.82, { kulit: KULIT[1], baju: 0x2e7d9e, celana: 0x274156, rambut: 'rambut', warnaRambut: 0x2b2118 });
-        const tamu2 = pengunjung(S.grup, 1.75, -0.72, 0.82, { kulit: KULIT[0], baju: 0xe85a7a, celana: 0x5a3a4a, hijab: 0x1f8a8a });
+        const tamu1 = pengunjung(S.grup, -1.52, -0.38, 0.88, { kulit: KULIT[1], baju: 0x2e7d9e, celana: 0x274156, rambut: 'rambut', warnaRambut: 0x2b2118 });
+        const tamu2 = pengunjung(S.grup, 1.52, -0.38, 0.88, { kulit: KULIT[0], baju: 0xe85a7a, celana: 0x5a3a4a, hijab: 0x1f8a8a });
         const T = S.saat('menoleh', 2.6);
         return { aksi(lt) {
           hidupRestoran(set, lt); goyangO(haji, lt, 0.02, 1.8); goyangO(pelayan, lt, 0.02, 2.2);
@@ -631,10 +631,10 @@ export default film({
         mejaRestoran(S.grup, -1.8, -0.6, 0.95); mejaRestoran(S.grup, 1.8, -0.6, 0.95);
         const haji = orang(S.grup, PAK_HAJI); haji.grup.position.set(-0.15, 0, 0.62);
         const pelayan = orang(S.grup, PELAYAN); pelayan.grup.position.set(0.85, 0, 0.30); pelayan.grup.scale.setScalar(0.94);
-        const tamu1 = pengunjung(S.grup, -1.8, -0.78, 0.82, { kulit: KULIT[2], baju: 0xf2c14e, celana: 0x4a3a2a, rambut: 'rambut', warnaRambut: 0x1c1a17 });
-        const tamu2 = pengunjung(S.grup, 1.8, -0.78, 0.82, { kulit: KULIT[3], baju: 0x6a4a8a, celana: 0x33304a, hijab: 0xc23b6e });
-        const telepon = hp(S.grup, 1.42, 1.95, -0.45);
-        const haha = kartu(S.grup, ['HA HA HA'], { w: 1.5, h: 0.52, bg: '#f2c14e', fg: '#23262e', aksen: '#c23b2e', pos: [-1.55, 3.0, -1.6], px: 64 });
+        const tamu1 = pengunjung(S.grup, -1.52, -0.38, 0.88, { kulit: KULIT[2], baju: 0xf2c14e, celana: 0x4a3a2a, rambut: 'rambut', warnaRambut: 0x1c1a17 });
+        const tamu2 = pengunjung(S.grup, 1.52, -0.38, 0.88, { kulit: KULIT[3], baju: 0x6a4a8a, celana: 0x33304a, hijab: 0xc23b6e });
+        const telepon = hp(S.grup, 1.12, 2.0, -0.1);
+        const haha = kartu(S.grup, ['HA HA HA'], { w: 1.5, h: 0.52, bg: '#f2c14e', fg: '#23262e', aksen: '#c23b2e', pos: [-1.55, 3.0, 0.15], px: 64 });
         haha.scale.setScalar(0.0001);
         const T = S.saat('tersenyum', 3.8);
         return { aksi(lt) {
@@ -643,7 +643,7 @@ export default film({
           tamu1.kepala.rotation.x = -0.18 + 0.08 * Math.sin(lt * 7);
           tamu1.lengan[1].rotation.z = 1.9;
           tamu2.lengan[0].rotation.z = -2.2; // tangan mengangkat HP
-          telepon.position.y = 1.95 + 0.02 * Math.sin(lt * 3.1);
+          telepon.position.y = 2.0 + 0.02 * Math.sin(lt * 3.1);
           telepon.rotation.z = -0.15 + 0.04 * Math.sin(lt * 2.6);
           haha.scale.setScalar(pop(lt, 0.5));
           const senyum = smooth(seg(lt, T - 0.6, T + 0.7));
@@ -662,7 +662,7 @@ export default film({
         const pelayan = orang(S.grup, PELAYAN); pelayan.grup.position.set(0.72, 0, 0.35);
         const piring = nasiTelur(S.grup, -0.05, 1.55, 0.75, 1.25);
         piring.scale.setScalar(0.0001);
-        const label = kartu(S.grup, ['NASI + TELUR'], { w: 1.9, h: 0.55, bg: '#2e7d5a', pos: [-0.05, 2.75, -1.5], px: 60 });
+        const label = kartu(S.grup, ['NASI + TELUR'], { w: 1.9, h: 0.55, bg: '#2e7d5a', pos: [-0.05, 2.75, 0.15], px: 60 });
         label.scale.setScalar(0.0001);
         const T = S.saat('nasi', 1.5);
         return { aksi(lt) {
@@ -732,7 +732,7 @@ export default film({
         const haji = orang(S.grup, PAK_HAJI); haji.grup.position.set(-0.70, 0, 0.55);
         const manajer = orang(S.grup, { ...MANAJER, kulit: 0xf8ecd8 }); manajer.grup.position.set(0.55, 0, 0.40);
         const pelayan = orang(S.grup, PELAYAN); pelayan.grup.position.set(1.35, 0, -0.15); pelayan.grup.scale.setScalar(0.88);
-        const kartuMaaf = kartu(S.grup, ['"MOHON MAAF,', 'PAK HAJI"'], { w: 2.5, h: 1.0, bg: '#274156', aksen: '#f2c14e', pos: [0, 3.35, -1.8], px: 72 });
+        const kartuMaaf = kartu(S.grup, ['"MOHON MAAF,', 'PAK HAJI"'], { w: 2.5, h: 1.0, bg: '#274156', aksen: '#f2c14e', pos: [0, 3.35, 0.15], px: 72 });
         kartuMaaf.scale.setScalar(0.0001);
         const T = S.saat('membungkuk', 0.9), T2 = S.saat('Pak Haji', 2.5);
         return { aksi(lt) {
@@ -757,7 +757,7 @@ export default film({
         manajer.grup.rotation.x = 0.30;
         const sertifikat = dokumenKontrak(S.grup, 0.05, 1.95, 0.55, 1.15);
         sertifikat.grup.scale.setScalar(0.0001);
-        const label = kartu(S.grup, ['PEMILIK TANAH'], { w: 2.3, h: 0.58, bg: '#7a2e35', aksen: '#f2c14e', pos: [0.05, 3.55, -1.75], px: 62 });
+        const label = kartu(S.grup, ['PEMILIK TANAH'], { w: 2.3, h: 0.58, bg: '#7a2e35', aksen: '#f2c14e', pos: [0.05, 3.55, 0.15], px: 62 });
         label.scale.setScalar(0.0001);
         const T = S.saat('pemilik tanah', 2.8);
         return { aksi(lt) {
@@ -780,7 +780,7 @@ export default film({
         const haji = orang(S.grup, PAK_HAJI); haji.grup.position.set(-1.05, 0, 0.45); haji.grup.scale.setScalar(0.98);
         const manajer = orang(S.grup, { ...MANAJER, kulit: 0xf8ecd8 }); manajer.grup.position.set(1.05, 0, 0.40); manajer.grup.scale.setScalar(0.96);
         const kontrak = dokumenKontrak(S.grup, 0, 1.85, 0.35, 0.92);
-        const tanya = kartu(S.grup, ['DIPERPANJANG', 'ATAU TIDAK?'], { w: 2.7, h: 1.05, bg: '#23262e', aksen: '#f2c14e', pos: [0, 3.45, -1.8], px: 76 });
+        const tanya = kartu(S.grup, ['DIPERPANJANG', 'ATAU TIDAK?'], { w: 2.7, h: 1.05, bg: '#23262e', aksen: '#f2c14e', pos: [0, 3.45, 0.15], px: 76 });
         tanya.scale.setScalar(0.0001);
         const peluh = keringat(S.grup, 1.05, 2.1, 0.55); peluh.scale.setScalar(0.0001);
         const T = S.saat('diperpanjang', 3.9);
@@ -804,7 +804,7 @@ export default film({
         const haji = orang(S.grup, PAK_HAJI); haji.grup.position.set(-0.35, 0, 0.55); haji.grup.scale.setScalar(1.04);
         const pelayan = orang(S.grup, PELAYAN); pelayan.grup.position.set(0.85, 0, 0.30); pelayan.grup.scale.setScalar(0.94);
         pelayan.grup.rotation.x = 0.34; // ikut membungkuk
-        const manajer = orang(S.grup, MANAJER); manajer.grup.position.set(1.55, 0, -0.25); manajer.grup.scale.setScalar(0.86);
+        const manajer = orang(S.grup, MANAJER); manajer.grup.position.set(1.62, 0, -0.25); manajer.grup.scale.setScalar(0.82);
         manajer.grup.rotation.x = 0.38;
         const berkas = new THREE.Mesh(new THREE.PlaneGeometry(1.9, 4.4),
           basic(0xffe9b0, { transparent: true, opacity: 0.14, depthWrite: false }));
@@ -831,7 +831,7 @@ export default film({
         manajer.grup.rotation.x = 0.36;
         const kontrak = dokumenKontrak(S.grup, 0.05, 1.80, 0.45, 0.95);
         const kartuAkhir = kartu(S.grup, ['LANJUT PART 2', 'KONTRAKNYA DIPERPANJANG?'],
-          { w: 3.2, h: 1.2, bg: '#1d2a4d', aksen: '#ffd400', pos: [0, 3.5, -1.8], px: 88 });
+          { w: 3.2, h: 1.2, bg: '#1d2a4d', aksen: '#ffd400', pos: [0, 3.5, 0.15], px: 88 });
         kartuAkhir.scale.setScalar(0.0001);
         const T = S.saat('part 2', 0.35);
         return { aksi(lt) {
