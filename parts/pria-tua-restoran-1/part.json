@@ -1,0 +1,40 @@
+{
+ "slug": "pria-tua-restoran-1",
+ "film": "film.js",
+ "jadwal": "jadwal.json",
+ "vo": "vo.mp3",
+ "srt": "final.srt",
+ "thumbnail": "thumbnail.jpg",
+ "duration_sec": 47.48,
+ "total_frames": 1424,
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "hook_to_sec": 23.511,
+ "stills_sec": [
+  3.88,
+  7.62,
+  10.78,
+  14.87,
+  18.16,
+  22.23,
+  25.53,
+  28.6,
+  33.88,
+  39.7,
+  44.79,
+  47.15
+ ],
+ "check_times_sec": [
+  1,
+  6,
+  12,
+  18,
+  24,
+  30,
+  36,
+  42,
+  47.1
+ ],
+ "output_name": "2027-01-01_pria-tua-restoran-1_v01.mp4"
+}
