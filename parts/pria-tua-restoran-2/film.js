@@ -684,7 +684,7 @@ export default film({
         mejaRestoran(S.grup, -1.9, -0.9, 0.9); mejaRestoran(S.grup, 1.9, -0.9, 0.9);
         const haji = orang(S.grup, PAK_HAJI); haji.grup.position.set(-0.72, 0, 0.55);
         const pelayan = orang(S.grup, { ...PELAYAN, kulit: 0xf8ecd8 }); pelayan.grup.position.set(0.42, 0, 0.55);
-        const manajer = orang(S.grup, { ...MANAJER, kulit: 0xf8ecd8 }); manajer.grup.position.set(1.38, 0, -0.15); manajer.grup.scale.setScalar(0.86);
+        const manajer = orang(S.grup, { ...MANAJER, kulit: 0xf8ecd8 }); manajer.grup.position.set(1.24, 0, -0.15); manajer.grup.scale.setScalar(0.86);
         const lututP = lutut(S.grup, 0.42, 0.72); lututP.scale.setScalar(0.0001);
         const keringatP = keringat(S.grup, 0.42, 1.75, 0.75);
         const T = S.saat('berlutut', 2.6);
@@ -772,8 +772,8 @@ export default film({
         const pelayan = orang(S.grup, { ...PELAYAN, kulit: 0xf8ecd8 }); pelayan.grup.position.set(0.62, -0.44, 0.55); pelayan.grup.scale.setScalar(0.94);
         pelayan.grup.rotation.x = 0.16;
         lutut(S.grup, 0.62, 0.72);
-        const tamu1 = pengunjung(S.grup, -1.52, -0.38, 0.88, { kulit: KULIT[1], baju: 0x2e7d9e, celana: 0x274156, rambut: 'rambut', warnaRambut: 0x2b2118 });
-        const tamu2 = pengunjung(S.grup, 1.52, -0.38, 0.88, { kulit: KULIT[0], baju: 0xe85a7a, celana: 0x5a3a4a, hijab: 0x1f8a8a });
+        const tamu1 = pengunjung(S.grup, -1.36, -0.38, 0.88, { kulit: KULIT[1], baju: 0x2e7d9e, celana: 0x274156, rambut: 'rambut', warnaRambut: 0x2b2118 });
+        const tamu2 = pengunjung(S.grup, 1.36, -0.38, 0.88, { kulit: KULIT[0], baju: 0xe85a7a, celana: 0x5a3a4a, hijab: 0x1f8a8a });
         const kartuDiam = kartu(S.grup, ['SEMUA TERDIAM'], { w: 2.4, h: 0.66, bg: '#23262e', aksen: '#f2c14e', pos: [0, 3.48, 0.15], px: 68 });
         kartuDiam.scale.setScalar(0.0001);
         const T = S.saat('marah', 3.2);
@@ -801,7 +801,7 @@ export default film({
         const pelayan = orang(S.grup, PELAYAN); pelayan.grup.position.set(0.48, -0.44, 0.55);
         pelayan.grup.rotation.x = 0.16;
         const lututP = lutut(S.grup, 0.48, 0.72);
-        const manajer = orang(S.grup, MANAJER); manajer.grup.position.set(1.38, 0, -0.15); manajer.grup.scale.setScalar(0.86);
+        const manajer = orang(S.grup, MANAJER); manajer.grup.position.set(1.24, 0, -0.15); manajer.grup.scale.setScalar(0.86);
         const hatiKecil = hati(S.grup, -0.05, 2.55, 0.70, 0.9); hatiKecil.scale.setScalar(0.0001);
         const T = S.saat('berdiri', 2.4);
         return { aksi(lt) {
@@ -829,7 +829,7 @@ export default film({
         mejaRestoran(S.grup, -1.9, -0.9, 0.9); mejaRestoran(S.grup, 1.9, -0.9, 0.9);
         const haji = orang(S.grup, PAK_HAJI); haji.grup.position.set(-0.62, 0, 0.58); haji.grup.scale.setScalar(1.02);
         const pelayan = orang(S.grup, PELAYAN); pelayan.grup.position.set(0.62, 0, 0.45); pelayan.grup.scale.setScalar(0.96);
-        const manajer = orang(S.grup, MANAJER); manajer.grup.position.set(1.40, 0, -0.15); manajer.grup.scale.setScalar(0.86);
+        const manajer = orang(S.grup, MANAJER); manajer.grup.position.set(1.26, 0, -0.15); manajer.grup.scale.setScalar(0.86);
         const kartuAman = kartu(S.grup, ['TIDAK DIPECAT', 'RESTORAN TETAP BUKA'], { w: 3.1, h: 1.08, bg: '#1f6a4a', aksen: '#ffd400', pos: [0, 3.42, 0.15], px: 80 });
         kartuAman.scale.setScalar(0.0001);
         const T = S.saat('tidak saya pecat', 3.6);
@@ -851,7 +851,7 @@ export default film({
         mejaRestoran(S.grup, -1.9, -0.9, 0.9); mejaRestoran(S.grup, 1.9, -0.9, 0.9);
         const haji = orang(S.grup, PAK_HAJI); haji.grup.position.set(-0.68, 0, 0.58);
         const pelayan = orang(S.grup, PELAYAN); pelayan.grup.position.set(0.55, 0, 0.48); pelayan.grup.scale.setScalar(0.97);
-        const manajer = orang(S.grup, MANAJER); manajer.grup.position.set(1.40, 0, -0.15); manajer.grup.scale.setScalar(0.86);
+        const manajer = orang(S.grup, MANAJER); manajer.grup.position.set(1.26, 0, -0.15); manajer.grup.scale.setScalar(0.86);
         const mata = airMata(S.grup, 0.55, 1.78, 0.72);
         const hatiKecil = hati(S.grup, 0.55, 2.62, 0.60, 0.85); hatiKecil.scale.setScalar(0.0001);
         const T = S.saat('pelan', 3.4);
@@ -878,7 +878,7 @@ export default film({
         mejaRestoran(S.grup, -1.95, -0.95, 0.88); mejaRestoran(S.grup, 1.95, -0.95, 0.88);
         const haji = orang(S.grup, PAK_HAJI); haji.grup.position.set(-0.72, 0, 0.58); haji.grup.scale.setScalar(1.0);
         const pelayan = orang(S.grup, PELAYAN); pelayan.grup.position.set(0.55, 0, 0.45); pelayan.grup.scale.setScalar(0.96);
-        const manajer = orang(S.grup, MANAJER); manajer.grup.position.set(1.42, 0, -0.12); manajer.grup.scale.setScalar(0.86);
+        const manajer = orang(S.grup, MANAJER); manajer.grup.position.set(1.28, 0, -0.12); manajer.grup.scale.setScalar(0.86);
         const kartuSyarat = kartu(S.grup, ['SETIAP JUMAT', 'MAKAN GRATIS 50 ORANG'], { w: 3.2, h: 1.12, bg: '#1f6a4a', aksen: '#ffd400', pos: [0, 3.42, 0.15], px: 82 });
         kartuSyarat.scale.setScalar(0.0001);
         const piring = [-0.95, -0.05, 0.85].map((x) => { const p = nasiTelur(S.grup, x, 0.52, 1.05, 0.85); p.scale.setScalar(0.0001); return p; });
@@ -928,15 +928,15 @@ export default film({
         const set = setRestoran(S, { menu: false });
         pintu(S.grup, 1.02, -1.15);
         mejaRestoran(S.grup, -1.95, -0.95, 0.88);
-        const haji = orang(S.grup, PAK_HAJI); haji.grup.position.set(-1.28, 0, 0.10); haji.grup.scale.setScalar(0.92);
+        const haji = orang(S.grup, PAK_HAJI); haji.grup.position.set(-1.12, 0, 0.10); haji.grup.scale.setScalar(0.88);
         const tamuA = orang(S.grup, { kulit: KULIT[2], baju: 0x7a8a99, celana: 0x4a4238, rambut: 'rambut', warnaRambut: 0x2b2118, sandal: true, tambalan: true });
         tamuA.grup.position.set(-0.55, 0, 0.55); tamuA.grup.scale.setScalar(0.95);
         const tamuB = orang(S.grup, { kulit: KULIT[1], baju: 0x8a5a7a, celana: 0x4a3a4a, hijab: 0xc23b6e, sandal: true });
         tamuB.grup.position.set(0.22, 0, 0.45); tamuB.grup.scale.setScalar(0.93);
         const pelayan = orang(S.grup, PELAYAN); pelayan.grup.position.set(1.02, 0, 0.30); pelayan.grup.scale.setScalar(0.98);
-        const kartuSambut = kartu(S.grup, ['SELAMAT DATANG', 'MAKAN GRATIS'], { w: 2.7, h: 1.0, bg: '#1f6a4a', aksen: '#ffd400', pos: [-0.25, 3.48, 0.15], px: 76 });
+        const kartuSambut = kartu(S.grup, ['SELAMAT DATANG', 'MAKAN GRATIS'], { w: 2.7, h: 1.0, bg: '#1f6a4a', aksen: '#ffd400', pos: [0, 3.48, 0.15], px: 76 });
         kartuSambut.scale.setScalar(0.0001);
-        const piring = nasiTelur(S.grup, -0.35, 0.52, 1.08, 0.9); piring.scale.setScalar(0.0001);
+        const piring = nasiTelur(S.grup, 0.62, 0.62, 1.12, 0.9); piring.scale.setScalar(0.0001);
         const T = S.saat('menyambut', 4.2);
         return { aksi(lt) {
           hidupRestoran(set, lt); goyangO(haji, lt, 0.018, 1.7); goyangO(pelayan, lt, 0.025, 2.3);
@@ -964,10 +964,10 @@ export default film({
         const haji = orang(S.grup, PAK_HAJI); haji.grup.position.set(-0.30, 0, 0.58); haji.grup.scale.setScalar(1.04);
         const pelayan = orang(S.grup, PELAYAN); pelayan.grup.position.set(0.78, 0, 0.40); pelayan.grup.scale.setScalar(0.96);
         pelayan.grup.rotation.x = 0.30; // membungkuk hormat
-        const manajer = orang(S.grup, MANAJER); manajer.grup.position.set(1.52, 0, -0.10); manajer.grup.scale.setScalar(0.84);
+        const manajer = orang(S.grup, MANAJER); manajer.grup.position.set(1.34, 0, -0.10); manajer.grup.scale.setScalar(0.84);
         manajer.grup.rotation.x = 0.34;
         const tamuB = orang(S.grup, { kulit: KULIT[1], baju: 0x8a5a7a, celana: 0x4a3a4a, hijab: 0xc23b6e, sandal: true });
-        tamuB.grup.position.set(-1.32, 0, 0.15); tamuB.grup.scale.setScalar(0.90);
+        tamuB.grup.position.set(-1.14, 0, 0.15); tamuB.grup.scale.setScalar(0.90);
         const berkas = new THREE.Mesh(new THREE.PlaneGeometry(1.9, 4.4),
           basic(0xffe9b0, { transparent: true, opacity: 0.14, depthWrite: false }));
         berkas.position.set(-0.30, 2.6, -0.5); berkas.rotation.z = 0.12; S.grup.add(berkas);
