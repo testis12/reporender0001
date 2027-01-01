@@ -634,7 +634,7 @@ export default film({
         const tamu1 = pengunjung(S.grup, -1.52, -0.38, 0.88, { kulit: KULIT[2], baju: 0xf2c14e, celana: 0x4a3a2a, rambut: 'rambut', warnaRambut: 0x1c1a17 });
         const tamu2 = pengunjung(S.grup, 1.52, -0.38, 0.88, { kulit: KULIT[3], baju: 0x6a4a8a, celana: 0x33304a, hijab: 0xc23b6e });
         const telepon = hp(S.grup, 1.12, 2.0, -0.1);
-        const haha = kartu(S.grup, ['HA HA HA'], { w: 1.5, h: 0.52, bg: '#f2c14e', fg: '#23262e', aksen: '#c23b2e', pos: [-1.55, 3.0, 0.15], px: 64 });
+        const haha = kartu(S.grup, ['HA HA HA'], { w: 1.5, h: 0.52, bg: '#f2c14e', fg: '#23262e', aksen: '#c23b2e', pos: [-1.18, 3.0, 0.15], px: 64 });
         haha.scale.setScalar(0.0001);
         const T = S.saat('tersenyum', 3.8);
         return { aksi(lt) {
