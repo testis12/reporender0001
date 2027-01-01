@@ -1,0 +1,657 @@
+{
+ "durasi": 58.85,
+ "adegan": [
+  {
+   "mulai": 0.0,
+   "selesai": 4.278,
+   "durasi": 4.278,
+   "ucapan": "Manajer itu langsung *menarik pelayan* ke samping. Wajahnya *gemetar*.",
+   "kata": [
+    [
+     "manajer",
+     0.0
+    ],
+    [
+     "itu",
+     0.407
+    ],
+    [
+     "langsung",
+     0.678
+    ],
+    [
+     "menarik",
+     0.949
+    ],
+    [
+     "pelayan",
+     1.356
+    ],
+    [
+     "ke",
+     1.763
+    ],
+    [
+     "samping",
+     1.899
+    ],
+    [
+     "wajahnya",
+     2.625
+    ],
+    [
+     "gemetar",
+     3.014
+    ]
+   ]
+  },
+  {
+   "mulai": 4.278,
+   "selesai": 8.357,
+   "durasi": 4.079,
+   "ucapan": "Kamu tahu *siapa dia*? *Pak Haji* itu *pemilik tanah* ini.",
+   "kata": [
+    [
+     "kamu",
+     0.0
+    ],
+    [
+     "tahu",
+     0.244
+    ],
+    [
+     "siapa",
+     0.458
+    ],
+    [
+     "dia",
+     0.671
+    ],
+    [
+     "pak",
+     1.558
+    ],
+    [
+     "haji",
+     1.718
+    ],
+    [
+     "itu",
+     2.039
+    ],
+    [
+     "pemilik",
+     2.359
+    ],
+    [
+     "tanah",
+     2.839
+    ],
+    [
+     "ini",
+     3.16
+    ]
+   ]
+  },
+  {
+   "mulai": 8.357,
+   "selesai": 10.69,
+   "durasi": 2.333,
+   "ucapan": "Tanpa dia, *restoran kita tutup*.",
+   "kata": [
+    [
+     "tanpa",
+     0.0
+    ],
+    [
+     "dia",
+     0.287
+    ],
+    [
+     "restoran",
+     0.543
+    ],
+    [
+     "kita",
+     0.929
+    ],
+    [
+     "tutup",
+     1.185
+    ]
+   ]
+  },
+  {
+   "mulai": 10.69,
+   "selesai": 15.391,
+   "durasi": 4.701,
+   "ucapan": "Pelayan itu *pucat*. Ia langsung *berlutut* di depan *pria tua* itu.",
+   "kata": [
+    [
+     "pelayan",
+     0.0
+    ],
+    [
+     "itu",
+     0.363
+    ],
+    [
+     "pucat",
+     0.739
+    ],
+    [
+     "ia",
+     1.518
+    ],
+    [
+     "langsung",
+     1.775
+    ],
+    [
+     "berlutut",
+     2.032
+    ],
+    [
+     "di",
+     2.417
+    ],
+    [
+     "depan",
+     2.545
+    ],
+    [
+     "pria",
+     2.802
+    ],
+    [
+     "tua",
+     2.931
+    ],
+    [
+     "itu",
+     3.059
+    ]
+   ]
+  },
+  {
+   "mulai": 15.391,
+   "selesai": 18.121,
+   "durasi": 2.73,
+   "ucapan": "Pak, *maafkan saya*. Saya punya *anak kecil* di rumah.",
+   "kata": [
+    [
+     "pak",
+     0.0
+    ],
+    [
+     "maafkan",
+     0.186
+    ],
+    [
+     "saya",
+     0.498
+    ],
+    [
+     "saya",
+     1.059
+    ],
+    [
+     "punya",
+     1.317
+    ],
+    [
+     "anak",
+     1.575
+    ],
+    [
+     "kecil",
+     1.833
+    ],
+    [
+     "di",
+     2.091
+    ],
+    [
+     "rumah",
+     2.22
+    ]
+   ]
+  },
+  {
+   "mulai": 18.121,
+   "selesai": 21.023,
+   "durasi": 2.902,
+   "ucapan": "Kalau saya *dipecat*, kami *makan apa*?",
+   "kata": [
+    [
+     "kalau",
+     0.0
+    ],
+    [
+     "saya",
+     0.271
+    ],
+    [
+     "dipecat",
+     0.511
+    ],
+    [
+     "kami",
+     1.077
+    ],
+    [
+     "makan",
+     1.416
+    ],
+    [
+     "apa",
+     1.755
+    ]
+   ]
+  },
+  {
+   "mulai": 21.023,
+   "selesai": 25.041,
+   "durasi": 4.018,
+   "ucapan": "Semua *pengunjung terdiam*. Mereka menunggu Pak Haji *marah*.",
+   "kata": [
+    [
+     "semua",
+     0.0
+    ],
+    [
+     "pengunjung",
+     0.366
+    ],
+    [
+     "terdiam",
+     0.87
+    ],
+    [
+     "mereka",
+     1.664
+    ],
+    [
+     "menunggu",
+     2.031
+    ],
+    [
+     "pak",
+     2.399
+    ],
+    [
+     "haji",
+     2.521
+    ],
+    [
+     "marah",
+     2.766
+    ]
+   ]
+  },
+  {
+   "mulai": 25.041,
+   "selesai": 28.049,
+   "durasi": 3.008,
+   "ucapan": "Tapi Pak Haji hanya *mengangkat pelayan* itu *berdiri*.",
+   "kata": [
+    [
+     "tapi",
+     0.0
+    ],
+    [
+     "pak",
+     0.275
+    ],
+    [
+     "haji",
+     0.398
+    ],
+    [
+     "hanya",
+     0.644
+    ],
+    [
+     "mengangkat",
+     0.889
+    ],
+    [
+     "pelayan",
+     1.257
+    ],
+    [
+     "itu",
+     1.625
+    ],
+    [
+     "berdiri",
+     1.871
+    ]
+   ]
+  },
+  {
+   "mulai": 28.049,
+   "selesai": 33.004,
+   "durasi": 4.955,
+   "ucapan": "Saya *tidak akan menutup* restoran ini. Dan kamu *tidak saya pecat*.",
+   "kata": [
+    [
+     "saya",
+     0.0
+    ],
+    [
+     "tidak",
+     0.329
+    ],
+    [
+     "akan",
+     0.629
+    ],
+    [
+     "menutup",
+     0.928
+    ],
+    [
+     "restoran",
+     1.377
+    ],
+    [
+     "ini",
+     1.827
+    ],
+    [
+     "dan",
+     2.921
+    ],
+    [
+     "kamu",
+     3.051
+    ],
+    [
+     "tidak",
+     3.312
+    ],
+    [
+     "saya",
+     3.573
+    ],
+    [
+     "pecat",
+     3.833
+    ]
+   ]
+  },
+  {
+   "mulai": 33.004,
+   "selesai": 37.138,
+   "durasi": 4.134,
+   "ucapan": "Pelayan itu *menangis lega*. Lalu Pak Haji berkata *pelan*.",
+   "kata": [
+    [
+     "pelayan",
+     0.0
+    ],
+    [
+     "itu",
+     0.348
+    ],
+    [
+     "menangis",
+     0.56
+    ],
+    [
+     "lega",
+     0.878
+    ],
+    [
+     "lalu",
+     2.097
+    ],
+    [
+     "pak",
+     2.341
+    ],
+    [
+     "haji",
+     2.462
+    ],
+    [
+     "berkata",
+     2.706
+    ],
+    [
+     "pelan",
+     3.071
+    ]
+   ]
+  },
+  {
+   "mulai": 37.138,
+   "selesai": 44.573,
+   "durasi": 7.435,
+   "ucapan": "Tapi, mulai hari ini, *setiap Jumat*, restoran ini *wajib* memberi *makan gratis* untuk *50 orang miskin*.",
+   "kata": [
+    [
+     "tapi",
+     0.0
+    ],
+    [
+     "mulai",
+     0.347
+    ],
+    [
+     "hari",
+     0.664
+    ],
+    [
+     "ini",
+     0.982
+    ],
+    [
+     "setiap",
+     1.299
+    ],
+    [
+     "jumat",
+     1.616
+    ],
+    [
+     "restoran",
+     2.138
+    ],
+    [
+     "ini",
+     2.49
+    ],
+    [
+     "wajib",
+     2.725
+    ],
+    [
+     "memberi",
+     3.436
+    ],
+    [
+     "makan",
+     4.044
+    ],
+    [
+     "gratis",
+     4.449
+    ],
+    [
+     "untuk",
+     4.855
+    ],
+    [
+     "50",
+     5.26
+    ],
+    [
+     "orang",
+     6.07
+    ],
+    [
+     "miskin",
+     6.476
+    ]
+   ]
+  },
+  {
+   "mulai": 44.573,
+   "selesai": 47.121,
+   "durasi": 2.548,
+   "ucapan": "Kalau tidak, *kontrak selesai*.",
+   "kata": [
+    [
+     "kalau",
+     0.0
+    ],
+    [
+     "tidak",
+     0.261
+    ],
+    [
+     "kontrak",
+     0.827
+    ],
+    [
+     "selesai",
+     1.193
+    ]
+   ]
+  },
+  {
+   "mulai": 47.121,
+   "selesai": 52.946,
+   "durasi": 5.825,
+   "ucapan": "Sejak hari itu, pelayan yang dulu *menghina* orang miskin jadi orang pertama yang *menyambut* mereka *di pintu*.",
+   "kata": [
+    [
+     "sejak",
+     0.0
+    ],
+    [
+     "hari",
+     0.22
+    ],
+    [
+     "itu",
+     0.409
+    ],
+    [
+     "pelayan",
+     0.599
+    ],
+    [
+     "yang",
+     1.045
+    ],
+    [
+     "dulu",
+     1.206
+    ],
+    [
+     "menghina",
+     1.528
+    ],
+    [
+     "orang",
+     2.012
+    ],
+    [
+     "miskin",
+     2.334
+    ],
+    [
+     "jadi",
+     2.828
+    ],
+    [
+     "orang",
+     3.079
+    ],
+    [
+     "pertama",
+     3.33
+    ],
+    [
+     "yang",
+     3.707
+    ],
+    [
+     "menyambut",
+     3.832
+    ],
+    [
+     "mereka",
+     4.209
+    ],
+    [
+     "di",
+     4.585
+    ],
+    [
+     "pintu",
+     4.711
+    ]
+   ]
+  },
+  {
+   "mulai": 52.946,
+   "selesai": 58.85,
+   "durasi": 5.904,
+   "ucapan": "Karena *orang baik* tidak membalas hinaan dengan *kehancuran*. Ia membalasnya dengan *perubahan*.",
+   "kata": [
+    [
+     "karena",
+     0.0
+    ],
+    [
+     "orang",
+     0.415
+    ],
+    [
+     "baik",
+     0.672
+    ],
+    [
+     "tidak",
+     1.081
+    ],
+    [
+     "membalas",
+     1.369
+    ],
+    [
+     "hinaan",
+     1.801
+    ],
+    [
+     "dengan",
+     2.089
+    ],
+    [
+     "kehancuran",
+     2.377
+    ],
+    [
+     "ia",
+     3.523
+    ],
+    [
+     "membalasnya",
+     3.775
+    ],
+    [
+     "dengan",
+     4.279
+    ],
+    [
+     "perubahan",
+     4.53
+    ]
+   ]
+  }
+ ]
+}
