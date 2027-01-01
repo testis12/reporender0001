@@ -1,0 +1,553 @@
+{
+ "durasi": 47.48,
+ "adegan": [
+  {
+   "mulai": 0.0,
+   "selesai": 5.387,
+   "durasi": 5.387,
+   "ucapan": "Pagi itu, seorang *pria tua* masuk ke *restoran mewah* dengan *baju lusuh* dan *sandal jepit*.",
+   "kata": [
+    [
+     "pagi",
+     0.0
+    ],
+    [
+     "itu",
+     0.338
+    ],
+    [
+     "seorang",
+     0.676
+    ],
+    [
+     "pria",
+     1.015
+    ],
+    [
+     "tua",
+     1.184
+    ],
+    [
+     "masuk",
+     1.353
+    ],
+    [
+     "ke",
+     1.691
+    ],
+    [
+     "restoran",
+     1.86
+    ],
+    [
+     "mewah",
+     2.368
+    ],
+    [
+     "dengan",
+     2.706
+    ],
+    [
+     "baju",
+     3.044
+    ],
+    [
+     "lusuh",
+     3.382
+    ],
+    [
+     "dan",
+     3.72
+    ],
+    [
+     "sandal",
+     3.89
+    ],
+    [
+     "jepit",
+     4.228
+    ]
+   ]
+  },
+  {
+   "mulai": 5.387,
+   "selesai": 8.489,
+   "durasi": 3.102,
+   "ucapan": "Pelayan langsung *mengadangnya*. Pak, di sini *mahal*.",
+   "kata": [
+    [
+     "pelayan",
+     0.0
+    ],
+    [
+     "langsung",
+     0.394
+    ],
+    [
+     "mengadangnya",
+     0.637
+    ],
+    [
+     "pak",
+     1.48
+    ],
+    [
+     "di",
+     1.722
+    ],
+    [
+     "sini",
+     1.963
+    ],
+    [
+     "mahal",
+     2.447
+    ]
+   ]
+  },
+  {
+   "mulai": 8.489,
+   "selesai": 11.673,
+   "durasi": 3.184,
+   "ucapan": "Bapak *salah tempat*. Semua *pengunjung menoleh*.",
+   "kata": [
+    [
+     "bapak",
+     0.0
+    ],
+    [
+     "salah",
+     0.345
+    ],
+    [
+     "tempat",
+     0.659
+    ],
+    [
+     "semua",
+     1.759
+    ],
+    [
+     "pengunjung",
+     2.057
+    ],
+    [
+     "menoleh",
+     2.504
+    ]
+   ]
+  },
+  {
+   "mulai": 11.673,
+   "selesai": 16.114,
+   "durasi": 4.441,
+   "ucapan": "Ada yang *tertawa*, ada yang *merekam*. Pria tua itu hanya *tersenyum*.",
+   "kata": [
+    [
+     "ada",
+     0.0
+    ],
+    [
+     "yang",
+     0.307
+    ],
+    [
+     "tertawa",
+     0.445
+    ],
+    [
+     "ada",
+     0.861
+    ],
+    [
+     "yang",
+     1.137
+    ],
+    [
+     "merekam",
+     1.276
+    ],
+    [
+     "pria",
+     2.565
+    ],
+    [
+     "tua",
+     2.713
+    ],
+    [
+     "itu",
+     2.861
+    ],
+    [
+     "hanya",
+     3.157
+    ],
+    [
+     "tersenyum",
+     3.452
+    ]
+   ]
+  },
+  {
+   "mulai": 16.114,
+   "selesai": 18.949,
+   "durasi": 2.835,
+   "ucapan": "Saya cuma mau makan *nasi* dan *telur*.",
+   "kata": [
+    [
+     "saya",
+     0.0
+    ],
+    [
+     "cuma",
+     0.381
+    ],
+    [
+     "mau",
+     0.732
+    ],
+    [
+     "makan",
+     0.907
+    ],
+    [
+     "nasi",
+     1.258
+    ],
+    [
+     "dan",
+     1.61
+    ],
+    [
+     "telur",
+     1.785
+    ]
+   ]
+  },
+  {
+   "mulai": 18.949,
+   "selesai": 23.511,
+   "durasi": 4.562,
+   "ucapan": "Pelayan itu menjawab *sinis*. Kami *tidak jual* makanan untuk *orang seperti bapak*.",
+   "kata": [
+    [
+     "pelayan",
+     0.0
+    ],
+    [
+     "itu",
+     0.357
+    ],
+    [
+     "menjawab",
+     0.574
+    ],
+    [
+     "sinis",
+     0.901
+    ],
+    [
+     "kami",
+     1.512
+    ],
+    [
+     "tidak",
+     1.765
+    ],
+    [
+     "jual",
+     2.019
+    ],
+    [
+     "makanan",
+     2.146
+    ],
+    [
+     "untuk",
+     2.526
+    ],
+    [
+     "orang",
+     2.779
+    ],
+    [
+     "seperti",
+     3.032
+    ],
+    [
+     "bapak",
+     3.413
+    ]
+   ]
+  },
+  {
+   "mulai": 23.511,
+   "selesai": 26.312,
+   "durasi": 2.801,
+   "ucapan": "Tiba-tiba, *manajer keluar*. Wajahnya *pucat*.",
+   "kata": [
+    [
+     "tibatiba",
+     0.0
+    ],
+    [
+     "manajer",
+     0.677
+    ],
+    [
+     "keluar",
+     1.162
+    ],
+    [
+     "wajahnya",
+     1.694
+    ],
+    [
+     "pucat",
+     2.175
+    ]
+   ]
+  },
+  {
+   "mulai": 26.312,
+   "selesai": 29.491,
+   "durasi": 3.179,
+   "ucapan": "Ia langsung *membungkuk*. Mohon maaf, *Pak Haji*.",
+   "kata": [
+    [
+     "ia",
+     0.0
+    ],
+    [
+     "langsung",
+     0.255
+    ],
+    [
+     "membungkuk",
+     0.48
+    ],
+    [
+     "mohon",
+     1.807
+    ],
+    [
+     "maaf",
+     2.178
+    ],
+    [
+     "pak",
+     2.364
+    ],
+    [
+     "haji",
+     2.55
+    ]
+   ]
+  },
+  {
+   "mulai": 29.491,
+   "selesai": 35.581,
+   "durasi": 6.09,
+   "ucapan": "Bapak sudah *datang*. Ternyata pria tua itu adalah *pemilik tanah* tempat *restoran itu berdiri*.",
+   "kata": [
+    [
+     "bapak",
+     0.0
+    ],
+    [
+     "sudah",
+     0.381
+    ],
+    [
+     "datang",
+     0.733
+    ],
+    [
+     "ternyata",
+     2.067
+    ],
+    [
+     "pria",
+     2.48
+    ],
+    [
+     "tua",
+     2.618
+    ],
+    [
+     "itu",
+     2.756
+    ],
+    [
+     "adalah",
+     3.032
+    ],
+    [
+     "pemilik",
+     3.445
+    ],
+    [
+     "tanah",
+     3.858
+    ],
+    [
+     "tempat",
+     4.134
+    ],
+    [
+     "restoran",
+     4.41
+    ],
+    [
+     "itu",
+     4.823
+    ],
+    [
+     "berdiri",
+     5.099
+    ]
+   ]
+  },
+  {
+   "mulai": 35.581,
+   "selesai": 41.308,
+   "durasi": 5.727,
+   "ucapan": "Dan hari itu, ia datang untuk *memutuskan*. Apakah *kontrak* mereka *diperpanjang* atau tidak?",
+   "kata": [
+    [
+     "dan",
+     0.0
+    ],
+    [
+     "hari",
+     0.168
+    ],
+    [
+     "itu",
+     0.443
+    ],
+    [
+     "ia",
+     0.718
+    ],
+    [
+     "datang",
+     0.994
+    ],
+    [
+     "untuk",
+     1.269
+    ],
+    [
+     "memutuskan",
+     1.544
+    ],
+    [
+     "apakah",
+     2.534
+    ],
+    [
+     "kontrak",
+     2.962
+    ],
+    [
+     "mereka",
+     3.247
+    ],
+    [
+     "diperpanjang",
+     3.675
+    ],
+    [
+     "atau",
+     4.246
+    ],
+    [
+     "tidak",
+     4.532
+    ]
+   ]
+  },
+  {
+   "mulai": 41.308,
+   "selesai": 46.144,
+   "durasi": 4.836,
+   "ucapan": "*Kadang*, orang yang paling kita *remehkan* adalah orang yang paling *menentukan nasib* kita.",
+   "kata": [
+    [
+     "kadang",
+     0.0
+    ],
+    [
+     "orang",
+     0.65
+    ],
+    [
+     "yang",
+     0.822
+    ],
+    [
+     "paling",
+     0.908
+    ],
+    [
+     "kita",
+     1.08
+    ],
+    [
+     "remehkan",
+     1.252
+    ],
+    [
+     "adalah",
+     1.509
+    ],
+    [
+     "orang",
+     1.767
+    ],
+    [
+     "yang",
+     2.124
+    ],
+    [
+     "paling",
+     2.291
+    ],
+    [
+     "menentukan",
+     2.624
+    ],
+    [
+     "nasib",
+     3.292
+    ],
+    [
+     "kita",
+     3.625
+    ]
+   ]
+  },
+  {
+   "mulai": 46.144,
+   "selesai": 47.48,
+   "durasi": 1.336,
+   "ucapan": "Lanjut *part 2*.",
+   "kata": [
+    [
+     "lanjut",
+     0.0
+    ],
+    [
+     "part",
+     0.292
+    ],
+    [
+     "2",
+     0.424
+    ]
+   ]
+  }
+ ]
+}
