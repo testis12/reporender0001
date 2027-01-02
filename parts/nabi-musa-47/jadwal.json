@@ -1,0 +1,781 @@
+{
+ "durasi": 72.867,
+ "adegan": [
+  {
+   "mulai": 0.0,
+   "selesai": 5.69,
+   "durasi": 5.69,
+   "ucapan": "Baru saja *diselamatkan* dari *Fir'aun*, Bani Israel malah *minta dibuatkan berhala*.",
+   "kata": [
+    [
+     "baru",
+     0.0
+    ],
+    [
+     "saja",
+     0.372
+    ],
+    [
+     "diselamatkan",
+     0.745
+    ],
+    [
+     "dari",
+     1.676
+    ],
+    [
+     "firaun",
+     2.048
+    ],
+    [
+     "bani",
+     2.421
+    ],
+    [
+     "israel",
+     2.793
+    ],
+    [
+     "malah",
+     3.166
+    ],
+    [
+     "minta",
+     3.538
+    ],
+    [
+     "dibuatkan",
+     3.911
+    ],
+    [
+     "berhala",
+     4.469
+    ]
+   ]
+  },
+  {
+   "mulai": 5.69,
+   "selesai": 9.489,
+   "durasi": 3.799,
+   "ucapan": "Setelah *menyeberangi laut*, mereka melewati kaum yang *menyembah berhala*.",
+   "kata": [
+    [
+     "setelah",
+     0.0
+    ],
+    [
+     "menyeberangi",
+     0.461
+    ],
+    [
+     "laut",
+     1.18
+    ],
+    [
+     "mereka",
+     1.324
+    ],
+    [
+     "melewati",
+     1.755
+    ],
+    [
+     "kaum",
+     2.33
+    ],
+    [
+     "yang",
+     2.474
+    ],
+    [
+     "menyembah",
+     2.618
+    ],
+    [
+     "berhala",
+     3.049
+    ]
+   ]
+  },
+  {
+   "mulai": 9.489,
+   "selesai": 14.435,
+   "durasi": 4.946,
+   "ucapan": "Mereka berkata, *Musa*, *buatkan kami Tuhan* seperti Tuhan mereka.",
+   "kata": [
+    [
+     "mereka",
+     0.0
+    ],
+    [
+     "berkata",
+     0.343
+    ],
+    [
+     "musa",
+     1.219
+    ],
+    [
+     "buatkan",
+     2.016
+    ],
+    [
+     "kami",
+     2.329
+    ],
+    [
+     "tuhan",
+     2.643
+    ],
+    [
+     "seperti",
+     2.956
+    ],
+    [
+     "tuhan",
+     3.426
+    ],
+    [
+     "mereka",
+     3.74
+    ]
+   ]
+  },
+  {
+   "mulai": 14.435,
+   "selesai": 17.922,
+   "durasi": 3.487,
+   "ucapan": "Musa menjawab, kalian benar-benar kaum yang *bodoh*.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "menjawab",
+     0.293
+    ],
+    [
+     "kalian",
+     0.945
+    ],
+    [
+     "benarbenar",
+     1.385
+    ],
+    [
+     "kaum",
+     2.265
+    ],
+    [
+     "yang",
+     2.485
+    ],
+    [
+     "bodoh",
+     2.705
+    ]
+   ]
+  },
+  {
+   "mulai": 17.922,
+   "selesai": 20.614,
+   "durasi": 2.692,
+   "ucapan": "*Allah* telah *melebihkan kalian* di atas bangsa lain.",
+   "kata": [
+    [
+     "allah",
+     0.0
+    ],
+    [
+     "telah",
+     0.329
+    ],
+    [
+     "melebihkan",
+     0.629
+    ],
+    [
+     "kalian",
+     1.228
+    ],
+    [
+     "di",
+     1.527
+    ],
+    [
+     "atas",
+     1.677
+    ],
+    [
+     "bangsa",
+     1.977
+    ],
+    [
+     "lain",
+     2.276
+    ]
+   ]
+  },
+  {
+   "mulai": 20.614,
+   "selesai": 24.341,
+   "durasi": 3.727,
+   "ucapan": "*Lalu* Musa pergi ke *Gunung Sinai* selama *empat puluh hari*",
+   "kata": [
+    [
+     "lalu",
+     0.0
+    ],
+    [
+     "musa",
+     0.594
+    ],
+    [
+     "pergi",
+     0.919
+    ],
+    [
+     "ke",
+     1.244
+    ],
+    [
+     "gunung",
+     1.406
+    ],
+    [
+     "sinai",
+     1.731
+    ],
+    [
+     "selama",
+     2.055
+    ],
+    [
+     "empat",
+     2.543
+    ],
+    [
+     "puluh",
+     2.867
+    ],
+    [
+     "hari",
+     3.192
+    ]
+   ]
+  },
+  {
+   "mulai": 24.341,
+   "selesai": 26.675,
+   "durasi": 2.334,
+   "ucapan": "untuk menerima *Taurat* dari *Allah*.",
+   "kata": [
+    [
+     "untuk",
+     0.0
+    ],
+    [
+     "menerima",
+     0.302
+    ],
+    [
+     "taurat",
+     0.847
+    ],
+    [
+     "dari",
+     1.119
+    ],
+    [
+     "allah",
+     1.392
+    ]
+   ]
+  },
+  {
+   "mulai": 26.675,
+   "selesai": 30.451,
+   "durasi": 3.776,
+   "ucapan": "Musa berpesan kepada *Harun*, *gantikan aku* memimpin kaumku.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "berpesan",
+     0.276
+    ],
+    [
+     "kepada",
+     0.645
+    ],
+    [
+     "harun",
+     1.014
+    ],
+    [
+     "gantikan",
+     1.782
+    ],
+    [
+     "aku",
+     2.267
+    ],
+    [
+     "memimpin",
+     2.591
+    ],
+    [
+     "kaumku",
+     3.076
+    ]
+   ]
+  },
+  {
+   "mulai": 30.451,
+   "selesai": 33.965,
+   "durasi": 3.514,
+   "ucapan": "Dan jangan ikuti jalan orang-orang yang *berbuat kerusakan*.",
+   "kata": [
+    [
+     "dan",
+     0.0
+    ],
+    [
+     "jangan",
+     0.169
+    ],
+    [
+     "ikuti",
+     0.448
+    ],
+    [
+     "jalan",
+     0.866
+    ],
+    [
+     "orangorang",
+     1.144
+    ],
+    [
+     "yang",
+     1.701
+    ],
+    [
+     "berbuat",
+     1.84
+    ],
+    [
+     "kerusakan",
+     2.119
+    ]
+   ]
+  },
+  {
+   "mulai": 33.965,
+   "selesai": 40.582,
+   "durasi": 6.617,
+   "ucapan": "Selama Musa pergi, seorang laki-laki bernama *Samiri* membuat *anak sapi* dari *emas perhiasan* Bani Israel.",
+   "kata": [
+    [
+     "selama",
+     0.0
+    ],
+    [
+     "musa",
+     0.447
+    ],
+    [
+     "pergi",
+     0.724
+    ],
+    [
+     "seorang",
+     1.215
+    ],
+    [
+     "lakilaki",
+     1.55
+    ],
+    [
+     "bernama",
+     2.221
+    ],
+    [
+     "samiri",
+     2.724
+    ],
+    [
+     "membuat",
+     3.227
+    ],
+    [
+     "anak",
+     3.562
+    ],
+    [
+     "sapi",
+     3.897
+    ],
+    [
+     "dari",
+     4.233
+    ],
+    [
+     "emas",
+     4.568
+    ],
+    [
+     "perhiasan",
+     4.903
+    ],
+    [
+     "bani",
+     5.406
+    ],
+    [
+     "israel",
+     5.742
+    ]
+   ]
+  },
+  {
+   "mulai": 40.582,
+   "selesai": 42.647,
+   "durasi": 2.065,
+   "ucapan": "Anak sapi itu *bisa bersuara*.",
+   "kata": [
+    [
+     "anak",
+     0.0
+    ],
+    [
+     "sapi",
+     0.309
+    ],
+    [
+     "itu",
+     0.589
+    ],
+    [
+     "bisa",
+     0.868
+    ],
+    [
+     "bersuara",
+     1.148
+    ]
+   ]
+  },
+  {
+   "mulai": 42.647,
+   "selesai": 48.301,
+   "durasi": 5.654,
+   "ucapan": "Samiri berkata, *inilah Tuhan kalian* dan Tuhannya Musa. Tapi Musa *lupa*.",
+   "kata": [
+    [
+     "samiri",
+     0.0
+    ],
+    [
+     "berkata",
+     0.423
+    ],
+    [
+     "inilah",
+     1.447
+    ],
+    [
+     "tuhan",
+     1.954
+    ],
+    [
+     "kalian",
+     2.292
+    ],
+    [
+     "dan",
+     2.629
+    ],
+    [
+     "tuhannya",
+     2.798
+    ],
+    [
+     "musa",
+     3.305
+    ],
+    [
+     "tapi",
+     4.051
+    ],
+    [
+     "musa",
+     4.313
+    ],
+    [
+     "lupa",
+     4.574
+    ]
+   ]
+  },
+  {
+   "mulai": 48.301,
+   "selesai": 51.295,
+   "durasi": 2.994,
+   "ucapan": "Bani Israel pun *menyembah anak sapi emas* itu.",
+   "kata": [
+    [
+     "bani",
+     0.0
+    ],
+    [
+     "israel",
+     0.334
+    ],
+    [
+     "pun",
+     0.638
+    ],
+    [
+     "menyembah",
+     0.789
+    ],
+    [
+     "anak",
+     1.245
+    ],
+    [
+     "sapi",
+     1.549
+    ],
+    [
+     "emas",
+     1.852
+    ],
+    [
+     "itu",
+     2.156
+    ]
+   ]
+  },
+  {
+   "mulai": 51.295,
+   "selesai": 56.129,
+   "durasi": 4.834,
+   "ucapan": "Harun sudah *melarang*, wahai kaumku, kalian hanya *diuji* dengan ini.",
+   "kata": [
+    [
+     "harun",
+     0.0
+    ],
+    [
+     "sudah",
+     0.302
+    ],
+    [
+     "melarang",
+     0.575
+    ],
+    [
+     "wahai",
+     1.501
+    ],
+    [
+     "kaumku",
+     1.85
+    ],
+    [
+     "kalian",
+     2.664
+    ],
+    [
+     "hanya",
+     2.981
+    ],
+    [
+     "diuji",
+     3.298
+    ],
+    [
+     "dengan",
+     3.616
+    ],
+    [
+     "ini",
+     3.933
+    ]
+   ]
+  },
+  {
+   "mulai": 56.129,
+   "selesai": 60.363,
+   "durasi": 4.234,
+   "ucapan": "Tuhan kalian adalah *Allah yang maha pengasih*. *Ikutilah aku*.",
+   "kata": [
+    [
+     "tuhan",
+     0.0
+    ],
+    [
+     "kalian",
+     0.327
+    ],
+    [
+     "adalah",
+     0.623
+    ],
+    [
+     "allah",
+     1.068
+    ],
+    [
+     "yang",
+     1.365
+    ],
+    [
+     "maha",
+     1.513
+    ],
+    [
+     "pengasih",
+     1.81
+    ],
+    [
+     "ikutilah",
+     2.742
+    ],
+    [
+     "aku",
+     3.241
+    ]
+   ]
+  },
+  {
+   "mulai": 60.363,
+   "selesai": 65.11,
+   "durasi": 4.747,
+   "ucapan": "Mereka menjawab, kami akan *terus menyembahnya* sampai Musa kembali.",
+   "kata": [
+    [
+     "mereka",
+     0.0
+    ],
+    [
+     "menjawab",
+     0.328
+    ],
+    [
+     "kami",
+     1.125
+    ],
+    [
+     "akan",
+     1.422
+    ],
+    [
+     "terus",
+     1.719
+    ],
+    [
+     "menyembahnya",
+     2.015
+    ],
+    [
+     "sampai",
+     2.609
+    ],
+    [
+     "musa",
+     2.906
+    ],
+    [
+     "kembali",
+     3.203
+    ]
+   ]
+  },
+  {
+   "mulai": 65.11,
+   "selesai": 68.859,
+   "durasi": 3.749,
+   "ucapan": "Musa *pulang* membawa *Taurat* dan melihat kaumnya *menyembah anak sapi*.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "pulang",
+     0.296
+    ],
+    [
+     "membawa",
+     0.562
+    ],
+    [
+     "taurat",
+     0.96
+    ],
+    [
+     "dan",
+     1.606
+    ],
+    [
+     "melihat",
+     1.75
+    ],
+    [
+     "kaumnya",
+     2.181
+    ],
+    [
+     "menyembah",
+     2.469
+    ],
+    [
+     "anak",
+     2.901
+    ],
+    [
+     "sapi",
+     3.188
+    ]
+   ]
+  },
+  {
+   "mulai": 68.859,
+   "selesai": 72.867,
+   "durasi": 4.008,
+   "ucapan": "*Kemarahan* Musa *meledak*. Lanjut *part 48*.",
+   "kata": [
+    [
+     "kemarahan",
+     0.0
+    ],
+    [
+     "musa",
+     0.464
+    ],
+    [
+     "meledak",
+     0.866
+    ],
+    [
+     "lanjut",
+     1.949
+    ],
+    [
+     "part",
+     2.355
+    ],
+    [
+     "48",
+     2.478
+    ]
+   ]
+  }
+ ]
+}
