@@ -559,18 +559,18 @@ function ular(parent, { warna = 0x3f8f4a, perut = 0xf2e3bc, skala = 1, mata = 0x
   const segs = [];
   for (let i = 0; i < 8; i++) {
     const x = -0.85 + i * 0.21, y = 0.20 + 0.17 * Math.sin(i * 1.05), r = 0.13 + 0.085 * Math.sin((i / 7) * Math.PI);
-    const s = datar(g, new THREE.CircleGeometry(r, 24), warna, x, y, 0, 1.10);
-    datar(g, new THREE.CircleGeometry(r * 0.45, 16), perut, x, y - r * 0.35, 0.012, 1.0);
+    const s = datar(g, new THREE.CircleGeometry(r, 24), warna, x, y, 0, 1.10); s.m.scale.x = 1.4; s.o.scale.x = 1.48;
+    datar(g, new THREE.CircleGeometry(r * 0.32, 16), perut, x, y - r * 0.42, 0.012, 1.0);
     segs.push({ ...s, x, y, i });
   }
-  const tudung = datar(g, new THREE.CircleGeometry(0.36, 28), warna, 0.78, 0.66, -0.02, 1.08);
+  const tudung = datar(g, new THREE.CircleGeometry(0.32, 28), warna, 0.78, 0.64, -0.02, 1.08);
   tudung.m.scale.set(0.82, 1.12, 1); tudung.o.scale.set(0.88, 1.18, 1);
   datar(g, new THREE.CircleGeometry(0.24, 24), perut, 0.78, 0.60, -0.008, 1.0).m.scale.set(0.66, 1.05, 1);
   const kepala = grup(g, 0.86, 0.88, 0.02);
-  const tengkorak = datar(kepala, new THREE.CircleGeometry(0.23, 28), warna, 0, 0, 0, 1.10);
-  tengkorak.m.scale.set(1.28, 0.86, 1); tengkorak.o.scale.set(1.38, 0.94, 1);
-  datar(kepala, new THREE.CircleGeometry(0.045, 12), mata, 0.10, 0.07, 0.03, 1.2);
-  datar(kepala, new THREE.CircleGeometry(0.045, 12), mata, -0.08, 0.07, 0.03, 1.2);
+  const tengkorak = datar(kepala, new THREE.CircleGeometry(0.20, 28), warna, 0, 0, 0, 1.10);
+  tengkorak.m.scale.set(1.42, 0.82, 1); tengkorak.o.scale.set(1.52, 0.90, 1);
+  datar(kepala, new THREE.CircleGeometry(0.034, 12), mata, 0.10, 0.07, 0.03, 1.2);
+  datar(kepala, new THREE.CircleGeometry(0.034, 12), mata, -0.08, 0.07, 0.03, 1.2);
   const lidah = grup(kepala, 0.30, -0.05, 0.02);
   for (const s of [-1, 1]) {
     const l = datar(lidah, kotak(0.20, 0.035, 0.02), 0xc23b2e, 0.09, s * 0.035, 0, 1.15);
@@ -638,11 +638,14 @@ function hidupLapangan(set, lt) {
   set.orang.forEach((t, i) => goyang(t, lt + i * 0.4, 0.03, 2.0));
 }
 function sujud(t, p) { // tersungkur sopan: badan merendah, kepala tunduk, lengan ke lantai
-  t.grup.scale.y = t.grup.scale.x * lerp(1, 0.50, p);
+  t.grup.scale.y = t.grup.scale.x * lerp(1, 0.58, p);
   t.kepala.rotation.x = lerp(0, 0.55, p);
   t.lengan.forEach((a, s) => { a.rotation.z = (s ? 1 : -1) * lerp(0.35, 1.25, p); });
 }
-const KAM44 = KAM43;
+const KAM44 = (x0, x1, ly = 1.5) => [
+  { p: [x0, 2.30, 7.65], l: [x0 * 0.5, ly, -0.6], fov: 55 },
+  { p: [x1, 2.18, 7.05], l: [x1 * 0.5, ly, -0.6], fov: 53 },
+];
 
 export default film({
   tema: { tanda: '', vinyet: 0.12 },
@@ -718,7 +721,7 @@ export default film({
         const set = setIstana(S);
         const f = firaunTakhta(S.grup, 0.94);
         const { musa, harun } = musaHarun(S.grup, { musaX: -0.55, harunX: 0.95, z: 0.45, skala: 0.98 });
-        const cahayaTangan = grup(S.grup, 0.12, 1.78, 0.62);
+        const cahayaTangan = grup(S.grup, 0.02, 2.02, 0.62);
         const inti = new THREE.Mesh(new THREE.CircleGeometry(0.30, 32), basic(0xffffff, { transparent: true, opacity: 0 }));
         cahayaTangan.add(inti);
         const haloT = new THREE.Mesh(new THREE.CircleGeometry(0.52, 32), basic(0xfff3c4, { transparent: true, opacity: 0 }));
@@ -736,7 +739,7 @@ export default film({
         return { aksi(lt) {
           hidupkanObor(set.obors, lt); goyang(musa, lt, 0.026, 2.0); goyang(harun, lt, 0.03, 2.1); goyang(f, lt, 0.02, 1.6);
           const angkat = smooth(seg(lt, T, T + 1.0));
-          musa.lengan[1].rotation.z = lerp(0.55, 2.55, angkat);
+          musa.lengan[1].rotation.z = lerp(0.55, 2.85, angkat);
           const nyala = smooth(seg(lt, T2 - 0.3, T2 + 0.9));
           cahayaTangan.scale.setScalar(Math.max(0.0001, backOut(nyala) * (1 + 0.06 * Math.sin(lt * 4))));
           inti.material.opacity = 0.98 * nyala; haloT.material.opacity = 0.45 * nyala;
@@ -801,12 +804,12 @@ export default film({
       bangun(S) {
         const set = setIstana(S);
         const f = firaunTakhta(S.grup, 1.02);
-        const rombongan = [0, 1, 2, 3].map((i) => penyihir(S.grup, 0, 0.35, 0.92, i));
+        const rombongan = [0, 1, 2, 3].map((i) => penyihir(S.grup, 0, 0.35, 0.86, i));
         const kartuK = kartu(S.grup, ['PENYIHIR AHLI', 'DARI SELURUH MESIR'],
           { w: 3.2, h: 1.05, bg: '#274156', aksen: '#ffd400', pos: [0, 3.5, -1.85], px: 72 });
         kartuK.scale.setScalar(0.0001);
         const T = S.saat('mengumpulkan', 0.4), T2 = S.saat('penyihir', 1.3);
-        const tujuan = [-1.28, -0.44, 0.44, 1.28];
+        const tujuan = [-1.14, -0.39, 0.39, 1.14];
         return { aksi(lt) {
           hidupkanObor(set.obors, lt); goyang(f, lt, 0.02, 1.6);
           rombongan.forEach((t, i) => {
@@ -831,7 +834,7 @@ export default film({
         const { musa, harun } = musaHarun(S.grup, { musaX: -0.95, harunX: -0.25, z: 0.55, skala: 0.9 });
         const pen = [0, 1].map((i) => penyihir(S.grup, 0.62 + i * 0.72, 0.55, 0.9, i));
         const kartuH = kartu(S.grup, ['HARI RAYA', 'PAGI HARI'],
-          { w: 2.7, h: 1.05, bg: '#b85c38', aksen: '#fff3c4', pos: [0, 3.55, -1.9], px: 84 });
+          { w: 2.7, h: 1.05, bg: '#b85c38', aksen: '#fff3c4', pos: [0, 3.58, -1.12], px: 84 });
         kartuH.scale.setScalar(0.0001);
         const T = S.saat('hari raya', 1.81);
         return { aksi(lt) {
@@ -849,7 +852,7 @@ export default film({
         const set = setLapangan(S);
         paviliun(S.grup);
         const f = firaunTakhta(S.grup, 0.94);
-        const pen = [0, 1, 2].map((i) => penyihir(S.grup, -0.85 + i * 0.85, 0.55, 0.94, i));
+        const pen = [0, 1, 2].map((i) => penyihir(S.grup, -0.78 + i * 0.78, 0.55, 0.88, i));
         const koin = grup(S.grup, 0, 2.55, -0.7);
         for (const [x, y] of [[-0.42, 0], [0, 0.22], [0.42, 0]]) {
           datar(koin, new THREE.CircleGeometry(0.21, 26), EMAS_TERANG, x, y, 0, 1.1);
@@ -857,7 +860,7 @@ export default film({
         }
         koin.scale.setScalar(0.0001);
         const kartuUp = kartu(S.grup, ['UPAH JIKA', 'KAMI MENANG?'],
-          { w: 2.8, h: 1.05, bg: '#274156', aksen: '#ffd400', pos: [0, 3.55, -1.9], px: 80 });
+          { w: 2.8, h: 1.05, bg: '#274156', aksen: '#ffd400', pos: [0, 3.58, -1.12], px: 80 });
         kartuUp.scale.setScalar(0.0001);
         const T = S.saat('upah', 3.35);
         return { aksi(lt) {
@@ -877,9 +880,9 @@ export default film({
         const set = setLapangan(S);
         paviliun(S.grup);
         const f = firaunTakhta(S.grup, 0.98);
-        const pen = [0, 1, 2, 3].map((i) => penyihir(S.grup, -1.28 + i * 0.85, 0.5, 0.92, i));
+        const pen = [0, 1, 2, 3].map((i) => penyihir(S.grup, -1.14 + i * 0.76, 0.5, 0.86, i));
         const kartuD = kartu(S.grup, ['ORANG-ORANG', 'TERDEKATKU'],
-          { w: 2.9, h: 1.05, bg: '#2b2b3d', aksen: '#ffd400', pos: [0, 3.55, -1.9], px: 80 });
+          { w: 2.9, h: 1.05, bg: '#2b2b3d', aksen: '#ffd400', pos: [0, 3.58, -1.12], px: 80 });
         kartuD.scale.setScalar(0.0001);
         const T = S.saat('Ya', 1.15), T2 = S.saat('orang-orang', 3.4);
         return { aksi(lt) {
@@ -900,10 +903,10 @@ export default film({
         paviliun(S.grup);
         const f = firaunTakhta(S.grup, 0.88);
         const pen = [0, 1].map((i) => penyihir(S.grup, -1.05 + i * 0.72, 0.55, 0.94, i));
-        const { musa, harun } = musaHarun(S.grup, { musaX: 0.72, harunX: 1.32, z: 0.55, skala: 0.92 });
+        const { musa, harun } = musaHarun(S.grup, { musaX: 0.62, harunX: 1.18, z: 0.55, skala: 0.9 });
         const tali = taliTongkat(S.grup, -0.72, 0.28, 0.95);
         const kartuE = kartu(S.grup, ['ENGKAU DULU,', 'ATAU KAMI?'],
-          { w: 2.8, h: 1.05, bg: '#5a3a6e', aksen: '#ffd400', pos: [0, 3.55, -1.9], px: 80 });
+          { w: 2.8, h: 1.05, bg: '#5a3a6e', aksen: '#ffd400', pos: [0, 3.58, -1.12], px: 80 });
         kartuE.scale.setScalar(0.0001);
         const T = S.saat('engkau', 2.29), T2 = S.saat('kami', 4.01);
         return { aksi(lt) {
@@ -926,7 +929,7 @@ export default film({
         paviliun(S.grup);
         const f = firaunTakhta(S.grup, 0.88);
         const pen = [0, 1, 2].map((i) => penyihir(S.grup, -1.25 + i * 0.78, 0.45, 0.92, i));
-        const { musa, harun } = musaHarun(S.grup, { musaX: 0.85, harunX: 1.4, z: 0.5, skala: 0.9 });
+        const { musa, harun } = musaHarun(S.grup, { musaX: 0.78, harunX: 1.28, z: 0.5, skala: 0.88 });
         const lemparan = [0, 1, 2].map((i) => taliTongkat(S.grup, -1.25 + i * 0.78, 1.35, 0.85));
         const T = S.saat('lemparlah', 1.31), T2 = S.saat('mereka melempar', 3.36);
         return { aksi(lt) {
@@ -951,7 +954,7 @@ export default film({
         paviliun(S.grup);
         const f = firaunTakhta(S.grup, 0.88);
         const pen = [0, 1, 2].map((i) => penyihir(S.grup, -1.3 + i * 0.72, 0.3, 0.9, i));
-        const { musa, harun } = musaHarun(S.grup, { musaX: 0.95, harunX: 1.45, z: 0.45, skala: 0.9 });
+        const { musa, harun } = musaHarun(S.grup, { musaX: 0.85, harunX: 1.3, z: 0.45, skala: 0.88 });
         const kecil = [0, 1, 2].map((i) => {
           const u = ular(S.grup, { warna: [0x5a3a6e, 0x7a2e35, 0x274156][i], perut: 0xd9c98a, skala: 0.5, mata: 0xc23b2e });
           u.grup.position.set(-0.55 + i * 0.55, 0.02, 0.95 - (i % 2) * 0.28); u.grup.scale.setScalar(0.0001); return u;
@@ -1013,7 +1016,7 @@ export default film({
           u.grup.position.set(-1.25 + i * 0.45, 0.02, 1.0); return u;
         });
         const kartuF = kartu(S.grup, ['"JANGAN TAKUT,', 'ENGKAULAH YANG UNGGUL"'],
-          { w: 3.2, h: 1.15, bg: '#8a6a1d', aksen: '#fff3c4', pos: [0, 3.52, -1.9], px: 70 });
+          { w: 3.2, h: 1.15, bg: '#8a6a1d', aksen: '#fff3c4', pos: [0, 3.55, -1.12], px: 70 });
         kartuF.scale.setScalar(0.0001);
         const T = S.saat('jangan', 1.38);
         return { aksi(lt) {
@@ -1039,7 +1042,7 @@ export default film({
           u.grup.position.set(0.05 + i * 0.42, 0.02, 1.0 - (i % 2) * 0.25); return u;
         });
         const kartuL = kartu(S.grup, ['LEMPARKAN', 'TONGKATMU'],
-          { w: 2.7, h: 1.05, bg: '#8a6a1d', aksen: '#fff3c4', pos: [0, 3.52, -1.9], px: 82 });
+          { w: 2.7, h: 1.05, bg: '#8a6a1d', aksen: '#fff3c4', pos: [0, 3.55, -1.12], px: 82 });
         kartuL.scale.setScalar(0.0001);
         const T = S.saat('lemparkan', 0.05);
         return { aksi(lt) {
@@ -1060,7 +1063,7 @@ export default film({
         const set = setLapangan(S, { kerumunan: true });
         paviliun(S.grup);
         const f = firaunTakhta(S.grup, 0.88);
-        const pen = [0, 1].map((i) => penyihir(S.grup, 1.05 + i * 0.68, 0.35, 0.9, i));
+        const pen = [0, 1].map((i) => penyihir(S.grup, 0.92 + i * 0.58, 0.35, 0.84, i));
         const { musa, harun, tong } = musaHarun(S.grup, { musaX: -1.05, harunX: -0.42, z: 0.5, skala: 0.92 });
         const tongLayang = tongkat(S.grup, -0.55, 1.5, 0.8, -0.3);
         const besar = ular(S.grup, { warna: 0x3f8f4a, skala: 1.18 });
@@ -1105,7 +1108,7 @@ export default film({
         const { musa, harun } = musaHarun(S.grup, { musaX: -0.95, harunX: -0.32, z: 0.35, skala: 0.92 });
         const besar = ular(S.grup, { warna: 0x3f8f4a, skala: 1.0 });
         besar.grup.position.set(-0.55, 0.02, 1.05);
-        const pen = [0, 1, 2, 3].map((i) => penyihir(S.grup, 0.42 + (i % 2) * 0.85, 0.75 - Math.floor(i / 2) * 0.55, 0.94, i));
+        const pen = [0, 1, 2, 3].map((i) => penyihir(S.grup, 0.38 + (i % 2) * 0.78, 0.75 - Math.floor(i / 2) * 0.55, 0.94, i));
         const berkas = berkasEmas(S.grup, 0.55, 2.0, 0.14);
         const T = S.saat('tersungkur', 0.9);
         return { aksi(lt) {
@@ -1130,9 +1133,9 @@ export default film({
         const { musa, harun } = musaHarun(S.grup, { musaX: -0.98, harunX: -0.35, z: 0.35, skala: 0.92 });
         const besar = ular(S.grup, { warna: 0x3f8f4a, skala: 1.02 });
         besar.grup.position.set(-0.6, 0.02, 1.08);
-        const pen = [0, 1, 2, 3].map((i) => penyihir(S.grup, 0.42 + (i % 2) * 0.85, 0.75 - Math.floor(i / 2) * 0.55, 0.94, i));
+        const pen = [0, 1, 2, 3].map((i) => penyihir(S.grup, 0.38 + (i % 2) * 0.78, 0.75 - Math.floor(i / 2) * 0.55, 0.94, i));
         const kartuAkhir = kartu(S.grup, ['LANJUT PART 45', 'APA YANG MEREKA KATAKAN?'],
-          { w: 3.2, h: 1.2, bg: '#1d2a4d', aksen: '#ffd400', pos: [0, 3.55, -1.9], px: 84 });
+          { w: 3.2, h: 1.2, bg: '#1d2a4d', aksen: '#ffd400', pos: [0, 3.58, -1.12], px: 84 });
         kartuAkhir.scale.setScalar(0.0001);
         const T2 = S.saat('part 45', 1.73);
         return { aksi(lt) {
