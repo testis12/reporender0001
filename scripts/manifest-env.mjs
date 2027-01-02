@@ -28,6 +28,7 @@ try {
     height: m.height,
     duration_sec: m.duration_sec,
     hook_to_sec: m.hook_to_sec,
+    thumbnail_sec: m.thumbnail_sec ?? '',
     stills_csv: m.stills_sec.join(','),
     check_times_csv: m.check_times_sec.join(','),
     output_name: m.output_name,
