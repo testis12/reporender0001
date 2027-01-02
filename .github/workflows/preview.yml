@@ -131,6 +131,20 @@ jobs:
             --stills="$stills_csv" --out="../out/preview-$PART/stills" \
             2>&1 | tee "../out/preview-$PART/stills.log"
 
+      - name: Render thumbnail bersih 1080x1920 (tanpa subtitle, bila ada jadwal-bersih)
+        working-directory: kit
+        run: |
+          set -euo pipefail
+          if [ -n "${thumbnail_sec:-}" ] && [ -f "../parts/$PART/jadwal-bersih.json" ]; then
+            mkdir -p "../out/preview-$PART/thumbnail"
+            node render.mjs --film="film_${PART}.js" --w=1080 --h=1920 --n=8 \
+              --jadwal="../parts/$PART/jadwal-bersih.json" --semua \
+              --stills="$thumbnail_sec" --out="../out/preview-$PART/thumbnail" \
+              2>&1 | tee "../out/preview-$PART/thumbnail.log"
+          else
+            echo "thumbnail bersih dilewati: thumbnail_sec/jadwal-bersih.json tidak ada"
+          fi
+
       - name: Render hook 540x960 (n=4) dengan VO
         working-directory: kit
         run: |
