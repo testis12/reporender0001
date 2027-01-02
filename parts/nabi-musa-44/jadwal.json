@@ -1,0 +1,793 @@
+{
+ "durasi": 85.467,
+ "adegan": [
+  {
+   "mulai": 0.0,
+   "selesai": 4.396,
+   "durasi": 4.396,
+   "ucapan": "*Ular Musa* *menelan* semua ular para *penyihir Fir'aun*.",
+   "kata": [
+    [
+     "ular",
+     0.0
+    ],
+    [
+     "musa",
+     0.381
+    ],
+    [
+     "menelan",
+     0.889
+    ],
+    [
+     "semua",
+     1.488
+    ],
+    [
+     "ular",
+     1.887
+    ],
+    [
+     "para",
+     2.285
+    ],
+    [
+     "penyihir",
+     2.685
+    ],
+    [
+     "firaun",
+     3.283
+    ]
+   ]
+  },
+  {
+   "mulai": 4.396,
+   "selesai": 11.377,
+   "durasi": 6.981,
+   "ucapan": "Di depan *Fir'aun*, Musa *melempar tongkatnya*. Tongkat itu *berubah* jadi *ular yang nyata*.",
+   "kata": [
+    [
+     "di",
+     0.0
+    ],
+    [
+     "depan",
+     0.228
+    ],
+    [
+     "firaun",
+     0.623
+    ],
+    [
+     "musa",
+     1.347
+    ],
+    [
+     "melempar",
+     1.69
+    ],
+    [
+     "tongkatnya",
+     2.205
+    ],
+    [
+     "tongkat",
+     3.417
+    ],
+    [
+     "itu",
+     3.769
+    ],
+    [
+     "berubah",
+     4.12
+    ],
+    [
+     "jadi",
+     4.647
+    ],
+    [
+     "ular",
+     4.999
+    ],
+    [
+     "yang",
+     5.351
+    ],
+    [
+     "nyata",
+     5.526
+    ]
+   ]
+  },
+  {
+   "mulai": 11.377,
+   "selesai": 15.927,
+   "durasi": 4.55,
+   "ucapan": "Musa *mengeluarkan tangannya*, *bercahaya putih* bagi yang *melihat*.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "mengeluarkan",
+     0.315
+    ],
+    [
+     "tangannya",
+     0.884
+    ],
+    [
+     "bercahaya",
+     1.802
+    ],
+    [
+     "putih",
+     2.246
+    ],
+    [
+     "bagi",
+     2.607
+    ],
+    [
+     "yang",
+     2.938
+    ],
+    [
+     "melihat",
+     3.104
+    ]
+   ]
+  },
+  {
+   "mulai": 15.927,
+   "selesai": 21.017,
+   "durasi": 5.09,
+   "ucapan": "Fir'aun berkata kepada para *pembesarnya*, Musa ini *penyihir yang pandai*.",
+   "kata": [
+    [
+     "firaun",
+     0.0
+    ],
+    [
+     "berkata",
+     0.304
+    ],
+    [
+     "kepada",
+     0.714
+    ],
+    [
+     "para",
+     1.125
+    ],
+    [
+     "pembesarnya",
+     1.399
+    ],
+    [
+     "musa",
+     2.739
+    ],
+    [
+     "ini",
+     3.117
+    ],
+    [
+     "penyihir",
+     3.496
+    ],
+    [
+     "yang",
+     4.063
+    ],
+    [
+     "pandai",
+     4.253
+    ]
+   ]
+  },
+  {
+   "mulai": 21.017,
+   "selesai": 24.703,
+   "durasi": 3.686,
+   "ucapan": "Dia ingin *mengusir kalian* dari negeri kalian dengan *sihirnya*.",
+   "kata": [
+    [
+     "dia",
+     0.0
+    ],
+    [
+     "ingin",
+     0.311
+    ],
+    [
+     "mengusir",
+     0.592
+    ],
+    [
+     "kalian",
+     1.014
+    ],
+    [
+     "dari",
+     1.296
+    ],
+    [
+     "negeri",
+     1.577
+    ],
+    [
+     "kalian",
+     1.999
+    ],
+    [
+     "dengan",
+     2.28
+    ],
+    [
+     "sihirnya",
+     2.561
+    ]
+   ]
+  },
+  {
+   "mulai": 24.703,
+   "selesai": 28.957,
+   "durasi": 4.254,
+   "ucapan": "Fir'aun *mengumpulkan* semua *penyihir ahli* dari seluruh *Mesir*.",
+   "kata": [
+    [
+     "firaun",
+     0.0
+    ],
+    [
+     "mengumpulkan",
+     0.361
+    ],
+    [
+     "semua",
+     1.024
+    ],
+    [
+     "penyihir",
+     1.355
+    ],
+    [
+     "ahli",
+     1.852
+    ],
+    [
+     "dari",
+     2.183
+    ],
+    [
+     "seluruh",
+     2.514
+    ],
+    [
+     "mesir",
+     3.011
+    ]
+   ]
+  },
+  {
+   "mulai": 28.957,
+   "selesai": 34.654,
+   "durasi": 5.697,
+   "ucapan": "*Hari pertemuan* ditentukan, *hari raya*, saat manusia *berkumpul* di *pagi hari*.",
+   "kata": [
+    [
+     "hari",
+     0.0
+    ],
+    [
+     "pertemuan",
+     0.328
+    ],
+    [
+     "ditentukan",
+     0.774
+    ],
+    [
+     "hari",
+     1.806
+    ],
+    [
+     "raya",
+     2.143
+    ],
+    [
+     "saat",
+     2.9
+    ],
+    [
+     "manusia",
+     3.058
+    ],
+    [
+     "berkumpul",
+     3.534
+    ],
+    [
+     "di",
+     4.009
+    ],
+    [
+     "pagi",
+     4.167
+    ],
+    [
+     "hari",
+     4.484
+    ]
+   ]
+  },
+  {
+   "mulai": 34.654,
+   "selesai": 40.121,
+   "durasi": 5.467,
+   "ucapan": "Para penyihir berkata kepada Fir'aun, apakah kami mendapat *upah* jika kami *menang*?",
+   "kata": [
+    [
+     "para",
+     0.0
+    ],
+    [
+     "penyihir",
+     0.29
+    ],
+    [
+     "berkata",
+     0.681
+    ],
+    [
+     "kepada",
+     1.072
+    ],
+    [
+     "firaun",
+     1.463
+    ],
+    [
+     "apakah",
+     2.376
+    ],
+    [
+     "kami",
+     2.805
+    ],
+    [
+     "mendapat",
+     3.091
+    ],
+    [
+     "upah",
+     3.52
+    ],
+    [
+     "jika",
+     3.807
+    ],
+    [
+     "kami",
+     4.093
+    ],
+    [
+     "menang",
+     4.379
+    ]
+   ]
+  },
+  {
+   "mulai": 40.121,
+   "selesai": 45.303,
+   "durasi": 5.182,
+   "ucapan": "Fir'aun menjawab, *Ya*, dan kalian akan jadi *orang-orang terdekatku*.",
+   "kata": [
+    [
+     "firaun",
+     0.0
+    ],
+    [
+     "menjawab",
+     0.298
+    ],
+    [
+     "ya",
+     1.146
+    ],
+    [
+     "dan",
+     1.749
+    ],
+    [
+     "kalian",
+     1.93
+    ],
+    [
+     "akan",
+     2.293
+    ],
+    [
+     "jadi",
+     2.656
+    ],
+    [
+     "orangorang",
+     3.019
+    ],
+    [
+     "terdekatku",
+     3.745
+    ]
+   ]
+  },
+  {
+   "mulai": 45.303,
+   "selesai": 50.757,
+   "durasi": 5.454,
+   "ucapan": "Penyihir bertanya kepada Musa, *engkau dulu* yang melempar, atau *kami*?",
+   "kata": [
+    [
+     "penyihir",
+     0.0
+    ],
+    [
+     "bertanya",
+     0.426
+    ],
+    [
+     "kepada",
+     0.822
+    ],
+    [
+     "musa",
+     1.218
+    ],
+    [
+     "engkau",
+     2.294
+    ],
+    [
+     "dulu",
+     2.611
+    ],
+    [
+     "yang",
+     2.927
+    ],
+    [
+     "melempar",
+     3.085
+    ],
+    [
+     "atau",
+     4.007
+    ],
+    [
+     "kami",
+     4.249
+    ]
+   ]
+  },
+  {
+   "mulai": 50.757,
+   "selesai": 56.908,
+   "durasi": 6.151,
+   "ucapan": "Musa berkata, *lemparlah* kalian dulu. Mereka melempar *tali dan tongkat* mereka.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "berkata",
+     0.324
+    ],
+    [
+     "lemparlah",
+     1.313
+    ],
+    [
+     "kalian",
+     1.837
+    ],
+    [
+     "dulu",
+     2.187
+    ],
+    [
+     "mereka",
+     3.356
+    ],
+    [
+     "melempar",
+     3.804
+    ],
+    [
+     "tali",
+     4.252
+    ],
+    [
+     "dan",
+     4.551
+    ],
+    [
+     "tongkat",
+     4.7
+    ],
+    [
+     "mereka",
+     4.999
+    ]
+   ]
+  },
+  {
+   "mulai": 56.908,
+   "selesai": 61.214,
+   "durasi": 4.306,
+   "ucapan": "Dengan *sihir*, tali-tali itu terlihat *bergerak* seperti *ular*.",
+   "kata": [
+    [
+     "dengan",
+     0.0
+    ],
+    [
+     "sihir",
+     0.364
+    ],
+    [
+     "talitali",
+     1.134
+    ],
+    [
+     "itu",
+     1.701
+    ],
+    [
+     "terlihat",
+     1.985
+    ],
+    [
+     "bergerak",
+     2.41
+    ],
+    [
+     "seperti",
+     2.836
+    ],
+    [
+     "ular",
+     3.261
+    ]
+   ]
+  },
+  {
+   "mulai": 61.214,
+   "selesai": 63.565,
+   "durasi": 2.351,
+   "ucapan": "Musa merasa *takut* dalam *hatinya*.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "merasa",
+     0.302
+    ],
+    [
+     "takut",
+     0.709
+    ],
+    [
+     "dalam",
+     0.98
+    ],
+    [
+     "hatinya",
+     1.252
+    ]
+   ]
+  },
+  {
+   "mulai": 63.565,
+   "selesai": 68.203,
+   "durasi": 4.638,
+   "ucapan": "Allah *berfirman*, *jangan takut*, *engkaulah* yang *unggul*.",
+   "kata": [
+    [
+     "allah",
+     0.0
+    ],
+    [
+     "berfirman",
+     0.37
+    ],
+    [
+     "jangan",
+     1.377
+    ],
+    [
+     "takut",
+     1.719
+    ],
+    [
+     "engkaulah",
+     2.494
+    ],
+    [
+     "yang",
+     3.044
+    ],
+    [
+     "unggul",
+     3.228
+    ]
+   ]
+  },
+  {
+   "mulai": 68.203,
+   "selesai": 73.151,
+   "durasi": 4.948,
+   "ucapan": "*Lemparkan tongkatmu*. Ia akan *menelan* apa yang mereka *buat*.",
+   "kata": [
+    [
+     "lemparkan",
+     0.0
+    ],
+    [
+     "tongkatmu",
+     0.548
+    ],
+    [
+     "ia",
+     1.576
+    ],
+    [
+     "akan",
+     1.923
+    ],
+    [
+     "menelan",
+     2.269
+    ],
+    [
+     "apa",
+     2.949
+    ],
+    [
+     "yang",
+     3.222
+    ],
+    [
+     "mereka",
+     3.359
+    ],
+    [
+     "buat",
+     3.768
+    ]
+   ]
+  },
+  {
+   "mulai": 73.151,
+   "selesai": 78.579,
+   "durasi": 5.428,
+   "ucapan": "Musa *melempar tongkatnya*. *Ular besar* itu *menelan* semua ular sihir mereka.",
+   "kata": [
+    [
+     "musa",
+     0.0
+    ],
+    [
+     "melempar",
+     0.346
+    ],
+    [
+     "tongkatnya",
+     0.821
+    ],
+    [
+     "ular",
+     1.914
+    ],
+    [
+     "besar",
+     2.22
+    ],
+    [
+     "itu",
+     2.526
+    ],
+    [
+     "menelan",
+     2.832
+    ],
+    [
+     "semua",
+     3.291
+    ],
+    [
+     "ular",
+     3.597
+    ],
+    [
+     "sihir",
+     3.903
+    ],
+    [
+     "mereka",
+     4.209
+    ]
+   ]
+  },
+  {
+   "mulai": 78.579,
+   "selesai": 81.471,
+   "durasi": 2.892,
+   "ucapan": "Para penyihir langsung *tersungkur sujud*.",
+   "kata": [
+    [
+     "para",
+     0.0
+    ],
+    [
+     "penyihir",
+     0.349
+    ],
+    [
+     "langsung",
+     0.828
+    ],
+    [
+     "tersungkur",
+     1.148
+    ],
+    [
+     "sujud",
+     1.627
+    ]
+   ]
+  },
+  {
+   "mulai": 81.471,
+   "selesai": 85.467,
+   "durasi": 3.996,
+   "ucapan": "*Apa* yang mereka *katakan*? Lanjut *part 45*.",
+   "kata": [
+    [
+     "apa",
+     0.0
+    ],
+    [
+     "yang",
+     0.269
+    ],
+    [
+     "mereka",
+     0.388
+    ],
+    [
+     "katakan",
+     0.747
+    ],
+    [
+     "lanjut",
+     1.731
+    ],
+    [
+     "part",
+     2.075
+    ],
+    [
+     "45",
+     2.247
+    ]
+   ]
+  }
+ ]
+}
