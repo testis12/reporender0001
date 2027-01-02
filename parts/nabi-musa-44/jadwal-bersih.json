@@ -1,0 +1,131 @@
+{
+ "durasi": 85.467,
+ "adegan": [
+  {
+   "mulai": 0.0,
+   "selesai": 4.396,
+   "durasi": 4.396,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 4.396,
+   "selesai": 11.377,
+   "durasi": 6.981,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 11.377,
+   "selesai": 15.927,
+   "durasi": 4.55,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 15.927,
+   "selesai": 21.017,
+   "durasi": 5.09,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 21.017,
+   "selesai": 24.703,
+   "durasi": 3.686,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 24.703,
+   "selesai": 28.957,
+   "durasi": 4.254,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 28.957,
+   "selesai": 34.654,
+   "durasi": 5.697,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 34.654,
+   "selesai": 40.121,
+   "durasi": 5.467,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 40.121,
+   "selesai": 45.303,
+   "durasi": 5.182,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 45.303,
+   "selesai": 50.757,
+   "durasi": 5.454,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 50.757,
+   "selesai": 56.908,
+   "durasi": 6.151,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 56.908,
+   "selesai": 61.214,
+   "durasi": 4.306,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 61.214,
+   "selesai": 63.565,
+   "durasi": 2.351,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 63.565,
+   "selesai": 68.203,
+   "durasi": 4.638,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 68.203,
+   "selesai": 73.151,
+   "durasi": 4.948,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 73.151,
+   "selesai": 78.579,
+   "durasi": 5.428,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 78.579,
+   "selesai": 81.471,
+   "durasi": 2.892,
+   "ucapan": "",
+   "kata": []
+  },
+  {
+   "mulai": 81.471,
+   "selesai": 85.467,
+   "durasi": 3.996,
+   "ucapan": "",
+   "kata": []
+  }
+ ]
+}
