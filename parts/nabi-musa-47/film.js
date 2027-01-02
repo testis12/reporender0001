@@ -676,7 +676,7 @@ export default film({
       kamera: KAM47(-0.3, 0.25, 1.55),
       bangun(S) {
         const set = setPadang(S); lautTerbelah(S.grup);
-        const { musa } = musaHarun(S.grup, { musaX: -1.0, harunX: 1.65, z: 0.35, skala: 0.95 });
+        const { musa } = musaHarun(S.grup, { musaX: -1.0, harunX: -0.42, z: 0.30, skala: 0.92 });
         const orang = barisan(S.grup, [0.05, 0.72, 1.12], 0.55, 0.92, 1);
         const patung = patungBerhala(S.grup, 0.62, -0.95, 0.82);
         const kartuJ = kartu(S.grup, ['MINTA DIBUATKAN', 'BERHALA?!'], { w: 2.9, h: 1.05, bg: '#7a2e35', pos: [0, 3.55, -1.05], px: 72 });
@@ -695,8 +695,8 @@ export default film({
       kamera: KAM47(0.3, -0.2, 1.5),
       bangun(S) {
         const set = setPadang(S); lautTerbelah(S.grup);
-        const patung = patungBerhala(S.grup, 0.78, -0.75, 0.95);
-        const kaum = barisan(S.grup, [-0.15, 0.45], 0.35, 0.88);
+        const patung = patungBerhala(S.grup, 0.95, -0.55, 1.05);
+        const kaum = barisan(S.grup, [-0.38, 0.12], 0.35, 0.88);
         const jalan = barisan(S.grup, [-1.35, -0.95], 0.75, 0.92, 0);
         return { aksi(lt) {
           hidupPadang(set, lt);
@@ -767,7 +767,7 @@ export default film({
       bangun(S) {
         const set = setPadang(S); gunungSinai(S.grup, 0.62, -2.3, 1.0);
         const berkas = berkasEmas(S.grup, 0.62, 1.7, 0.16);
-        const { musa } = musaHarun(S.grup, { musaX: -1.05, harunX: 1.7, z: 0.45, skala: 0.96 });
+        const { musa } = musaHarun(S.grup, { musaX: -1.05, harunX: 2.8, z: 0.45, skala: 0.96 });
         const kartuG = kartu(S.grup, ['GUNUNG SINAI', '40 HARI'], { w: 2.7, h: 1.05, bg: '#274156', pos: [-0.55, 3.52, -1.05], px: 76 });
         kartuG.scale.setScalar(0.0001);
         const T = S.saat('Sinai', 1.5);
@@ -785,7 +785,7 @@ export default film({
       bangun(S) {
         const set = setPadang(S); gunungSinai(S.grup, 0.0, -2.45, 1.05);
         const berkas = berkasEmas(S.grup, 0, 2.2, 0.20);
-        const { musa } = musaHarun(S.grup, { musaX: -0.78, harunX: 1.7, z: 0.4, skala: 0.96 });
+        const { musa } = musaHarun(S.grup, { musaX: -0.78, harunX: 2.8, z: 0.4, skala: 0.96 });
         const lh = lauh(S.grup, 0.48, 2.05, -0.55, 1.15);
         lh.grup.scale.setScalar(0.0001);
         const T = S.saat('Taurat', 0.65);
@@ -845,7 +845,7 @@ export default film({
         const sapiE = anakSapiEmas(S.grup, 0.55, 0.15, 1.02);
         sapiE.grup.scale.setScalar(0.0001);
         const harta = perhiasan(S.grup, -0.35, 0.95);
-        const orang = barisan(S.grup, [1.22], 0.65, 0.86, 0);
+        const orang = barisan(S.grup, [1.30], -0.15, 0.82, 0);
         const kartuS = kartu(S.grup, ['SAMIRI MEMBUAT', 'ANAK SAPI EMAS'], { w: 3.0, h: 1.05, bg: '#8a6a1d', pos: [0, 3.55, -1.05], px: 68 });
         kartuS.scale.setScalar(0.0001);
         const T = S.saat('Samiri', 2.4), T2 = S.saat('anak sapi', 3.6);
@@ -867,7 +867,7 @@ export default film({
         const samiri = tokoh(S.grup, SAMIRI); samiri.grup.position.set(-1.02, 0, 0.45); samiri.grup.scale.setScalar(0.94);
         const sapiE = anakSapiEmas(S.grup, 0.42, 0.15, 1.08);
         const suara = cincinSuara(S.grup, 1.18, 1.62, 0.55);
-        const orang = barisan(S.grup, [1.18], 0.8, 0.84, 0);
+        const orang = barisan(S.grup, [1.32], -0.1, 0.82, 0);
         const T = S.saat('bersuara', 1.15);
         return { aksi(lt) {
           hidupPadang(set, lt); goyang(samiri, lt, 0.03, 2.2);
@@ -885,7 +885,7 @@ export default film({
         const set = setPadang(S);
         const samiri = tokoh(S.grup, SAMIRI); samiri.grup.position.set(-1.0, 0, 0.45); samiri.grup.scale.setScalar(0.96);
         const sapiE = anakSapiEmas(S.grup, 0.52, 0.12, 1.04);
-        const orang = barisan(S.grup, [1.2], 0.7, 0.86, 0);
+        const orang = barisan(S.grup, [1.32], -0.1, 0.82, 0);
         const kartuI = kartu(S.grup, ['"INILAH TUHAN KALIAN"', 'DAN TUHANNYA MUSA'], { w: 3.2, h: 1.05, bg: '#3a2e3f', pos: [0, 3.55, -1.05], px: 60 });
         kartuI.scale.setScalar(0.0001);
         const T = S.saat('inilah', 1.7);
@@ -995,7 +995,7 @@ export default film({
         const { musa, harun } = musaHarun(S.grup, { musaX: -0.72, harunX: -0.05, z: 0.45, skala: 0.98 });
         const lh = lauh(S.grup, -0.72, 2.28, 0.72, 0.85);
         const sapiE = anakSapiEmas(S.grup, 0.82, -0.35, 0.92);
-        const orang = barisan(S.grup, [0.42, 1.05], 0.8, 0.86, 0);
+        const orang = barisan(S.grup, [0.55, 1.12], 0.85, 0.84, 0);
         const kartuAkhir = kartu(S.grup, ['LANJUT PART 48', 'KEMARAHAN MUSA MELEDAK'], { w: 3.2, h: 1.2, bg: '#1d2a4d', pos: [0, 3.62, -1.12], px: 80 });
         kartuAkhir.scale.setScalar(0.0001);
         const T = S.saat('meledak', 1.1), T2 = S.saat('part 48', 2.6);
